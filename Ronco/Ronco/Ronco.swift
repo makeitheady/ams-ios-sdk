@@ -7,3 +7,12 @@
 //
 
 import Foundation
+
+public final class Ronco {
+    
+    public static func  configure(networkProvider: NetworkProvider, debugMenuConfiguration: DebugMenuConfiguration? = nil) {
+        if let configuration = debugMenuConfiguration {
+            DebugMenuBuilder.build(configuration: configuration)
+        }
+    }
+}

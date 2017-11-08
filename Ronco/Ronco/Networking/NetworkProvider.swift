@@ -7,3 +7,16 @@
 //
 
 import Foundation
+import Alamofire
+
+public protocol NetworkProvider {
+    
+    var date: Date { get set }
+    var baseUrl: URL { get }
+    
+    func load<T: Decodable>(url: URL,
+                            method: HTTPMethod,
+                            parameters: Parameters,
+                            headers: [String : String]?,
+                            completion: @escaping (Result<T>) -> ())
+}

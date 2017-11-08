@@ -8,12 +8,12 @@
 import Yoshi
 
 /// A date selector menu item to be displayed in Yoshi.
-final class DateSelectorMenu: YoshiDateSelectorMenu {
+public final class DateSelectorMenu: YoshiDateSelectorMenu {
     
-    var title: String
-    var subtitle: String?
-    var selectedDate: Date
-    var didUpdateDate: (_ dateSelected: Date) -> Void
+    public var title: String
+    public var subtitle: String?
+    public var selectedDate: Date
+    public var didUpdateDate: (_ dateSelected: Date) -> Void
     
     init(title: String,
          subtitle: String? = nil,
