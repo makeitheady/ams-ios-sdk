@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		04192228AB49A5D53D18ED6F /* Pods_RoncoExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B200F47A97CB0458A404A4B5 /* Pods_RoncoExample.framework */; };
 		20C69B7A1FB370560094A8FC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20C69B791FB370560094A8FC /* AppDelegate.swift */; };
 		20C69B7C1FB370560094A8FC /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20C69B7B1FB370560094A8FC /* ViewController.swift */; };
 		20C69B7F1FB370560094A8FC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 20C69B7D1FB370560094A8FC /* Main.storyboard */; };
@@ -14,7 +15,6 @@
 		20C69B841FB370560094A8FC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 20C69B821FB370560094A8FC /* LaunchScreen.storyboard */; };
 		20C69B8F1FB370560094A8FC /* RoncoExampleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20C69B8E1FB370560094A8FC /* RoncoExampleTests.swift */; };
 		20C69B9A1FB370560094A8FC /* RoncoExampleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20C69B991FB370560094A8FC /* RoncoExampleUITests.swift */; };
-		64AF7045922C67EEB14C87D4 /* Pods_RoncoExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8BCBA0D65277816BE42F8AF6 /* Pods_RoncoExample.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -35,7 +35,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		208402101FB3B04800E323C7 /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		20C69B761FB370560094A8FC /* RoncoExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RoncoExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		20C69B791FB370560094A8FC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		20C69B7B1FB370560094A8FC /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -49,13 +48,9 @@
 		20C69B951FB370560094A8FC /* RoncoExampleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoncoExampleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		20C69B991FB370560094A8FC /* RoncoExampleUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoncoExampleUITests.swift; sourceTree = "<group>"; };
 		20C69B9B1FB370560094A8FC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		20E5890D1FB3B1D600D11FD6 /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		20E5890F1FB3B1E700D11FD6 /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		20E589111FB3B3AE00D11FD6 /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3FD9438E949F45A6770432A0 /* Pods-RoncoExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RoncoExample.release.xcconfig"; path = "Pods/Target Support Files/Pods-RoncoExample/Pods-RoncoExample.release.xcconfig"; sourceTree = "<group>"; };
 		6326CCC3022E07871F8A75D6 /* Pods-RoncoExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RoncoExample.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RoncoExample/Pods-RoncoExample.debug.xcconfig"; sourceTree = "<group>"; };
-		8BCBA0D65277816BE42F8AF6 /* Pods_RoncoExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RoncoExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		A6F0D087D0C9CEA745249DD7 /* Pods_RoncoExampleTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RoncoExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B200F47A97CB0458A404A4B5 /* Pods_RoncoExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RoncoExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -63,7 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				64AF7045922C67EEB14C87D4 /* Pods_RoncoExample.framework in Frameworks */,
+				04192228AB49A5D53D18ED6F /* Pods_RoncoExample.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -149,12 +144,7 @@
 		E508633D167698AB866A91C2 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				20E589111FB3B3AE00D11FD6 /* Ronco.framework */,
-				20E5890F1FB3B1E700D11FD6 /* Ronco.framework */,
-				20E5890D1FB3B1D600D11FD6 /* Ronco.framework */,
-				208402101FB3B04800E323C7 /* Ronco.framework */,
-				8BCBA0D65277816BE42F8AF6 /* Pods_RoncoExample.framework */,
-				A6F0D087D0C9CEA745249DD7 /* Pods_RoncoExampleTests.framework */,
+				B200F47A97CB0458A404A4B5 /* Pods_RoncoExample.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";

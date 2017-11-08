@@ -1,9 +1,9 @@
-source 'https://github.com/CocoaPods/Specs.git'
-platform :ios, '8.0'
-use_frameworks!
+platform :ios, '9.0'
 
 target 'RoncoExample' do
-    
-  pod 'Ronco', :path => '../'
+    use_frameworks!
+    inhibit_all_warnings!
+
+    pod 'Ronco', :path => '../'
   
 end
