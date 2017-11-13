@@ -15,9 +15,15 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     var window: UIWindow?
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
-        let networkProvider = AlamofireNetworkProvider(baseUrl: URL(string: "")!)
-        let menuConfig = DebugMenuConfiguration(enableDateSelector: true, enableEnvironmentSwitcher: true, additionalMenuItems: [])
-        Ronco.configure(networkProvider: networkProvider, debugMenuConfiguration: menuConfig)
+        
+        let menuConfig = DebugMenuConfiguration(enableDateSelector: true,
+                                                enableEnvironmentSwitcher: true,
+                                                additionalMenuItems: [],
+                                                invocations: [])
+        
+        Ronco.configure(baseURL: URL(string: "http://qa.cms.prolific.io/")!,
+                        amsSecret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
+                        debugMenuConfiguration: menuConfig)
         return true
     }
 
