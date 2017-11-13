@@ -8,21 +8,6 @@
 
 import Yoshi
 
-public struct DebugMenuConfiguration {
-    var enableDateSelector: Bool
-    var enableEnvironmentSwitcher: Bool
-    var additionalMenuItems: [YoshiGenericMenu]
-    
-    public init(enableDateSelector: Bool = false,
-                enableEnvironmentSwitcher: Bool = false,
-                additionalMenuItems: [YoshiGenericMenu] = []) {
-        
-        self.enableDateSelector = enableDateSelector
-        self.enableEnvironmentSwitcher = enableEnvironmentSwitcher
-        self.additionalMenuItems = additionalMenuItems
-    }
-}
-
 public final class DebugMenuBuilder {
 
     static func build(configuration: DebugMenuConfiguration) {

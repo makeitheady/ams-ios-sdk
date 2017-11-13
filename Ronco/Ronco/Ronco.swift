@@ -10,9 +10,14 @@ import Foundation
 
 public final class Ronco {
     
-    public static func  configure(networkProvider: NetworkProvider, debugMenuConfiguration: DebugMenuConfiguration? = nil) {
+    public static var networkProvider: NetworkProvider!
+    
+    public static func configure(baseURL: URL, amsSecret: String, debugMenuConfiguration: DebugMenuConfiguration? = nil) {
+        networkProvider = AlamofireNetworkProvider(baseUrl: baseURL, amsSecret: amsSecret)
+        
         if let configuration = debugMenuConfiguration {
             DebugMenuBuilder.build(configuration: configuration)
+            // TODO: Need way to invoke
         }
     }
 }

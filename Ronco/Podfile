@@ -9,5 +9,8 @@ target 'Ronco' do
 
   # https://github.com/prolificinteractive/Yoshi/releases
   pod 'Yoshi', '3.0.0-beta.1'
+  
+  # https://github.com/krzyzanowskim/CryptoSwift
+  pod 'CryptoSwift', '0.8.0'
 
 end

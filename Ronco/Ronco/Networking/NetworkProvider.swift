@@ -11,10 +11,9 @@ import Alamofire
 
 public protocol NetworkProvider {
     
-    var date: Date { get set }
     var baseUrl: URL { get }
     
-    func load<T: Decodable>(url: URL,
+    func load<T: Decodable>(endpoint: String,
                             method: HTTPMethod,
                             parameters: Parameters,
                             headers: [String : String]?,

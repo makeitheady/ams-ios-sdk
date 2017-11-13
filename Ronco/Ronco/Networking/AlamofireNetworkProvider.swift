@@ -8,24 +8,34 @@
 
 import Alamofire
 
-internal enum CustomError: Error {
-    case error(message: String)
-}
-
 public final class AlamofireNetworkProvider: NetworkProvider {
     
-    public var date = Date()
     public let baseUrl: URL
     
-    public init(baseUrl: URL) {
-        self.baseUrl = baseUrl
+    private let amsSecret: String
+    private var baseParams: Parameters {
+        return ["date": dateString,
+                "hash": hashedDate]
     }
     
-    public func load<T: Decodable>(url: URL,
-                            method: HTTPMethod,
-                            parameters: Parameters,
-                            headers: [String : String]?,
-                            completion: @escaping (Result<T>) -> ()) {
+    public init(baseUrl: URL, amsSecret: String) {
+        self.baseUrl = baseUrl
+        self.amsSecret = amsSecret
+    }
+    
+    public func load<T: Decodable>(endpoint: String,
+                                   method: HTTPMethod,
+                                   parameters: Parameters,
+                                   headers: [String : String]?,
+                                   completion: @escaping (Result<T>) -> ()) {
+        
+        guard let endpoint = endpoint.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
+            let url = URL(string: endpoint, relativeTo: baseUrl) else {
+                return
+        }
+
+        var requestParams: Parameters = baseParams
+        parameters.forEach { (k,v) in requestParams[k] = v }
         
         Alamofire.request(url,
                           method: method,
@@ -42,13 +52,13 @@ public final class AlamofireNetworkProvider: NetworkProvider {
     }
 }
 
-
-func loadNavigation<T: Decodable>(date: Date? = nil, completion: @escaping (Result<[T]>) -> Void) {
-    var path = "categories"
-    if let date = date {
-        path += "?date=\(DateFormatter.amsDateFormatter.string(from: date))"
+extension AlamofireNetworkProvider {
+    
+    private var dateString: String {
+        return "Environment.defaultEnvironment.currentFormattedDate()"
     }
-//    executeRequest(path: path,
-//                   method: .get,
-//                   completion: completion)
+    
+    private var hashedDate: String {
+        return "Environment.defaultEnvironment.currentHashedDate()"
+    }
 }
