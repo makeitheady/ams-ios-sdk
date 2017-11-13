@@ -19,7 +19,7 @@ public final class DebugMenuBuilder {
         
         menuItems += configuration.additionalMenuItems
         
-        Yoshi.setupDebugMenu(menuItems)
+        Yoshi.setupDebugMenu(menuItems, invocations: configuration.invocations)
     }
 }
 
@@ -29,7 +29,7 @@ extension DebugMenuBuilder {
         return DateSelectorMenu(title: "Environment Date",
                                 subtitle: nil,
                                 didUpdateDate: { (dateSelected) in
-                                    // TODO: Handle Date Update
+                                    // TODO: Handle Date Update / Create Delegate.
         })
     }
 }

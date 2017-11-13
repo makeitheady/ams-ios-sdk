@@ -12,13 +12,16 @@ public struct DebugMenuConfiguration {
     var enableDateSelector: Bool
     var enableEnvironmentSwitcher: Bool
     var additionalMenuItems: [YoshiGenericMenu]
+    var invocations: [YoshiInvocation]
     
     public init(enableDateSelector: Bool = false,
                 enableEnvironmentSwitcher: Bool = false,
-                additionalMenuItems: [YoshiGenericMenu] = []) {
+                additionalMenuItems: [YoshiGenericMenu] = [],
+                invocations: [YoshiInvocation]) {
         
         self.enableDateSelector = enableDateSelector
         self.enableEnvironmentSwitcher = enableEnvironmentSwitcher
         self.additionalMenuItems = additionalMenuItems
+        self.invocations = invocations
     }
 }
