@@ -14,10 +14,24 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "20C69B751FB370560094A8FC"
-               BuildableName = "RoncoExample.app"
-               BlueprintName = "RoncoExample"
-               ReferencedContainer = "container:RoncoExample.xcodeproj">
+               BlueprintIdentifier = "607FACCF1AFB9204008FA782"
+               BuildableName = "Ronco_Example.app"
+               BlueprintName = "Ronco_Example"
+               ReferencedContainer = "container:Ronco.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "607FACE41AFB9204008FA782"
+               BuildableName = "Ronco_Tests.xctest"
+               BlueprintName = "Ronco_Tests"
+               ReferencedContainer = "container:Ronco.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,30 +47,20 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "20C69B891FB370560094A8FC"
-               BuildableName = "RoncoExampleTests.xctest"
-               BlueprintName = "RoncoExampleTests"
-               ReferencedContainer = "container:RoncoExample.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "20C69B941FB370560094A8FC"
-               BuildableName = "RoncoExampleUITests.xctest"
-               BlueprintName = "RoncoExampleUITests"
-               ReferencedContainer = "container:RoncoExample.xcodeproj">
+               BlueprintIdentifier = "607FACE41AFB9204008FA782"
+               BuildableName = "Ronco_Tests.xctest"
+               BlueprintName = "Ronco_Tests"
+               ReferencedContainer = "container:Ronco.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "20C69B751FB370560094A8FC"
-            BuildableName = "RoncoExample.app"
-            BlueprintName = "RoncoExample"
-            ReferencedContainer = "container:RoncoExample.xcodeproj">
+            BlueprintIdentifier = "607FACCF1AFB9204008FA782"
+            BuildableName = "Ronco_Example.app"
+            BlueprintName = "Ronco_Example"
+            ReferencedContainer = "container:Ronco.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <AdditionalOptions>
@@ -77,10 +81,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "20C69B751FB370560094A8FC"
-            BuildableName = "RoncoExample.app"
-            BlueprintName = "RoncoExample"
-            ReferencedContainer = "container:RoncoExample.xcodeproj">
+            BlueprintIdentifier = "607FACCF1AFB9204008FA782"
+            BuildableName = "Ronco_Example.app"
+            BlueprintName = "Ronco_Example"
+            ReferencedContainer = "container:Ronco.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <AdditionalOptions>
@@ -96,10 +100,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "20C69B751FB370560094A8FC"
-            BuildableName = "RoncoExample.app"
-            BlueprintName = "RoncoExample"
-            ReferencedContainer = "container:RoncoExample.xcodeproj">
+            BlueprintIdentifier = "607FACCF1AFB9204008FA782"
+            BuildableName = "Ronco_Example.app"
+            BlueprintName = "Ronco_Example"
+            ReferencedContainer = "container:Ronco.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
