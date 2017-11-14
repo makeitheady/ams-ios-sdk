@@ -66,7 +66,8 @@ final class ContainerViewController: UIViewController, InjectedController {
         segmentFrame.size.width = UIScreen.main.bounds.size.width - 16
         segmentController.frame = segmentFrame
         
-        segmentController.removeBorders(selectedColor: UIColor.amsSegmentedControlSelectedColor(), unselectedColor: UIColor.amsSegmentedControlUnselectedColor())
+        segmentController.removeBorders(selectedColor: UIColor.amsSegmentedControlSelectedColor(),
+                                        unselectedColor: UIColor.amsSegmentedControlUnselectedColor())
         segmentController.setSelectedIndex(index: 0, animated: false)
     }
     
