@@ -22,8 +22,8 @@ public final class AlamofireNetworkProvider: NetworkProvider {
                                    headers: [String : String]?,
                                    completion: @escaping (Result<T>) -> ()) {
         
-        var requestParams: Parameters = environment.baseParams
-//        parameters?.forEach { (k,v) in requestParams[k] = v }
+        var requestParams: Parameters = parameters ?? [:]
+        environment.baseParams.forEach { (k,v) in requestParams[k] = v }
         
         Alamofire.request(requestURL(endpoint: endpoint),
                           method: method,
