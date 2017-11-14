@@ -4,7 +4,23 @@ use_frameworks!
 inhibit_all_warnings!
 
 target 'Ronco_Example' do
+    
   pod 'Ronco', :path => '../'
+  
+  # https://github.com/Alamofire/Alamofire/releases
+  pod 'Alamofire', '~> 4.5.1'
+  
+  # https://github.com/Alamofire/AlamofireImage
+  pod 'AlamofireImage', '~> 3.3'
+  
+  # https://github.com/prolificinteractive/Yoshi/releases
+  pod 'Yoshi', '3.0.0-beta.1'
+  
+  # http://hockeyapp.net/releases/
+  pod 'HockeySDK', '4.1.2'
+  
+  pod 'mParticle-Apple-SDK', '~> 6'
+  pod 'Simcoe', :subspecs => ['mParticle']
 
   target 'Ronco_Tests' do
     inherit! :search_paths
