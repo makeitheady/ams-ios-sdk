@@ -10,9 +10,17 @@ import Foundation
 
 public final class Ronco {
     
+    /// Network provider of the SDK, handles AMS requests.
     public static var networkProvider: NetworkProvider!
+    
+    /// Application environment provider. Contains environments of the application.
     public static var environmentProvider: EnvironmentProvider!
     
+    /// Configures the Ronco SDK with the given parameters.
+    ///
+    /// - Parameters:
+    ///   - environmentProvider: Contains the applications environments.
+    ///   - debugMenuConfiguration: Yoshi menu configuration.
     public static func configure(environmentProvider: EnvironmentProvider,
                                  debugMenuConfiguration: DebugMenuConfiguration? = nil) {
         

@@ -11,6 +11,10 @@ import CryptoSwift
 
 extension Date {
     
+    /// SHA1 has and formatted date.
+    ///
+    /// - Parameter secret: AMS secret to hash date with.
+    /// - Returns: Formatted date and hashed date.
     func sha1HashForDate(secret: String) -> (date: String, hash: String) {
         let formatter = DateFormatter()
         formatter.dateFormat = "yyyy-MM-dd HH:mm"

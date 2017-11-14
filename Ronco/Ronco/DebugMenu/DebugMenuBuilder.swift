@@ -8,12 +8,14 @@
 
 import Yoshi
 
-protocol DebugMenuDelegate: class {
-    func didSelect(date: Date)
-}
-
+/// Builds the Yoshi menu.
 public final class DebugMenuBuilder {
 
+    /// Builds the Yoshi menu with the given parameters.
+    ///
+    /// - Parameters:
+    ///   - configuration: Debug menu configuration to setup the Yoshi menu.
+    ///   - delegate: Optional delegate for selecting the date.
     static func build(configuration: DebugMenuConfiguration, delegate: DebugMenuDelegate?) {
         var menuItems = [YoshiGenericMenu]()
 

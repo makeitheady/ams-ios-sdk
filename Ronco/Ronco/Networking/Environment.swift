@@ -8,12 +8,22 @@
 
 import Alamofire
 
+/// Data needed for an API environment.
 public final class APIEnvironment {
+    
+    /// Date of the current api environment.
     var date = Date()
+    
+    /// Name of the environment. Used as a unique id.
     var name: String
+    
+    /// AMS Secret used to encrypt date.
     var secret: String
+    
+    /// Base url of the environment.
     var baseURL: URL
     
+    /// Base params of the application, used to bundle encryption.
     var baseParams: Parameters {
         return ["date": date.sha1HashForDate(secret: secret).date,
                 "hash": date.sha1HashForDate(secret: secret).hash]

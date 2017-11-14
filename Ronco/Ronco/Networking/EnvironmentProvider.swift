@@ -8,13 +8,18 @@
 
 import Foundation
 
+/// Contains applications environments.
 public final class EnvironmentProvider {
     
+    /// Current environment of the application.
     var currentEnvironment: APIEnvironment
+    
+    /// Collection of all of the available environments.
     var availableEnvironments: [APIEnvironment]
     
     public init(currentEnvironment: APIEnvironment,
          availableEnvironments: [APIEnvironment]) {
+        
         self.currentEnvironment = currentEnvironment
         self.availableEnvironments = availableEnvironments
     }

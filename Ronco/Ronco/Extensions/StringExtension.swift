@@ -10,6 +10,9 @@ import Foundation
 
 extension String {
     
+    /// SHA1 Encryption.
+    ///
+    /// - Returns: Hex string of the input data.
     func sha1() -> String {
         let data = self.data(using: String.Encoding.utf8)!
         return data.sha1().toHexString()
