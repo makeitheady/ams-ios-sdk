@@ -18,21 +18,16 @@ public final class AlamofireNetworkProvider: NetworkProvider {
     
     public func load<T: Decodable>(endpoint: String,
                                    method: HTTPMethod,
-                                   parameters: Parameters,
+                                   parameters: Parameters?,
                                    headers: [String : String]?,
                                    completion: @escaping (Result<T>) -> ()) {
         
-        guard let endpoint = endpoint.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
-            let url = URL(string: endpoint, relativeTo: environment.baseURL) else {
-                return
-        }
-
         var requestParams: Parameters = environment.baseParams
-        parameters.forEach { (k,v) in requestParams[k] = v }
+//        parameters?.forEach { (k,v) in requestParams[k] = v }
         
-        Alamofire.request(url,
+        Alamofire.request(requestURL(endpoint: endpoint),
                           method: method,
-                          parameters: parameters,
+                          parameters: requestParams,
                           encoding: URLEncoding.default,
                           headers: headers).responseJSON { (response) in
                             
@@ -42,5 +37,16 @@ public final class AlamofireNetworkProvider: NetworkProvider {
                                 response.data?.deserializeObject(completion: completion)
                             }
         }
+    }
+}
+
+private extension AlamofireNetworkProvider {
+    
+    func requestURL(endpoint: String) -> URL {
+        guard let endpoint = endpoint.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
+            let url = URL(string: endpoint, relativeTo: environment.baseURL) else {
+                fatalError("Request url is not a valid url")
+        }
+        return url
     }
 }
