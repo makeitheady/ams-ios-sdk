@@ -18,16 +18,6 @@ internal struct MainStore: Store {
     }
     
     /**
-     Checks the app version for killswitch
-     
-     - parameter completed: Completed closre
-     */
-    func checkAppVersion(completion: @escaping (Result<KillSwitch>) -> ()) {
-        let router = MainRouter(endPoint: .KillSwitch)
-        manager.executeRequest(router: router, completion: completion)
-    }
-    
-    /**
      Retrieves all content
      
      - parameter completed: completed closure

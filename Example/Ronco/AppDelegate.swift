@@ -27,7 +27,12 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         let provider = EnvironmentProvider(currentEnvironment: staging, availableEnvironments: [staging])
         
-        Ronco.configure(environmentProvider: provider, debugMenuConfiguration: menuConfig)
+        if let window = window {
+            let killSwitchConfig = KillSwitchConfiguration(window: window, delegate: nil)
+            Ronco.configure(environmentProvider: provider, debugMenuConfiguration: menuConfig, killSwitchConfiguration: killSwitchConfig)
+        }
+        
+        Ronco.checkAppStatus(endpoint: MainRouter(endPoint: .KillSwitch).path)
         
         return Application().run()
     }
@@ -44,6 +49,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func applicationWillEnterForeground(_ application: UIApplication) {
         // Called as part of the transition from the background to the inactive state; here you can undo many of the changes made on entering the background.
+        Ronco.checkAppStatus(endpoint: MainRouter(endPoint: .KillSwitch).path) { (error) in
+            print(error)
+        }
     }
 
     func applicationDidBecomeActive(_ application: UIApplication) {

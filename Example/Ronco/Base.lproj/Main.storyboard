@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13196" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="49e-Tb-3d3">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="49e-Tb-3d3">
     <device id="retina4_7" orientation="portrait">
         <adaptation id="fullscreen"/>
     </device>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13174"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13527"/>
         <capability name="Alignment constraints with different attributes" minToolsVersion="5.1"/>
         <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
         <capability name="Constraints with non-1.0 multipliers" minToolsVersion="5.1"/>
@@ -361,52 +361,6 @@
             </objects>
             <point key="canvasLocation" x="3661" y="89"/>
         </scene>
-        <!--Kill Switch View Controller-->
-        <scene sceneID="8sq-KB-cfw">
-            <objects>
-                <viewController storyboardIdentifier="KillSwitchViewController" id="ks1-FG-xjk" customClass="KillSwitchViewController" customModule="Ronco_Example" customModuleProvider="target" sceneMemberID="viewController">
-                    <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="FK4-mX-iyN"/>
-                        <viewControllerLayoutGuide type="bottom" id="VPu-O7-MgM"/>
-                    </layoutGuides>
-                    <view key="view" contentMode="scaleToFill" id="kHM-nE-thu">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
-                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Looks like you need to update your app version!" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="peb-C8-UMI">
-                                <rect key="frame" x="36" y="323" width="303" height="21"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jb1-97-s25">
-                                <rect key="frame" x="162" y="413" width="51" height="30"/>
-                                <state key="normal" title="Update"/>
-                                <connections>
-                                    <action selector="actionButtonPressed:" destination="ks1-FG-xjk" eventType="touchUpInside" id="cuZ-y6-IVv"/>
-                                </connections>
-                            </button>
-                        </subviews>
-                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                        <constraints>
-                            <constraint firstItem="jb1-97-s25" firstAttribute="centerX" secondItem="kHM-nE-thu" secondAttribute="centerX" id="Akj-9N-6mF"/>
-                            <constraint firstItem="peb-C8-UMI" firstAttribute="centerX" secondItem="kHM-nE-thu" secondAttribute="centerX" id="BSJ-bX-U6N"/>
-                            <constraint firstItem="jb1-97-s25" firstAttribute="top" secondItem="peb-C8-UMI" secondAttribute="bottom" constant="69" id="BUw-YU-1XO"/>
-                            <constraint firstAttribute="trailingMargin" secondItem="peb-C8-UMI" secondAttribute="trailing" constant="20" id="Mq8-eU-qeh"/>
-                            <constraint firstItem="peb-C8-UMI" firstAttribute="centerY" secondItem="kHM-nE-thu" secondAttribute="centerY" id="OaU-Vz-4aZ"/>
-                            <constraint firstItem="peb-C8-UMI" firstAttribute="leading" secondItem="kHM-nE-thu" secondAttribute="leadingMargin" constant="20" id="cQ5-ia-TwE"/>
-                        </constraints>
-                    </view>
-                    <navigationItem key="navigationItem" id="Hiw-4E-HdD"/>
-                    <connections>
-                        <outlet property="actionButton" destination="jb1-97-s25" id="jPE-sk-1v7"/>
-                        <outlet property="titleLabel" destination="peb-C8-UMI" id="K4T-xb-S75"/>
-                    </connections>
-                </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="McC-Jw-ioe" userLabel="First Responder" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="954" y="-888"/>
-        </scene>
         <!--First-->
         <scene sceneID="0Ya-AV-EtY">
             <objects>
@@ -435,9 +389,6 @@
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
-                    <connections>
-                        <segue destination="ks1-FG-xjk" kind="relationship" relationship="rootViewController" id="h8m-OP-QYR"/>
-                    </connections>
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="voI-oB-hRi" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>

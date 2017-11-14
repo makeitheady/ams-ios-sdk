@@ -17,7 +17,7 @@ extension Data {
             completion(Result.success(object))
         }
         catch {
-            completion(Result.failure(CustomError.error(message: "Object Serialization Failed")))
+            completion(Result.failure(error))
         }
     }
 }
