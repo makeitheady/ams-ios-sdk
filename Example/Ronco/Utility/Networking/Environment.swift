@@ -20,7 +20,6 @@ internal enum EnvironmentState: String {
     #endif
     
     var urlValue: URL {
-        
         guard let url = URL(string: self.rawValue) else {
             fatalError("Failed to create url from base string")
         }
