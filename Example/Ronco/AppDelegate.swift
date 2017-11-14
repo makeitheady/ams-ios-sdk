@@ -19,7 +19,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         let menuConfig = DebugMenuConfiguration(enableDateSelector: true,
                                                 enableEnvironmentSwitcher: true,
                                                 additionalMenuItems: [],
-                                                invocations: [])
+                                                invocations: [.shakeMotionGesture])
         
         Ronco.configure(baseURL: URL(string: "http://qa.cms.prolific.io/")!,
                         amsSecret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
