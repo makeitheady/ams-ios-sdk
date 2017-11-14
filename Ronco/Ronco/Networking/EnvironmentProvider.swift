@@ -13,7 +13,7 @@ public final class EnvironmentProvider {
     var currentEnvironment: APIEnvironment
     var availableEnvironments: [APIEnvironment]
     
-    init(currentEnvironment: APIEnvironment,
+    public init(currentEnvironment: APIEnvironment,
          availableEnvironments: [APIEnvironment]) {
         self.currentEnvironment = currentEnvironment
         self.availableEnvironments = availableEnvironments
