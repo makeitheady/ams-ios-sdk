@@ -8,7 +8,7 @@
 
 import Alamofire
 
-public struct APIEnvironment {
+public final class APIEnvironment {
     var date = Date()
     var name: String
     var secret: String

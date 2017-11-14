@@ -72,7 +72,6 @@
 		207506411FBB5B1E00E63B68 /* Graphik-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2075063E1FBB5B1E00E63B68 /* Graphik-Regular.otf */; };
 		207506421FBB5B1E00E63B68 /* FoundersGrotesk-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2075063F1FBB5B1E00E63B68 /* FoundersGrotesk-Bold.otf */; };
 		207506431FBB5B1E00E63B68 /* Graphik-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 207506401FBB5B1E00E63B68 /* Graphik-Medium.otf */; };
-		207506451FBB5B7000E63B68 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 207506441FBB5B7000E63B68 /* Info.plist */; };
 		607FACD61AFB9204008FA782 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD51AFB9204008FA782 /* AppDelegate.swift */; };
 		607FACD81AFB9204008FA782 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD71AFB9204008FA782 /* ViewController.swift */; };
 		607FACDB1AFB9204008FA782 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 607FACD91AFB9204008FA782 /* Main.storyboard */; };
@@ -556,7 +555,6 @@
 			files = (
 				207505C61FBB58A900E63B68 /* LaunchScreen.storyboard in Resources */,
 				607FACDB1AFB9204008FA782 /* Main.storyboard in Resources */,
-				207506451FBB5B7000E63B68 /* Info.plist in Resources */,
 				207506431FBB5B1E00E63B68 /* Graphik-Medium.otf in Resources */,
 				207506411FBB5B1E00E63B68 /* Graphik-Regular.otf in Resources */,
 				207506421FBB5B1E00E63B68 /* FoundersGrotesk-Bold.otf in Resources */,
@@ -658,7 +656,7 @@
 			);
 			inputPaths = (
 				"${SRCROOT}/Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example-resources.sh",
-				"$PODS_CONFIGURATION_BUILD_DIR/HockeySDK/HockeySDKResources.bundle",
+				$PODS_CONFIGURATION_BUILD_DIR/HockeySDK/HockeySDKResources.bundle,
 			);
 			name = "[CP] Copy Pods Resources";
 			outputPaths = (
@@ -857,6 +855,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Ronco/SupportingFiles/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"INTERNAL\"";
@@ -993,6 +992,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Ronco/SupportingFiles/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"INTERNAL\"";
@@ -1009,6 +1009,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Ronco/SupportingFiles/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"RELEASE\"";

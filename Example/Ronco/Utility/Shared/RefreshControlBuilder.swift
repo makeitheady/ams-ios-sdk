@@ -16,18 +16,16 @@ final class RefreshControlBuilder {
     
     weak var delegate: RefreshControlDelegate?
     
-    private var refreshControl = UIRefreshControl()
-    
     func build() -> UIRefreshControl {
-        refreshControl = UIRefreshControl()
+        let refreshControl = UIRefreshControl()
         refreshControl.tintColor = UIColor.gray
         refreshControl.addTarget(self, action: #selector(refreshData), for: .valueChanged)
         return refreshControl
     }
     
-    @objc func refreshData() {
+    @objc func refreshData(sender: UIRefreshControl) {
         delegate?.didFinishRefresh(completion: {
-            self.refreshControl.endRefreshing()
+            sender.endRefreshing()
         })
     }
 }

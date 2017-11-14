@@ -23,7 +23,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         let staging = APIEnvironment(name: "Staging",
                                      secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
-                                     baseURL: URL(string: "https://qa.ams.prolific.io/v1/")!)
+                                     baseURL: URL(string: "https://staging.ams.prolific.io/v1/")!)
         
         let provider = EnvironmentProvider(currentEnvironment: staging, availableEnvironments: [staging])
         

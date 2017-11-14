@@ -28,7 +28,7 @@ public final class AlamofireNetworkProvider: NetworkProvider {
         Alamofire.request(requestURL(endpoint: endpoint),
                           method: method,
                           parameters: requestParams,
-                          encoding: URLEncoding.default,
+                          encoding: URLEncoding(destination: .queryString),
                           headers: headers).responseJSON { (response) in
                             
                             if let error = response.error {

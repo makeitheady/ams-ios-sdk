@@ -130,7 +130,9 @@ final class ContainerViewController: UIViewController, InjectedController {
 extension ContainerViewController: RefreshControlDelegate {
     
     func didFinishRefresh(completion: @escaping () -> ()) {
-        retrieveContent(handler: completion)
+        viewModel.retrieveAllContent { _ in
+            completion()
+        }
     }
 }
 
