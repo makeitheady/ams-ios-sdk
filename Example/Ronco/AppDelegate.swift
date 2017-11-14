@@ -25,7 +25,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
                         amsSecret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
                         debugMenuConfiguration: menuConfig)
         
-        return true
+        return Application().run()
     }
 
     func applicationWillResignActive(_ application: UIApplication) {

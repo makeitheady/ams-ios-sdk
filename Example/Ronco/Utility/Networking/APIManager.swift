@@ -1,0 +1,34 @@
+//
+//  APIManager.swift
+//  ProlificAMSPrototype
+//
+//  Created by Scott Mehus on 7/5/16.
+//  Copyright © 2016 Prolific Interactive. All rights reserved.
+//
+
+import Foundation
+import Alamofire
+
+typealias Headers = [String: String]
+
+internal struct APIManager: DataRetriever {
+    
+    var headers: Headers {
+        return [:]
+    }
+    
+    func executeRequest<T: Decodable>(router: Router, completion: @escaping (Result<T>) -> ()) {
+        Alamofire.request(router.requestUrl,
+                          method: router.method,
+                          parameters: router.parameters,
+                          encoding: router.encoding,
+                          headers: headers).responseJSON { (response) in
+                            
+                            if let error = response.error {
+                                completion(Result.failure(error))
+                            } else {
+                                response.data?.deserializeObject(completion: completion)
+                            }                            
+        }
+    }
+}
