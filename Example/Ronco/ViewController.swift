@@ -1,9 +1,9 @@
 //
 //  ViewController.swift
-//  RoncoExample
+//  Ronco
 //
-//  Created by Jonathan Samudio on 11/8/17.
-//  Copyright © 2017 Jonathan Samudio. All rights reserved.
+//  Created by Jonathan Samudio on 11/14/2017.
+//  Copyright (c) 2017 Jonathan Samudio. All rights reserved.
 //
 
 import UIKit
@@ -19,7 +19,6 @@ class ViewController: UIViewController {
         super.didReceiveMemoryWarning()
         // Dispose of any resources that can be recreated.
     }
-
 
 }
 
