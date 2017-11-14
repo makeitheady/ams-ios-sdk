@@ -11,7 +11,7 @@ import CryptoSwift
 
 extension Date {
     
-    /// SHA1 has and formatted date.
+    /// SHA1 hash and formatted date.
     ///
     /// - Parameter secret: AMS secret to hash date with.
     /// - Returns: Formatted date and hashed date.
