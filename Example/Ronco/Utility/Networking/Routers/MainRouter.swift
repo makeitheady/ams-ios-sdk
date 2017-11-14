@@ -20,7 +20,7 @@ internal enum MainEndpoint {
             return "killswitch/status/demo/ios"
         case .Features:
             #if INTERNAL
-            return "demo/v1/navigation/all.json"
+            return "demo/all.json"
             #else
                 guard let infoDictionary = Bundle.main.infoDictionary,
                     let bundleName: String = infoDictionary["CFBundleName"] as? String,
