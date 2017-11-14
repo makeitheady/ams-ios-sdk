@@ -411,15 +411,15 @@
 		607FACD21AFB9204008FA782 /* Example for Ronco */ = {
 			isa = PBXGroup;
 			children = (
-				2075063D1FBB5B1500E63B68 /* Resources */,
-				2075062E1FBB59BC00E63B68 /* ViewModels */,
-				207505D91FBB590C00E63B68 /* Utility */,
-				207505D61FBB58CA00E63B68 /* SupportingFiles */,
-				207505C71FBB58BB00E63B68 /* Models */,
+				607FACD51AFB9204008FA782 /* AppDelegate.swift */,
 				207505C31FBB588B00E63B68 /* Base.Iproj */,
 				207505B01FBB587A00E63B68 /* Features */,
-				607FACD51AFB9204008FA782 /* AppDelegate.swift */,
+				207505C71FBB58BB00E63B68 /* Models */,
+				2075063D1FBB5B1500E63B68 /* Resources */,
+				207505D61FBB58CA00E63B68 /* SupportingFiles */,
+				207505D91FBB590C00E63B68 /* Utility */,
 				607FACD71AFB9204008FA782 /* ViewController.swift */,
+				2075062E1FBB59BC00E63B68 /* ViewModels */,
 			);
 			name = "Example for Ronco";
 			path = Ronco;
