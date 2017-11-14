@@ -10,17 +10,10 @@ import Alamofire
 
 public final class AlamofireNetworkProvider: NetworkProvider {
     
-    public let baseUrl: URL
+    public let environment: APIEnvironment
     
-    private let amsSecret: String
-    private var baseParams: Parameters {
-        return ["date": dateString,
-                "hash": hashedDate]
-    }
-    
-    public init(baseUrl: URL, amsSecret: String) {
-        self.baseUrl = baseUrl
-        self.amsSecret = amsSecret
+    public init(environment: APIEnvironment) {
+        self.environment = environment
     }
     
     public func load<T: Decodable>(endpoint: String,
@@ -30,11 +23,11 @@ public final class AlamofireNetworkProvider: NetworkProvider {
                                    completion: @escaping (Result<T>) -> ()) {
         
         guard let endpoint = endpoint.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
-            let url = URL(string: endpoint, relativeTo: baseUrl) else {
+            let url = URL(string: endpoint, relativeTo: environment.baseURL) else {
                 return
         }
 
-        var requestParams: Parameters = baseParams
+        var requestParams: Parameters = environment.baseParams
         parameters.forEach { (k,v) in requestParams[k] = v }
         
         Alamofire.request(url,
@@ -49,16 +42,5 @@ public final class AlamofireNetworkProvider: NetworkProvider {
                                 response.data?.deserializeObject(completion: completion)
                             }
         }
-    }
-}
-
-extension AlamofireNetworkProvider {
-    
-    private var dateString: String {
-        return "Environment.defaultEnvironment.currentFormattedDate()"
-    }
-    
-    private var hashedDate: String {
-        return "Environment.defaultEnvironment.currentHashedDate()"
     }
 }

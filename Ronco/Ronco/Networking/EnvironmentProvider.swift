@@ -7,3 +7,22 @@
 //
 
 import Foundation
+
+public final class EnvironmentProvider {
+    
+    var currentEnvironment: APIEnvironment
+    var availableEnvironments: [APIEnvironment]
+    
+    init(currentEnvironment: APIEnvironment,
+         availableEnvironments: [APIEnvironment]) {
+        self.currentEnvironment = currentEnvironment
+        self.availableEnvironments = availableEnvironments
+    }
+}
+
+extension EnvironmentProvider: DebugMenuDelegate {
+    
+    func didSelect(date: Date) {
+        currentEnvironment.date = date
+    }
+}

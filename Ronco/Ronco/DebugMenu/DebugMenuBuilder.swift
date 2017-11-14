@@ -8,13 +8,17 @@
 
 import Yoshi
 
+protocol DebugMenuDelegate: class {
+    func didSelect(date: Date)
+}
+
 public final class DebugMenuBuilder {
 
-    static func build(configuration: DebugMenuConfiguration) {
+    static func build(configuration: DebugMenuConfiguration, delegate: DebugMenuDelegate?) {
         var menuItems = [YoshiGenericMenu]()
 
         if configuration.enableDateSelector {
-            menuItems.append(DebugMenuBuilder.dateSelectorMenu())
+            menuItems.append(DebugMenuBuilder.dateSelectorMenu(delegate: delegate))
         }
         
         menuItems += configuration.additionalMenuItems
@@ -25,11 +29,11 @@ public final class DebugMenuBuilder {
 
 extension DebugMenuBuilder {
     
-    private static func dateSelectorMenu() -> YoshiDateSelectorMenu {
+    private static func dateSelectorMenu(delegate: DebugMenuDelegate?) -> YoshiDateSelectorMenu {
         return DateSelectorMenu(title: "Environment Date",
                                 subtitle: nil,
                                 didUpdateDate: { (dateSelected) in
-                                    // TODO: Handle Date Update / Create Delegate.
+                                    delegate?.didSelect(date: dateSelected)
         })
     }
 }

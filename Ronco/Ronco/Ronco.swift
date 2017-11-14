@@ -11,12 +11,16 @@ import Foundation
 public final class Ronco {
     
     public static var amsNetworkProvider: NetworkProvider!
+    public static var environmentProvider: EnvironmentProvider!
     
-    public static func configure(baseURL: URL, amsSecret: String, debugMenuConfiguration: DebugMenuConfiguration? = nil) {
-        amsNetworkProvider = AlamofireNetworkProvider(baseUrl: baseURL, amsSecret: amsSecret)
+    public static func configure(environmentProvider: EnvironmentProvider,
+                                 debugMenuConfiguration: DebugMenuConfiguration? = nil) {
+        
+        self.environmentProvider = environmentProvider
+        amsNetworkProvider = AlamofireNetworkProvider(environment: environmentProvider.currentEnvironment)
         
         if let configuration = debugMenuConfiguration {
-            DebugMenuBuilder.build(configuration: configuration)
+            DebugMenuBuilder.build(configuration: configuration, delegate: environmentProvider)
         }
     }
 }
