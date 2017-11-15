@@ -25,7 +25,15 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
                                      secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
                                      baseURL: URL(string: "https://staging.ams.prolific.io/v1/")!)
         
-        let provider = EnvironmentProvider(currentEnvironment: staging, availableEnvironments: [staging])
+        let development = APIEnvironment(name: "Staging",
+                                         secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
+                                         baseURL: URL(string: "https://staging.ams.prolific.io/v1/")!)
+        
+        let release = APIEnvironment(name: "Staging",
+                                     secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
+                                     baseURL: URL(string: "https://staging.ams.prolific.io/v1/")!)
+        
+        let provider = EnvironmentProvider(currentEnvironment: staging, availableEnvironments: [staging, development, release])
         
         Ronco.configure(environmentProvider: provider, debugMenuConfiguration: menuConfig)
         
