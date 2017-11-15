@@ -28,7 +28,9 @@ public final class Ronco {
         networkProvider = AlamofireNetworkProvider(environment: environmentProvider.currentEnvironment)
         
         if let configuration = debugMenuConfiguration {
-            DebugMenuBuilder.build(configuration: configuration, delegate: environmentProvider)
+            DebugMenuBuilder.build(configuration: configuration,
+                                   environmentProvider: environmentProvider,
+                                   delegate: environmentProvider)
         }
     }
 }

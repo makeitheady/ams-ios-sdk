@@ -16,11 +16,16 @@ public final class DebugMenuBuilder {
     /// - Parameters:
     ///   - configuration: Debug menu configuration to setup the Yoshi menu.
     ///   - delegate: Optional delegate for selecting the date.
-    static func build(configuration: DebugMenuConfiguration, delegate: DebugMenuDelegate?) {
+    static func build(configuration: DebugMenuConfiguration, environmentProvider: EnvironmentProvider, delegate: DebugMenuDelegate?) {
         var menuItems = [YoshiGenericMenu]()
 
         if configuration.enableDateSelector {
             menuItems.append(DebugMenuBuilder.dateSelectorMenu(delegate: delegate))
+        }
+        
+        if configuration.enableEnvironmentSwitcher {
+            menuItems.append(DebugMenuBuilder.environmentMenu(environments: environmentProvider.availableEnvironments,
+                                                              delegate: delegate))
         }
         
         menuItems += configuration.additionalMenuItems
@@ -37,5 +42,12 @@ extension DebugMenuBuilder {
                                 didUpdateDate: { (dateSelected) in
                                     delegate?.didSelect(date: dateSelected)
         })
+    }
+    
+    private static func environmentMenu(environments: [APIEnvironment], delegate: DebugMenuDelegate?) -> YoshiSubmenu {
+        let environmentManager = YoshiEnvironmentManager(environments: environments) { (environment) in
+            delegate?.didSelect(environment: environment)
+        }
+        return YoshiEnvironmentMenu(environmentManager: environmentManager)
     }
 }

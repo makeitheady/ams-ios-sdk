@@ -36,7 +36,7 @@ TODO: Add long description of the pod here.
   #   'Ronco' => ['Ronco/Assets/*.png']
   # }
 
-    s.dependency 'Yoshi', '3.0.0-beta.1'
+    s.dependency 'Yoshi/QAKit', '3.0.0-beta.1'
     s.dependency 'Alamofire', '4.5.1'
     s.dependency 'CryptoSwift', '0.8.0'
 end

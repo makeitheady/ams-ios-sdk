@@ -1,5 +1,5 @@
 //
-//  Environment.swift
+//  APIEnvironment.swift
 //  Ronco
 //
 //  Created by Jonathan Samudio on 11/14/17.
@@ -7,21 +7,22 @@
 //
 
 import Alamofire
+import Yoshi
 
 /// Data needed for an API environment.
-public final class APIEnvironment {
+public final class APIEnvironment: YoshiEnvironment, Codable {
+    
+    /// Name of the environment. Used as a unique id.
+    public var name: String
+    
+    /// Base url of the environment.
+    public var baseURL: URL
     
     /// Date of the current api environment.
     var date = Date()
     
-    /// Name of the environment. Used as a unique id.
-    var name: String
-    
     /// AMS Secret used to encrypt date.
     var secret: String
-    
-    /// Base url of the environment.
-    var baseURL: URL
     
     /// Base params of the application, used to bundle encryption.
     var baseParams: Parameters {
