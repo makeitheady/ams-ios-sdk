@@ -13,7 +13,6 @@ final class ContainerViewController: UIViewController, InjectedController {
     
     var viewModel: ContainerViewModel! {
         didSet {
-            checkAppVersion()
             retrieveContent()
         }
     }
@@ -79,32 +78,6 @@ final class ContainerViewController: UIViewController, InjectedController {
         }
     }
     
-    private func checkAppVersion() {
-        viewModel.checkAppVersion { [weak self] (state) in
-            guard let strongSelf = self else {
-                return
-            }
-            
-            if state == AppState.Inactive(message: "", retry: 1) || state == AppState.NeedsUpdate(message: "", retry: 1) {
-                
-                self?.retry(interval: state.retryInterval)
-                
-                if !strongSelf.killSwitchPresented {
-                    let controller: KillSwitchViewController = KillSwitchViewController.parentStoryboard.instantiateViewController()
-                    controller.appState = state
-                    self?.present(controller, animated: true, completion: nil)
-                    self?.killSwitchPresented = true
-                }
-
-            } else {
-                if strongSelf.killSwitchPresented {
-                    strongSelf.killSwitchPresented = false
-                    strongSelf.dismiss(animated: true, completion: nil)
-                }
-            }
-        }
-    }
-    
     private func retry(interval: Int) {
 //        let time = DispatchTime.now(dispatch_time_t(DispatchTime.now()), Int64(interval) * Int64(NSEC_PER_SEC))
 //        dispatch_after(time, dispatch_get_main_queue()) {
@@ -122,7 +95,6 @@ final class ContainerViewController: UIViewController, InjectedController {
     }
     
     @IBAction private func refreshData(sender: AnyObject) {
-        checkAppVersion()
         retrieveContent()
     }
 }

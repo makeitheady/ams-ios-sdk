@@ -39,4 +39,5 @@ TODO: Add long description of the pod here.
     s.dependency 'Yoshi', '3.0.0-beta.1'
     s.dependency 'Alamofire', '4.5.1'
     s.dependency 'CryptoSwift', '0.8.0'
+    s.dependency 'Bellerophon', '1.0.3'
 end

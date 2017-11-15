@@ -9,7 +9,6 @@
 /* Begin PBXBuildFile section */
 		207505BA1FBB588600E63B68 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505B11FBB588600E63B68 /* DetailViewController.swift */; };
 		207505BB1FBB588600E63B68 /* FeaturedHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505B21FBB588600E63B68 /* FeaturedHeaderView.swift */; };
-		207505BC1FBB588600E63B68 /* KillSwitchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505B31FBB588600E63B68 /* KillSwitchViewController.swift */; };
 		207505BD1FBB588600E63B68 /* FeaturedViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505B41FBB588600E63B68 /* FeaturedViewController.swift */; };
 		207505BE1FBB588600E63B68 /* RootTabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505B51FBB588600E63B68 /* RootTabBarViewController.swift */; };
 		207505BF1FBB588600E63B68 /* CategoryCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505B61FBB588600E63B68 /* CategoryCell.swift */; };
@@ -23,7 +22,6 @@
 		207505D21FBB58C900E63B68 /* FeaturePromotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505CB1FBB58C900E63B68 /* FeaturePromotion.swift */; };
 		207505D31FBB58C900E63B68 /* Image.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505CC1FBB58C900E63B68 /* Image.swift */; };
 		207505D41FBB58C900E63B68 /* Feature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505CD1FBB58C900E63B68 /* Feature.swift */; };
-		207505D51FBB58C900E63B68 /* KillSwitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505CE1FBB58C900E63B68 /* KillSwitch.swift */; };
 		207505E11FBB594500E63B68 /* ApplicationStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505E01FBB594500E63B68 /* ApplicationStyle.swift */; };
 		207505E31FBB594E00E63B68 /* Error.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505E21FBB594E00E63B68 /* Error.swift */; };
 		207505F11FBB595700E63B68 /* NSDate+Crypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207505E41FBB595600E63B68 /* NSDate+Crypto.swift */; };
@@ -94,7 +92,6 @@
 /* Begin PBXFileReference section */
 		207505B11FBB588600E63B68 /* DetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DetailViewController.swift; path = Features/DetailViewController.swift; sourceTree = "<group>"; };
 		207505B21FBB588600E63B68 /* FeaturedHeaderView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = FeaturedHeaderView.swift; path = Features/FeaturedHeaderView.swift; sourceTree = "<group>"; };
-		207505B31FBB588600E63B68 /* KillSwitchViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitchViewController.swift; path = Features/KillSwitchViewController.swift; sourceTree = "<group>"; };
 		207505B41FBB588600E63B68 /* FeaturedViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = FeaturedViewController.swift; path = Features/FeaturedViewController.swift; sourceTree = "<group>"; };
 		207505B51FBB588600E63B68 /* RootTabBarViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RootTabBarViewController.swift; path = Features/RootTabBarViewController.swift; sourceTree = "<group>"; };
 		207505B61FBB588600E63B68 /* CategoryCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = CategoryCell.swift; path = Features/CategoryCell.swift; sourceTree = "<group>"; };
@@ -108,7 +105,6 @@
 		207505CB1FBB58C900E63B68 /* FeaturePromotion.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = FeaturePromotion.swift; path = Models/FeaturePromotion.swift; sourceTree = "<group>"; };
 		207505CC1FBB58C900E63B68 /* Image.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Image.swift; path = Models/Image.swift; sourceTree = "<group>"; };
 		207505CD1FBB58C900E63B68 /* Feature.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Feature.swift; path = Models/Feature.swift; sourceTree = "<group>"; };
-		207505CE1FBB58C900E63B68 /* KillSwitch.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitch.swift; path = Models/KillSwitch.swift; sourceTree = "<group>"; };
 		207505E01FBB594500E63B68 /* ApplicationStyle.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ApplicationStyle.swift; path = Utility/Appearance/ApplicationStyle.swift; sourceTree = "<group>"; };
 		207505E21FBB594E00E63B68 /* Error.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Error.swift; path = Utility/Errors/Error.swift; sourceTree = "<group>"; };
 		207505E41FBB595600E63B68 /* NSDate+Crypto.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = "NSDate+Crypto.swift"; path = "Utility/Extensions/NSDate+Crypto.swift"; sourceTree = "<group>"; };
@@ -173,10 +169,12 @@
 		7F699FDEC7F15EFBEBFB2926 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 		8AF059BC6F263F89E99DB890 /* Pods_Ronco_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		90B5D841C111BE854DD886DA /* Pods-Ronco_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.release.xcconfig"; sourceTree = "<group>"; };
+		92CDC2864111FFB8BAE0A848 /* Pods-Ronco_Example.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.alpha.xcconfig"; sourceTree = "<group>"; };
 		A731CDD0B4FEC9D5B5B908A6 /* Pods-Ronco_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		C5333CF3B4B4F5CACA2F0140 /* Pods-Ronco_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		D2133570D49476151148CA30 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
 		F94021ED5AE94181B49C2A20 /* Pods-Ronco_Example.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.alpha.xcconfig"; sourceTree = "<group>"; };
+		EA12FA4AA3BD6F3905728134 /* Pods-Ronco_Tests.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.alpha.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -208,7 +206,6 @@
 				207505B71FBB588600E63B68 /* FeaturedCell.swift */,
 				207505B21FBB588600E63B68 /* FeaturedHeaderView.swift */,
 				207505B41FBB588600E63B68 /* FeaturedViewController.swift */,
-				207505B31FBB588600E63B68 /* KillSwitchViewController.swift */,
 				207505B51FBB588600E63B68 /* RootTabBarViewController.swift */,
 				207505B81FBB588600E63B68 /* ShopViewController.swift */,
 			);
@@ -232,7 +229,6 @@
 				207505CD1FBB58C900E63B68 /* Feature.swift */,
 				207505CB1FBB58C900E63B68 /* FeaturePromotion.swift */,
 				207505CC1FBB58C900E63B68 /* Image.swift */,
-				207505CE1FBB58C900E63B68 /* KillSwitch.swift */,
 				207505C81FBB58C800E63B68 /* Setting.swift */,
 			);
 			name = Models;
@@ -389,6 +385,8 @@
 				A731CDD0B4FEC9D5B5B908A6 /* Pods-Ronco_Tests.release.xcconfig */,
 				F94021ED5AE94181B49C2A20 /* Pods-Ronco_Example.alpha.xcconfig */,
 				33CDC910E53665693D62CEAC /* Pods-Ronco_Tests.alpha.xcconfig */,
+				92CDC2864111FFB8BAE0A848 /* Pods-Ronco_Example.alpha.xcconfig */,
+				EA12FA4AA3BD6F3905728134 /* Pods-Ronco_Tests.alpha.xcconfig */,
 			);
 			name = Pods;
 			sourceTree = "<group>";
@@ -620,7 +618,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
 			showEnvVarsInLog = 0;
 		};
 		B6E6FC5982F729AD104A368F /* [CP] Embed Pods Frameworks */ = {
@@ -686,7 +684,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -748,14 +746,12 @@
 				2075062D1FBB59B200E63B68 /* AppInjector.swift in Sources */,
 				207505F21FBB595700E63B68 /* SegmentControl.swift in Sources */,
 				207505C01FBB588600E63B68 /* FeaturedCell.swift in Sources */,
-				207505D51FBB58C900E63B68 /* KillSwitch.swift in Sources */,
 				207505F41FBB595700E63B68 /* UIColor+AMS.swift in Sources */,
 				207506171FBB598300E63B68 /* CollectionViewCell.swift in Sources */,
 				2075060C1FBB597B00E63B68 /* MainStore.swift in Sources */,
 				2075060D1FBB597B00E63B68 /* Store.swift in Sources */,
 				207505BD1FBB588600E63B68 /* FeaturedViewController.swift in Sources */,
 				2075063C1FBB59C700E63B68 /* FeaturedViewModel.swift in Sources */,
-				207505BC1FBB588600E63B68 /* KillSwitchViewController.swift in Sources */,
 				2075062C1FBB59B200E63B68 /* AnalyticsManager.swift in Sources */,
 				207506011FBB596100E63B68 /* Environment.swift in Sources */,
 				207506081FBB597000E63B68 /* MainRouter.swift in Sources */,
@@ -856,6 +852,7 @@
 		207506471FBB5ECF00E63B68 /* Alpha */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = F94021ED5AE94181B49C2A20 /* Pods-Ronco_Example.alpha.xcconfig */;
+			baseConfigurationReference = 92CDC2864111FFB8BAE0A848 /* Pods-Ronco_Example.alpha.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Ronco/SupportingFiles/Info.plist;
@@ -873,6 +870,7 @@
 		207506481FBB5ECF00E63B68 /* Alpha */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 33CDC910E53665693D62CEAC /* Pods-Ronco_Tests.alpha.xcconfig */;
+			baseConfigurationReference = EA12FA4AA3BD6F3905728134 /* Pods-Ronco_Tests.alpha.xcconfig */;
 			buildSettings = {
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(SDKROOT)/Developer/Library/Frameworks",

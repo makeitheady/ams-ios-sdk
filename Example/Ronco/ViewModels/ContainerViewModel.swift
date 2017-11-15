@@ -44,17 +44,6 @@ final class ContainerViewModel: ViewModel {
         fatalError("Should not use this initializer")
     }
     
-    func checkAppVersion(state: @escaping (AppState) -> Void) {
-        store.checkAppVersion { (result) in
-            switch result {
-            case .success(let killSwitch):
-                state(killSwitch.state())
-            case .failure:
-                state(.Active)
-            }
-        }
-    }
-    
     func retrieveAllContent(completed: @escaping (Content) -> Void) {
         store.getAllContent { (result) in
             switch result {
