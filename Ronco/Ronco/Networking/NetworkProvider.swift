@@ -10,9 +10,7 @@ import Foundation
 import Alamofire
 
 public protocol NetworkProvider {
-    
-    var environmentProvider: EnvironmentProvider { get }
-    
+        
     func load<T: Decodable>(endpoint: String,
                             method: HTTPMethod,
                             parameters: Parameters?,

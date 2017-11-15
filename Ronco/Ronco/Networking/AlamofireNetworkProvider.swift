@@ -10,7 +10,7 @@ import Alamofire
 
 public final class AlamofireNetworkProvider: NetworkProvider {
     
-    public let environmentProvider: EnvironmentProvider
+    let environmentProvider: EnvironmentProvider
     
     public init(environmentProvider: EnvironmentProvider) {
         self.environmentProvider = environmentProvider
