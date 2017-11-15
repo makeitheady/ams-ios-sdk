@@ -11,26 +11,43 @@ import UIKit
 final class DefaultKillSwitchView: UIView {
 
     fileprivate let label = UILabel()
+    fileprivate let imageView = UIImageView()
+    fileprivate let viewModel: KillSwitchViewModel
 
-    init() {
+    /// Initalizer
+    ///
+    /// - Parameter viewModel: `KillSwitchViewModel` to drive UI
+    init(viewModel: KillSwitchViewModel) {
+        self.viewModel = viewModel
         super.init(frame: .zero)
-        backgroundColor = .green
-        setupLabel()
+        commonInit()
     }
 
     required init?(coder aDecoder: NSCoder) {
+        viewModel = .defaultViewModel()
         super.init(coder: aDecoder)
+        commonInit()
+    }
+
+    fileprivate func commonInit() {
+        backgroundColor = .black
+        setupLabel()
+        setupImageView()
+    }
+
+    fileprivate func setupImageView() {
+        addSubview(imageView)
+        imageView.image = viewModel.image
+        imageView.contentMode = .center
+        imageView.snap(centerX: 0, centerY: -40)
     }
 
     fileprivate func setupLabel() {
         addSubview(label)
         label.numberOfLines = 0
+        label.textColor = .white
         label.textAlignment = .center
-        label.translatesAutoresizingMaskIntoConstraints = false
-        label.leadingAnchor.constraint(equalTo: layoutMarginsGuide.leadingAnchor).isActive = true
-        label.trailingAnchor.constraint(equalTo: layoutMarginsGuide.trailingAnchor).isActive = true
-        label.centerYAnchor.constraint(equalTo: layoutMarginsGuide.centerYAnchor).isActive = true
-        label.text = "Kill Switch"
+        label.snap(leading: 40, trailing: 40, centerY: 20)
     }
 
 }
@@ -38,7 +55,7 @@ final class DefaultKillSwitchView: UIView {
 extension DefaultKillSwitchView: KillSwitchManipulator {
 
     func update(text: String) {
-        label.text = text
+        label.attributedText = NSAttributedString(string: text, attributes: viewModel.labelAttributes)
     }
 
 }
