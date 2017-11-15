@@ -15,4 +15,9 @@ protocol DebugMenuDelegate: class {
     ///
     /// - Parameter date: Date selected by the user.
     func didSelect(date: Date)
+    
+    /// Called when an environment is selected.
+    ///
+    /// - Parameter environment: Selected environment.
+    func didSelect(environment: APIEnvironment)
 }

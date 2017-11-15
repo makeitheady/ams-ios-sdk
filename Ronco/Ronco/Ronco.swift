@@ -30,10 +30,12 @@ public final class Ronco {
                                  killSwitchConfiguration: KillSwitchConfiguration? = nil) {
         
         self.environmentProvider = environmentProvider
-        networkProvider = AlamofireNetworkProvider(environment: environmentProvider.currentEnvironment)
+        networkProvider = AlamofireNetworkProvider(environmentProvider: environmentProvider)
         
         if let configuration = debugMenuConfiguration {
-            DebugMenuBuilder.build(configuration: configuration, delegate: environmentProvider)
+            DebugMenuBuilder.build(configuration: configuration,
+                                   environmentProvider: environmentProvider,
+                                   delegate: environmentProvider)
         }
 
         if let configuration = killSwitchConfiguration {

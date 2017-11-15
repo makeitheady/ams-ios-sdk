@@ -7,7 +7,6 @@
 //
 
 import UIKit
-import Yoshi
 
 /// Root tab bar controller
 final class RootTabBarViewController: UITabBarController {

@@ -55,7 +55,6 @@
 		2075061F1FBB598E00E63B68 /* UnderlinedSegmentControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075061D1FBB598E00E63B68 /* UnderlinedSegmentControl.swift */; };
 		207506271FBB59B200E63B68 /* MParticleProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207506201FBB59B100E63B68 /* MParticleProvider.swift */; };
 		207506281FBB59B200E63B68 /* Hockey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207506211FBB59B100E63B68 /* Hockey.swift */; };
-		207506291FBB59B200E63B68 /* EnvironmentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207506221FBB59B100E63B68 /* EnvironmentManager.swift */; };
 		2075062A1FBB59B200E63B68 /* Application.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207506231FBB59B100E63B68 /* Application.swift */; };
 		2075062B1FBB59B200E63B68 /* BuildDeployer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207506241FBB59B100E63B68 /* BuildDeployer.swift */; };
 		2075062C1FBB59B200E63B68 /* AnalyticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207506251FBB59B100E63B68 /* AnalyticsManager.swift */; };
@@ -138,7 +137,6 @@
 		2075061D1FBB598E00E63B68 /* UnderlinedSegmentControl.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = UnderlinedSegmentControl.swift; path = Utility/Shared/UnderlinedSegmentControl.swift; sourceTree = "<group>"; };
 		207506201FBB59B100E63B68 /* MParticleProvider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = MParticleProvider.swift; path = Utility/MParticleProvider.swift; sourceTree = "<group>"; };
 		207506211FBB59B100E63B68 /* Hockey.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Hockey.swift; path = Utility/Hockey.swift; sourceTree = "<group>"; };
-		207506221FBB59B100E63B68 /* EnvironmentManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = EnvironmentManager.swift; path = Utility/EnvironmentManager.swift; sourceTree = "<group>"; };
 		207506231FBB59B100E63B68 /* Application.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Application.swift; path = Utility/Application.swift; sourceTree = "<group>"; };
 		207506241FBB59B100E63B68 /* BuildDeployer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = BuildDeployer.swift; path = Utility/BuildDeployer.swift; sourceTree = "<group>"; };
 		207506251FBB59B100E63B68 /* AnalyticsManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AnalyticsManager.swift; path = Utility/AnalyticsManager.swift; sourceTree = "<group>"; };
@@ -249,7 +247,6 @@
 				207506261FBB59B200E63B68 /* AppInjector.swift */,
 				207506231FBB59B100E63B68 /* Application.swift */,
 				207506241FBB59B100E63B68 /* BuildDeployer.swift */,
-				207506221FBB59B100E63B68 /* EnvironmentManager.swift */,
 				207506211FBB59B100E63B68 /* Hockey.swift */,
 				207506201FBB59B100E63B68 /* MParticleProvider.swift */,
 				207505DF1FBB593B00E63B68 /* Shared */,
@@ -697,7 +694,6 @@
 				207506031FBB596100E63B68 /* DataRetriever.swift in Sources */,
 				207506151FBB598300E63B68 /* DataSourceProvider.swift in Sources */,
 				207505FB1FBB595700E63B68 /* UIFont+AMS.swift in Sources */,
-				207506291FBB59B200E63B68 /* EnvironmentManager.swift in Sources */,
 				207506161FBB598300E63B68 /* ViewModelBindable.swift in Sources */,
 				207505F91FBB595700E63B68 /* ViewController+Storyboard.swift in Sources */,
 				207506371FBB59C700E63B68 /* ViewModel.swift in Sources */,
