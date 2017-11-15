@@ -15,6 +15,7 @@ public final class DebugMenuBuilder {
     ///
     /// - Parameters:
     ///   - configuration: Debug menu configuration to setup the Yoshi menu.
+    ///   - environmentProvider: Contains the environments of the application and handles when the environment is switched.
     ///   - delegate: Optional delegate for selecting the date.
     static func build(configuration: DebugMenuConfiguration, environmentProvider: EnvironmentProvider, delegate: DebugMenuDelegate?) {
         var menuItems = [YoshiGenericMenu]()
