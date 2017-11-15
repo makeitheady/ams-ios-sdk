@@ -11,7 +11,7 @@ import Alamofire
 
 public protocol NetworkProvider {
     
-    var environment: APIEnvironment { get }
+    var environmentProvider: EnvironmentProvider { get }
     
     func load<T: Decodable>(endpoint: String,
                             method: HTTPMethod,

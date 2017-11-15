@@ -10,10 +10,10 @@ import Alamofire
 
 public final class AlamofireNetworkProvider: NetworkProvider {
     
-    public let environment: APIEnvironment
+    public let environmentProvider: EnvironmentProvider
     
-    public init(environment: APIEnvironment) {
-        self.environment = environment
+    public init(environmentProvider: EnvironmentProvider) {
+        self.environmentProvider = environmentProvider
     }
     
     public func load<T: Decodable>(endpoint: String,
@@ -23,7 +23,7 @@ public final class AlamofireNetworkProvider: NetworkProvider {
                                    completion: @escaping (Result<T>) -> ()) {
         
         var requestParams: Parameters = parameters ?? [:]
-        environment.baseParams.forEach { (k,v) in requestParams[k] = v }
+        environmentProvider.currentEnvironment.baseParams.forEach { (k,v) in requestParams[k] = v }
         
         Alamofire.request(requestURL(endpoint: endpoint),
                           method: method,
@@ -44,7 +44,7 @@ private extension AlamofireNetworkProvider {
     
     func requestURL(endpoint: String) -> URL {
         guard let endpoint = endpoint.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
-            let url = URL(string: endpoint, relativeTo: environment.baseURL) else {
+            let url = URL(string: endpoint, relativeTo: environmentProvider.currentEnvironment.baseURL) else {
                 fatalError("Request url is not a valid url")
         }
         return url

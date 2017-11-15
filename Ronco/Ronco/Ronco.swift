@@ -25,7 +25,7 @@ public final class Ronco {
                                  debugMenuConfiguration: DebugMenuConfiguration? = nil) {
         
         self.environmentProvider = environmentProvider
-        networkProvider = AlamofireNetworkProvider(environment: environmentProvider.currentEnvironment)
+        networkProvider = AlamofireNetworkProvider(environmentProvider: environmentProvider)
         
         if let configuration = debugMenuConfiguration {
             DebugMenuBuilder.build(configuration: configuration,
