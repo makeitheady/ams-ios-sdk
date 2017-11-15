@@ -21,9 +21,13 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
                                                 additionalMenuItems: [],
                                                 invocations: [.shakeMotionGesture])
         
-        Ronco.configure(baseURL: URL(string: "http://qa.cms.prolific.io/")!,
-                        amsSecret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
-                        debugMenuConfiguration: menuConfig)
+        let staging = APIEnvironment(name: "Staging",
+                                     secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
+                                     baseURL: URL(string: "https://staging.ams.prolific.io/v1/")!)
+        
+        let provider = EnvironmentProvider(currentEnvironment: staging, availableEnvironments: [staging])
+        
+        Ronco.configure(environmentProvider: provider, debugMenuConfiguration: menuConfig)
         
         return Application().run()
     }

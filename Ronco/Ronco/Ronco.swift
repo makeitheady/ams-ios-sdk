@@ -10,13 +10,25 @@ import Foundation
 
 public final class Ronco {
     
-    public static var amsNetworkProvider: NetworkProvider!
+    /// Network provider of the SDK, handles AMS requests.
+    public static var networkProvider: NetworkProvider!
     
-    public static func configure(baseURL: URL, amsSecret: String, debugMenuConfiguration: DebugMenuConfiguration? = nil) {
-        amsNetworkProvider = AlamofireNetworkProvider(baseUrl: baseURL, amsSecret: amsSecret)
+    /// Application environment provider. Contains environments of the application.
+    public static var environmentProvider: EnvironmentProvider!
+    
+    /// Configures the Ronco SDK with the given parameters.
+    ///
+    /// - Parameters:
+    ///   - environmentProvider: Contains the applications environments.
+    ///   - debugMenuConfiguration: Yoshi menu configuration.
+    public static func configure(environmentProvider: EnvironmentProvider,
+                                 debugMenuConfiguration: DebugMenuConfiguration? = nil) {
+        
+        self.environmentProvider = environmentProvider
+        networkProvider = AlamofireNetworkProvider(environment: environmentProvider.currentEnvironment)
         
         if let configuration = debugMenuConfiguration {
-            DebugMenuBuilder.build(configuration: configuration)
+            DebugMenuBuilder.build(configuration: configuration, delegate: environmentProvider)
         }
     }
 }

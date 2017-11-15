@@ -27,7 +27,7 @@ final class FeaturedViewController: UIViewController, InjectedController {
         super.viewDidAppear(animated)
         
         if let refreshControl = refreshControl {
-            tableView.addSubview(refreshControl)
+            tableView.refreshControl = refreshControl
         }
     }
 
@@ -38,7 +38,7 @@ final class FeaturedViewController: UIViewController, InjectedController {
 
 extension FeaturedViewController: UITableViewDataSource {
     
-    func numberOfSectionsInTableView(tableView: UITableView) -> Int {
+    func numberOfSections(in tableView: UITableView) -> Int {
         return viewModel.numberOfSections
     }
     

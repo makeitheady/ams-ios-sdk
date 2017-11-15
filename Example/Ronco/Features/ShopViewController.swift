@@ -32,7 +32,7 @@ final class ShopViewController: UIViewController, InjectedController {
         }
         
         if let refreshControl = refreshControl {
-            collectionView.addSubview(refreshControl)
+            collectionView.refreshControl = refreshControl
         }
     }
     

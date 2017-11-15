@@ -72,7 +72,6 @@
 		207506411FBB5B1E00E63B68 /* Graphik-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2075063E1FBB5B1E00E63B68 /* Graphik-Regular.otf */; };
 		207506421FBB5B1E00E63B68 /* FoundersGrotesk-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2075063F1FBB5B1E00E63B68 /* FoundersGrotesk-Bold.otf */; };
 		207506431FBB5B1E00E63B68 /* Graphik-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 207506401FBB5B1E00E63B68 /* Graphik-Medium.otf */; };
-		207506451FBB5B7000E63B68 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 207506441FBB5B7000E63B68 /* Info.plist */; };
 		607FACD61AFB9204008FA782 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD51AFB9204008FA782 /* AppDelegate.swift */; };
 		607FACD81AFB9204008FA782 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD71AFB9204008FA782 /* ViewController.swift */; };
 		607FACDB1AFB9204008FA782 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 607FACD91AFB9204008FA782 /* Main.storyboard */; };
@@ -159,6 +158,7 @@
 		207506401FBB5B1E00E63B68 /* Graphik-Medium.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium.otf"; sourceTree = "<group>"; };
 		207506441FBB5B7000E63B68 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = SupportingFiles/Info.plist; sourceTree = "<group>"; };
 		2251E33A525E5E8D0AF52FBD /* Pods_Ronco_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		33CDC910E53665693D62CEAC /* Pods-Ronco_Tests.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.alpha.xcconfig"; sourceTree = "<group>"; };
 		389C9E89843760679081D0E4 /* Pods-Ronco_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.debug.xcconfig"; sourceTree = "<group>"; };
 		607FACD01AFB9204008FA782 /* Ronco_Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ronco_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		607FACD51AFB9204008FA782 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -174,6 +174,7 @@
 		A731CDD0B4FEC9D5B5B908A6 /* Pods-Ronco_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		C5333CF3B4B4F5CACA2F0140 /* Pods-Ronco_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		D2133570D49476151148CA30 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
+		F94021ED5AE94181B49C2A20 /* Pods-Ronco_Example.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.alpha.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -383,6 +384,8 @@
 				90B5D841C111BE854DD886DA /* Pods-Ronco_Example.release.xcconfig */,
 				389C9E89843760679081D0E4 /* Pods-Ronco_Tests.debug.xcconfig */,
 				A731CDD0B4FEC9D5B5B908A6 /* Pods-Ronco_Tests.release.xcconfig */,
+				F94021ED5AE94181B49C2A20 /* Pods-Ronco_Example.alpha.xcconfig */,
+				33CDC910E53665693D62CEAC /* Pods-Ronco_Tests.alpha.xcconfig */,
 			);
 			name = Pods;
 			sourceTree = "<group>";
@@ -552,7 +555,6 @@
 			files = (
 				207505C61FBB58A900E63B68 /* LaunchScreen.storyboard in Resources */,
 				607FACDB1AFB9204008FA782 /* Main.storyboard in Resources */,
-				207506451FBB5B7000E63B68 /* Info.plist in Resources */,
 				207506431FBB5B1E00E63B68 /* Graphik-Medium.otf in Resources */,
 				207506411FBB5B1E00E63B68 /* Graphik-Regular.otf in Resources */,
 				207506421FBB5B1E00E63B68 /* FoundersGrotesk-Bold.otf in Resources */,
@@ -849,10 +851,11 @@
 		};
 		207506471FBB5ECF00E63B68 /* Alpha */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C5333CF3B4B4F5CACA2F0140 /* Pods-Ronco_Example.debug.xcconfig */;
+			baseConfigurationReference = F94021ED5AE94181B49C2A20 /* Pods-Ronco_Example.alpha.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Ronco/SupportingFiles/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"INTERNAL\"";
@@ -865,7 +868,7 @@
 		};
 		207506481FBB5ECF00E63B68 /* Alpha */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 389C9E89843760679081D0E4 /* Pods-Ronco_Tests.debug.xcconfig */;
+			baseConfigurationReference = 33CDC910E53665693D62CEAC /* Pods-Ronco_Tests.alpha.xcconfig */;
 			buildSettings = {
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(SDKROOT)/Developer/Library/Frameworks",
@@ -989,6 +992,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Ronco/SupportingFiles/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"INTERNAL\"";
@@ -1005,6 +1009,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Ronco/SupportingFiles/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"RELEASE\"";

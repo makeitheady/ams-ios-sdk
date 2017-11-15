@@ -10,36 +10,24 @@ import Alamofire
 
 public final class AlamofireNetworkProvider: NetworkProvider {
     
-    public let baseUrl: URL
+    public let environment: APIEnvironment
     
-    private let amsSecret: String
-    private var baseParams: Parameters {
-        return ["date": dateString,
-                "hash": hashedDate]
-    }
-    
-    public init(baseUrl: URL, amsSecret: String) {
-        self.baseUrl = baseUrl
-        self.amsSecret = amsSecret
+    public init(environment: APIEnvironment) {
+        self.environment = environment
     }
     
     public func load<T: Decodable>(endpoint: String,
                                    method: HTTPMethod,
-                                   parameters: Parameters,
+                                   parameters: Parameters?,
                                    headers: [String : String]?,
                                    completion: @escaping (Result<T>) -> ()) {
         
-        guard let endpoint = endpoint.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
-            let url = URL(string: endpoint, relativeTo: baseUrl) else {
-                return
-        }
-
-        var requestParams: Parameters = baseParams
-        parameters.forEach { (k,v) in requestParams[k] = v }
+        var requestParams: Parameters = parameters ?? [:]
+        environment.baseParams.forEach { (k,v) in requestParams[k] = v }
         
-        Alamofire.request(url,
+        Alamofire.request(requestURL(endpoint: endpoint),
                           method: method,
-                          parameters: parameters,
+                          parameters: requestParams,
                           encoding: URLEncoding.default,
                           headers: headers).responseJSON { (response) in
                             
@@ -52,13 +40,13 @@ public final class AlamofireNetworkProvider: NetworkProvider {
     }
 }
 
-extension AlamofireNetworkProvider {
+private extension AlamofireNetworkProvider {
     
-    private var dateString: String {
-        return "Environment.defaultEnvironment.currentFormattedDate()"
-    }
-    
-    private var hashedDate: String {
-        return "Environment.defaultEnvironment.currentHashedDate()"
+    func requestURL(endpoint: String) -> URL {
+        guard let endpoint = endpoint.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
+            let url = URL(string: endpoint, relativeTo: environment.baseURL) else {
+                fatalError("Request url is not a valid url")
+        }
+        return url
     }
 }

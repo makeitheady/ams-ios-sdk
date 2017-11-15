@@ -11,11 +11,11 @@ import Alamofire
 
 public protocol NetworkProvider {
     
-    var baseUrl: URL { get }
+    var environment: APIEnvironment { get }
     
     func load<T: Decodable>(endpoint: String,
                             method: HTTPMethod,
-                            parameters: Parameters,
+                            parameters: Parameters?,
                             headers: [String : String]?,
                             completion: @escaping (Result<T>) -> ())
 }
