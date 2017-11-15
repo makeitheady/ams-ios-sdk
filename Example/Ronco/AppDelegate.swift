@@ -23,7 +23,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         let development = APIEnvironment(name: "Development",
                                          secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
-                                         baseURL: URL(string: "http://qa.cms.prolific.io/v1/")!)
+                                         baseURL: URL(string: "http://qa.ams.prolific.io/v1/")!)
         
         let staging = APIEnvironment(name: "Staging",
                                      secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
@@ -31,7 +31,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         let release = APIEnvironment(name: "Release",
                                      secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
-                                     baseURL: URL(string: "http://static.cms.prolific.io/v1/")!)
+                                     baseURL: URL(string: "http://static.ams.prolific.io/v1/")!)
         
         let provider = EnvironmentProvider(currentEnvironment: staging, availableEnvironments: [development, staging, release])
         
