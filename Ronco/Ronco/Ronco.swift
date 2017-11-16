@@ -11,7 +11,7 @@ import Foundation
 public final class Ronco {
     
     /// Network provider of the SDK, handles AMS requests.
-    public static var networkProvider: NetworkProvider!
+    public static var network: NetworkProvider!
     
     /// Manages Kill Switch for SDK
     public static var killSwitchManager: KillSwitchManager?
@@ -30,7 +30,7 @@ public final class Ronco {
                                  killSwitchConfiguration: KillSwitchConfiguration? = nil) {
         
         self.environmentProvider = environmentProvider
-        networkProvider = AlamofireNetworkProvider(environmentProvider: environmentProvider)
+        network = AlamofireNetworkProvider(environmentProvider: environmentProvider)
         
         if let configuration = debugMenuConfiguration {
             DebugMenuBuilder.build(configuration: configuration,

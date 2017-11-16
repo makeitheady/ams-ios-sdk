@@ -69,12 +69,14 @@ extension KillSwitchManager: BellerophonManagerDelegate {
             completion(nil, CustomError.error(message: "endpoint not set for Kill Switch") as NSError)
             return
         }
+
         Ronco.networkProvider.load(endpoint: endpoint, method: .get, parameters: [:], headers: nil, completion: { (result: Result<KillSwitch>) in
             guard let killSwitchView = self.bellerophonManager.killSwitchView as? KillSwitchManipulator else {
                 let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
                 completion(nil, error)
                 return
             }
+            
             switch result {
             case .success(let killSwitch):
                 killSwitchView.update(text: killSwitch.userMessage())

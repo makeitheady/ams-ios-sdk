@@ -9,6 +9,7 @@
 import Foundation
 import Alamofire
 import Ronco
+
 internal struct MainStore: Store {
     
     private let manager: DataRetriever
@@ -25,9 +26,9 @@ internal struct MainStore: Store {
     func getAllContent(completion: @escaping (Result<Content>) -> ()) {
         let router = MainRouter(endPoint: .Features)
         
-        Ronco.networkProvider.load(endpoint: router.endPoint.path,
-                                   method: router.method,
-                                   parameters: router.parameters,
-                                   headers: nil, completion: completion)
+        Ronco.network.request(endpoint: router.endPoint.path,
+                              method: router.method,
+                              parameters: router.parameters,
+                              headers: nil, completion: completion)
     }
 }

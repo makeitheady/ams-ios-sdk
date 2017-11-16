@@ -16,7 +16,7 @@ public final class AlamofireNetworkProvider: NetworkProvider {
         self.environmentProvider = environmentProvider
     }
     
-    public func load<T: Decodable>(endpoint: String,
+    public func request<T: Decodable>(endpoint: String,
                                    method: HTTPMethod,
                                    parameters: Parameters?,
                                    headers: [String : String]?,
