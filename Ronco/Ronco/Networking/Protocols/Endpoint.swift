@@ -9,10 +9,20 @@
 import Alamofire
 
 public protocol Endpoint {
+    
+    /// Endpoint path.
     var path: String { get }
+    
+    /// Network HTTP Method.
     var method: HTTPMethod { get }
+    
+    /// Endpoint parameters to send.
     var parameters: Parameters? { get }
+    
+    /// Network headers.
     var headers: [String : String]? { get }
+    
+    /// Flag to send date and hash for lookahead functionality.
     var enableLookAhead: Bool { get }
 }
 

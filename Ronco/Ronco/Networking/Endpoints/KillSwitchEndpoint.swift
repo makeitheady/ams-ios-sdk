@@ -7,7 +7,9 @@
 
 import Alamofire
 
-public struct KillSwitchEndpoint: Endpoint {
+/// Endpoint for the Kill switch.
+struct KillSwitchEndpoint: Endpoint {
+    
     public var path: String
     public var method: HTTPMethod
     public var parameters: Parameters?

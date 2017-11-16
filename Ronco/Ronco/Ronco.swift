@@ -57,12 +57,17 @@ extension Ronco {
     public static func checkAppStatus(endpoint: String, errorHandler: ErrorClosure? = nil) {
         killSwitchManager?.checkAppStatus(endpoint: KillSwitchEndpoint(path: endpoint), errorHandler: errorHandler)
     }
-
+    
 }
 
 // MARK: - Network Provider
 extension Ronco {
     
+    /// Network request with the given parameters.
+    ///
+    /// - Parameters:
+    ///   - endpoint: Request information model.
+    ///   - completion: Block to handle the end of the request.
     public static func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T>) -> ()) {
         Ronco.network.request(endpoint: endpoint.path,
                               method: endpoint.method,
@@ -70,4 +75,5 @@ extension Ronco {
                               headers: endpoint.headers,
                               completion: completion)
     }
+    
 }
