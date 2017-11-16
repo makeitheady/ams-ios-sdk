@@ -7,17 +7,18 @@
 //
 
 import Foundation
+import Alamofire
 
 public final class Ronco {
-    
-    /// Network provider of the SDK, handles AMS requests.
-    public static var networkProvider: NetworkProvider!
     
     /// Manages Kill Switch for SDK
     public static var killSwitchManager: KillSwitchManager?
 
     /// Application environment provider. Contains environments of the application.
     public static var environmentProvider: EnvironmentProvider!
+    
+    /// Network provider of the SDK, handles AMS requests.
+    private static var network: NetworkProvider!
     
     /// Configures the Ronco SDK with the given parameters.
     ///
@@ -30,7 +31,7 @@ public final class Ronco {
                                  killSwitchConfiguration: KillSwitchConfiguration? = nil) {
         
         self.environmentProvider = environmentProvider
-        networkProvider = AlamofireNetworkProvider(environmentProvider: environmentProvider)
+        network = AlamofireNetworkProvider(environmentProvider: environmentProvider)
         
         if let configuration = debugMenuConfiguration {
             DebugMenuBuilder.build(configuration: configuration,
@@ -54,7 +55,25 @@ extension Ronco {
     /// If the kill switch is enabled via API response, then kill switch view will be displayed.
     /// Note: - Only call this method if kill switch is enabled
     public static func checkAppStatus(endpoint: String, errorHandler: ErrorClosure? = nil) {
-        killSwitchManager?.checkAppStatus(endpoint: endpoint, errorHandler: errorHandler)
+        killSwitchManager?.checkAppStatus(endpoint: KillSwitchEndpoint(path: endpoint), errorHandler: errorHandler)
     }
+    
+}
 
+// MARK: - Network Provider
+extension Ronco {
+    
+    /// Network request with the given parameters.
+    ///
+    /// - Parameters:
+    ///   - endpoint: Request information model.
+    ///   - completion: Block to handle the end of the request.
+    public static func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T>) -> ()) {
+        Ronco.network.request(endpoint: endpoint.path,
+                              method: endpoint.method,
+                              parameters: endpoint.requestParameters(environmentProvider: environmentProvider),
+                              headers: endpoint.headers,
+                              completion: completion)
+    }
+    
 }

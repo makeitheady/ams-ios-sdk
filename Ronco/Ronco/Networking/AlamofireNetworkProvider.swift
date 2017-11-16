@@ -16,18 +16,15 @@ public final class AlamofireNetworkProvider: NetworkProvider {
         self.environmentProvider = environmentProvider
     }
     
-    public func load<T: Decodable>(endpoint: String,
-                                   method: HTTPMethod,
-                                   parameters: Parameters?,
-                                   headers: [String : String]?,
-                                   completion: @escaping (Result<T>) -> ()) {
-        
-        var requestParams: Parameters = parameters ?? [:]
-        environmentProvider.baseParams.forEach { (k,v) in requestParams[k] = v }
+    public func request<T: Decodable>(endpoint: String,
+                                      method: HTTPMethod,
+                                      parameters: Parameters?,
+                                      headers: [String : String]?,
+                                      completion: @escaping (Result<T>) -> ()) {
         
         Alamofire.request(requestURL(endpoint: endpoint),
                           method: method,
-                          parameters: requestParams,
+                          parameters: parameters,
                           encoding: URLEncoding.default,
                           headers: headers).responseJSON { (response) in
                             

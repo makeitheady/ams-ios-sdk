@@ -10,10 +10,11 @@
 		200683C81FB378A400B83539 /* NetworkProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683C71FB378A400B83539 /* NetworkProvider.swift */; };
 		200683CA1FB378BB00B83539 /* AlamofireNetworkProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */; };
 		200683CD1FB378E300B83539 /* DataExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683CC1FB378E300B83539 /* DataExtension.swift */; };
+		200ED5E71FBE030000663CF5 /* APIEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200ED5E61FBE02FF00663CF5 /* APIEnvironment.swift */; };
+		200ED5EA1FBE031900663CF5 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200ED5E91FBE031900663CF5 /* Endpoint.swift */; };
 		204DE63B1FB3734500E684C2 /* Ronco.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63A1FB3734500E684C2 /* Ronco.swift */; };
 		204DE6401FB376AB00E684C2 /* DebugMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63E1FB376AB00E684C2 /* DebugMenuBuilder.swift */; };
 		204DE6411FB376AB00E684C2 /* DateSelectorMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63F1FB376AB00E684C2 /* DateSelectorMenu.swift */; };
-		2075064A1FBB770900E63B68 /* Environment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207506491FBB770900E63B68 /* Environment.swift */; };
 		2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */; };
 		2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */; };
 		20C69B231FB36F520094A8FC /* Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20C69B191FB36F520094A8FC /* Ronco.framework */; };
@@ -41,10 +42,11 @@
 		200683C71FB378A400B83539 /* NetworkProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkProvider.swift; sourceTree = "<group>"; };
 		200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkProvider.swift; sourceTree = "<group>"; };
 		200683CC1FB378E300B83539 /* DataExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExtension.swift; sourceTree = "<group>"; };
+		200ED5E61FBE02FF00663CF5 /* APIEnvironment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APIEnvironment.swift; sourceTree = "<group>"; };
+		200ED5E91FBE031900663CF5 /* Endpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
 		204DE63A1FB3734500E684C2 /* Ronco.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ronco.swift; sourceTree = "<group>"; };
 		204DE63E1FB376AB00E684C2 /* DebugMenuBuilder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DebugMenuBuilder.swift; sourceTree = "<group>"; };
 		204DE63F1FB376AB00E684C2 /* DateSelectorMenu.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DateSelectorMenu.swift; sourceTree = "<group>"; };
-		207506491FBB770900E63B68 /* Environment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Environment.swift; sourceTree = "<group>"; };
 		2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentProvider.swift; sourceTree = "<group>"; };
 		2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuDelegate.swift; sourceTree = "<group>"; };
 		20C69B191FB36F520094A8FC /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -92,12 +94,22 @@
 			path = Extensions;
 			sourceTree = "<group>";
 		};
+		200ED5E81FBE030900663CF5 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				200ED5E91FBE031900663CF5 /* Endpoint.swift */,
+			);
+			name = Protocols;
+			path = "New Group";
+			sourceTree = "<group>";
+		};
 		204DE63C1FB3766B00E684C2 /* Networking */ = {
 			isa = PBXGroup;
 			children = (
+				200ED5E81FBE030900663CF5 /* Protocols */,
+				200ED5E61FBE02FF00663CF5 /* APIEnvironment.swift */,
 				200683C71FB378A400B83539 /* NetworkProvider.swift */,
 				200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */,
-				207506491FBB770900E63B68 /* Environment.swift */,
 				2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */,
 			);
 			path = Networking;
@@ -347,8 +359,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				200ED5EA1FBE031900663CF5 /* Endpoint.swift in Sources */,
 				204DE6401FB376AB00E684C2 /* DebugMenuBuilder.swift in Sources */,
-				2075064A1FBB770900E63B68 /* Environment.swift in Sources */,
 				20D973FF1FBA063700B89648 /* DateExtension.swift in Sources */,
 				200683CD1FB378E300B83539 /* DataExtension.swift in Sources */,
 				200683C81FB378A400B83539 /* NetworkProvider.swift in Sources */,
@@ -359,6 +371,7 @@
 				20D974061FBA0D9C00B89648 /* StringExtension.swift in Sources */,
 				2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */,
 				2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */,
+				200ED5E71FBE030000663CF5 /* APIEnvironment.swift in Sources */,
 				200683CA1FB378BB00B83539 /* AlamofireNetworkProvider.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

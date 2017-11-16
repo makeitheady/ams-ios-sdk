@@ -71,4 +71,13 @@ extension MainRouter: Router {
             return nil
         }
     }
+    
+    var enableLookAhead: Bool {
+        switch endPoint {
+        case .Features:
+            return true
+        default:
+            return false
+        }
+    }
 }
