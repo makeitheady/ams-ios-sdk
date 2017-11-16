@@ -18,17 +18,8 @@ public final class APIEnvironment: YoshiEnvironment, Codable {
     /// Base url of the environment.
     public var baseURL: URL
     
-    /// Date of the current api environment.
-    var date = Date()
-    
     /// AMS Secret used to encrypt date.
     var secret: String
-    
-    /// Base params of the application, used to bundle encryption.
-    var baseParams: Parameters {
-        return ["date": date.sha1HashForDate(secret: secret).date,
-                "hash": date.sha1HashForDate(secret: secret).hash]
-    }
     
     public init(name: String, secret: String, baseURL: URL) {
         self.name = name
