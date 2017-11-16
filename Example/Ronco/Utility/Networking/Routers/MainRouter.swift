@@ -20,14 +20,14 @@ internal enum MainEndpoint {
             return "killswitch/status/demo/ios"
         case .Features:
             #if INTERNAL
-            return "demo/all.json"
+            return "/v1/demo/all.json"
             #else
                 guard let infoDictionary = Bundle.main.infoDictionary,
                     let bundleName: String = infoDictionary["CFBundleName"] as? String,
                     let partnerName: String = bundleName.components(separatedBy: " ").last?.lowercased() else {
                     fatalError("Could not build URL from project target name")
                 }
-            return "demo-\(partnerName)/v1/navigation/all.json"
+            return "/v1/demo-\(partnerName)/v1/navigation/all.json"
             #endif
         default:
             return ""

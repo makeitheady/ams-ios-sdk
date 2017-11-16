@@ -12,7 +12,6 @@ import Alamofire
 /// Manages kill switch interactions within the SDK
 public final class KillSwitchManager {
 
-    fileprivate var killSwitchView = DefaultKillSwitchView()
     fileprivate let bellerophonManager: BellerophonManager
     fileprivate var errorHandler: ErrorClosure?
     fileprivate var endpoint: String?
@@ -21,13 +20,20 @@ public final class KillSwitchManager {
     /// KillSwitchManager manages all kill switch related activity.
     /// If the default kill switch view does not suffice, call `update(killSwitchViewable)` with a provided UIView
     /// - Parameters:
-    ///   - window: UIWindow to render kill switch view when necessary
-    /// `KillSwitchManagerDelegate` to triggered Kill Switch related call backs
-    init(window: UIWindow, delegate: KillSwitchManagerDelegate?) {
+    ///   - window: `UIWindow` to render kill switch view when necessary
+    ///   - delegate: `KillSwitchManagerDelegate` to triggered Kill Switch related call backs
+    ///   - killSwitchViewConfiguration: `KillSwitchViewConfiguration` containing kill switch view information
+    init(window: UIWindow, delegate: KillSwitchManagerDelegate?, killSwitchViewConfiguration: KillSwitchViewConfiguration) {
         bellerophonManager = BellerophonManager(window: window)
-        bellerophonManager.killSwitchView = killSwitchView
         bellerophonManager.delegate = self
         self.delegate = delegate
+
+        switch killSwitchViewConfiguration {
+        case .customView(let view):
+            bellerophonManager.killSwitchView = view
+        case .viewModel(let viewModel):
+            bellerophonManager.killSwitchView = DefaultKillSwitchView(viewModel: viewModel)
+        }
     }
 
     /// Update Kill Switch view to present once kill switch is triggered
@@ -42,6 +48,7 @@ public final class KillSwitchManager {
         self.endpoint = endpoint
         bellerophonManager.checkAppStatus()
     }
+
 }
 
 // MARK: - BellerophonManagerDelegate
@@ -63,9 +70,14 @@ extension KillSwitchManager: BellerophonManagerDelegate {
             return
         }
         Ronco.networkProvider.load(endpoint: endpoint, method: .get, parameters: [:], headers: nil, completion: { (result: Result<KillSwitch>) in
+            guard let killSwitchView = self.bellerophonManager.killSwitchView as? KillSwitchManipulator else {
+                let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
+                completion(nil, error)
+                return
+            }
             switch result {
             case .success(let killSwitch):
-                self.killSwitchView.update(text: killSwitch.userMessage())
+                killSwitchView.update(text: killSwitch.userMessage())
                 completion(killSwitch, nil)
             case .failure(let error):
                 completion(nil, error as NSError)

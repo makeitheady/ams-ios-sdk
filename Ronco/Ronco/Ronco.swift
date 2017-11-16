@@ -39,7 +39,9 @@ public final class Ronco {
         }
 
         if let configuration = killSwitchConfiguration {
-            killSwitchManager = KillSwitchManager(window: configuration.window, delegate: configuration.delegate)
+            killSwitchManager = KillSwitchManager(window: configuration.window,
+                                                  delegate: configuration.delegate,
+                                                  killSwitchViewConfiguration: configuration.killSwitchViewConfiguration)
         }
     }
 
