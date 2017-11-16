@@ -859,7 +859,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"INTERNAL\"";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.prolificinteractive.Ronco-alpha";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.prolificinteractive.ronco-alpha";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 4.0;
@@ -996,7 +996,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"INTERNAL\"";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.prolificinteractive.Ronco-alpha";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.prolificinteractive.ronco-alpha";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 4.0;
@@ -1013,7 +1013,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MODULE_NAME = ExampleApp;
 				OTHER_SWIFT_FLAGS = "$(inherited) \"-D\" \"COCOAPODS\" \"-D\" \"RELEASE\"";
-				PRODUCT_BUNDLE_IDENTIFIER = "com.prolificinteractive.Ronco-alpha";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.prolificinteractive.ronco-alpha";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 4.0;
