@@ -29,7 +29,7 @@ extension Endpoint {
     func requestParameters(environmentProvider: EnvironmentProvider) -> Parameters {
         var requestParams: Parameters = parameters ?? [:]
         if enableLookAhead {
-            environmentProvider.currentEnvironment.baseParams.forEach { (k,v) in requestParams[k] = v }
+            environmentProvider.baseParams.forEach { (k,v) in requestParams[k] = v }
         }
         return requestParams
     }
