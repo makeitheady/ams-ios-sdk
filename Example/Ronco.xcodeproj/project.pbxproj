@@ -74,6 +74,7 @@
 		607FACD81AFB9204008FA782 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD71AFB9204008FA782 /* ViewController.swift */; };
 		607FACDB1AFB9204008FA782 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 607FACD91AFB9204008FA782 /* Main.storyboard */; };
 		607FACEC1AFB9204008FA782 /* Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACEB1AFB9204008FA782 /* Tests.swift */; };
+		6907E7CA9F2B1B11C022D396 /* Pods_Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1E19790501E38E22BCAB8413 /* Pods_Ronco.framework */; };
 		D9FF304B1F6F8964F31E22BD /* Pods_Ronco_Example.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2251E33A525E5E8D0AF52FBD /* Pods_Ronco_Example.framework */; };
 		FB203C251C28B75B12201C34 /* Pods_Ronco_Tests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8AF059BC6F263F89E99DB890 /* Pods_Ronco_Tests.framework */; };
 /* End PBXBuildFile section */
@@ -89,6 +90,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0A0C9744166FDD4D585BE928 /* Pods-Ronco.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.debug.xcconfig"; sourceTree = "<group>"; };
+		1E19790501E38E22BCAB8413 /* Pods_Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		207505B11FBB588600E63B68 /* DetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DetailViewController.swift; path = Features/DetailViewController.swift; sourceTree = "<group>"; };
 		207505B21FBB588600E63B68 /* FeaturedHeaderView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = FeaturedHeaderView.swift; path = Features/FeaturedHeaderView.swift; sourceTree = "<group>"; };
 		207505B41FBB588600E63B68 /* FeaturedViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = FeaturedViewController.swift; path = Features/FeaturedViewController.swift; sourceTree = "<group>"; };
@@ -156,7 +159,7 @@
 		2251E33A525E5E8D0AF52FBD /* Pods_Ronco_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		33CDC910E53665693D62CEAC /* Pods-Ronco_Tests.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.alpha.xcconfig"; sourceTree = "<group>"; };
 		389C9E89843760679081D0E4 /* Pods-Ronco_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		607FACD01AFB9204008FA782 /* Ronco_Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ronco_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		607FACD01AFB9204008FA782 /* Ronco.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ronco.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		607FACD51AFB9204008FA782 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		607FACD71AFB9204008FA782 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		607FACDA1AFB9204008FA782 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
@@ -171,8 +174,10 @@
 		A731CDD0B4FEC9D5B5B908A6 /* Pods-Ronco_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		C5333CF3B4B4F5CACA2F0140 /* Pods-Ronco_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		D2133570D49476151148CA30 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
+		D7F0535E00B6A8F49C390DB9 /* Pods-Ronco.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.alpha.xcconfig"; sourceTree = "<group>"; };
 		EA12FA4AA3BD6F3905728134 /* Pods-Ronco_Tests.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.alpha.xcconfig"; sourceTree = "<group>"; };
 		F94021ED5AE94181B49C2A20 /* Pods-Ronco_Example.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.alpha.xcconfig"; sourceTree = "<group>"; };
+		FC98FA170DF928CEF26A1CE0 /* Pods-Ronco.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -181,6 +186,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D9FF304B1F6F8964F31E22BD /* Pods_Ronco_Example.framework in Frameworks */,
+				6907E7CA9F2B1B11C022D396 /* Pods_Ronco.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -384,6 +390,9 @@
 				33CDC910E53665693D62CEAC /* Pods-Ronco_Tests.alpha.xcconfig */,
 				92CDC2864111FFB8BAE0A848 /* Pods-Ronco_Example.alpha.xcconfig */,
 				EA12FA4AA3BD6F3905728134 /* Pods-Ronco_Tests.alpha.xcconfig */,
+				0A0C9744166FDD4D585BE928 /* Pods-Ronco.debug.xcconfig */,
+				D7F0535E00B6A8F49C390DB9 /* Pods-Ronco.alpha.xcconfig */,
+				FC98FA170DF928CEF26A1CE0 /* Pods-Ronco.release.xcconfig */,
 			);
 			name = Pods;
 			sourceTree = "<group>";
@@ -403,7 +412,7 @@
 		607FACD11AFB9204008FA782 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				607FACD01AFB9204008FA782 /* Ronco_Example.app */,
+				607FACD01AFB9204008FA782 /* Ronco.app */,
 				607FACE51AFB9204008FA782 /* Ronco_Tests.xctest */,
 			);
 			name = Products;
@@ -458,6 +467,7 @@
 			children = (
 				2251E33A525E5E8D0AF52FBD /* Pods_Ronco_Example.framework */,
 				8AF059BC6F263F89E99DB890 /* Pods_Ronco_Tests.framework */,
+				1E19790501E38E22BCAB8413 /* Pods_Ronco.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -465,9 +475,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		607FACCF1AFB9204008FA782 /* Ronco_Example */ = {
+		607FACCF1AFB9204008FA782 /* Ronco */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 607FACEF1AFB9204008FA782 /* Build configuration list for PBXNativeTarget "Ronco_Example" */;
+			buildConfigurationList = 607FACEF1AFB9204008FA782 /* Build configuration list for PBXNativeTarget "Ronco" */;
 			buildPhases = (
 				9F3178E2275011530DD65D19 /* [CP] Check Pods Manifest.lock */,
 				607FACCC1AFB9204008FA782 /* Sources */,
@@ -480,9 +490,9 @@
 			);
 			dependencies = (
 			);
-			name = Ronco_Example;
+			name = Ronco;
 			productName = Ronco;
-			productReference = 607FACD01AFB9204008FA782 /* Ronco_Example.app */;
+			productReference = 607FACD01AFB9204008FA782 /* Ronco.app */;
 			productType = "com.apple.product-type.application";
 		};
 		607FACE41AFB9204008FA782 /* Ronco_Tests */ = {
@@ -542,7 +552,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				607FACCF1AFB9204008FA782 /* Ronco_Example */,
+				607FACCF1AFB9204008FA782 /* Ronco */,
 				607FACE41AFB9204008FA782 /* Ronco_Tests */,
 			);
 		};
@@ -613,7 +623,7 @@
 			);
 			name = "[CP] Check Pods Manifest.lock";
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Ronco_Example-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-Ronco-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -626,7 +636,7 @@
 			files = (
 			);
 			inputPaths = (
-				"${SRCROOT}/Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example-frameworks.sh",
+				"${SRCROOT}/Pods/Target Support Files/Pods-Ronco/Pods-Ronco-frameworks.sh",
 				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
 				"${BUILT_PRODUCTS_DIR}/AlamofireImage/AlamofireImage.framework",
 				"${BUILT_PRODUCTS_DIR}/Bellerophon/Bellerophon.framework",
@@ -651,7 +661,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example-frameworks.sh\"\n";
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Ronco/Pods-Ronco-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		C8CBF22475E13B98F0CC4A8E /* [CP] Copy Pods Resources */ = {
@@ -660,8 +670,8 @@
 			files = (
 			);
 			inputPaths = (
-				"${SRCROOT}/Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example-resources.sh",
-				$PODS_CONFIGURATION_BUILD_DIR/HockeySDK/HockeySDKResources.bundle,
+				"${SRCROOT}/Pods/Target Support Files/Pods-Ronco/Pods-Ronco-resources.sh",
+				"$PODS_CONFIGURATION_BUILD_DIR/HockeySDK/HockeySDKResources.bundle",
 			);
 			name = "[CP] Copy Pods Resources";
 			outputPaths = (
@@ -669,7 +679,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example-resources.sh\"\n";
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Ronco/Pods-Ronco-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		F4282706E0FB6D9963366D50 /* [CP] Check Pods Manifest.lock */ = {
@@ -773,7 +783,7 @@
 /* Begin PBXTargetDependency section */
 		607FACE71AFB9204008FA782 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 607FACCF1AFB9204008FA782 /* Ronco_Example */;
+			target = 607FACCF1AFB9204008FA782 /* Ronco */;
 			targetProxy = 607FACE61AFB9204008FA782 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -853,7 +863,7 @@
 		};
 		207506471FBB5ECF00E63B68 /* Alpha */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 92CDC2864111FFB8BAE0A848 /* Pods-Ronco_Example.alpha.xcconfig */;
+			baseConfigurationReference = D7F0535E00B6A8F49C390DB9 /* Pods-Ronco.alpha.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
@@ -995,7 +1005,7 @@
 		};
 		607FACF01AFB9204008FA782 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C5333CF3B4B4F5CACA2F0140 /* Pods-Ronco_Example.debug.xcconfig */;
+			baseConfigurationReference = 0A0C9744166FDD4D585BE928 /* Pods-Ronco.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
@@ -1017,7 +1027,7 @@
 		};
 		607FACF11AFB9204008FA782 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 90B5D841C111BE854DD886DA /* Pods-Ronco_Example.release.xcconfig */;
+			baseConfigurationReference = FC98FA170DF928CEF26A1CE0 /* Pods-Ronco.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
@@ -1088,7 +1098,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		607FACEF1AFB9204008FA782 /* Build configuration list for PBXNativeTarget "Ronco_Example" */ = {
+		607FACEF1AFB9204008FA782 /* Build configuration list for PBXNativeTarget "Ronco" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				607FACF01AFB9204008FA782 /* Debug */,

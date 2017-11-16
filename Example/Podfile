@@ -3,7 +3,7 @@ platform :ios, '9.0'
 use_frameworks!
 inhibit_all_warnings!
 
-target 'Ronco_Example' do
+target 'Ronco' do
     
   pod 'Ronco', :path => '../'
   
@@ -26,8 +26,8 @@ target 'Ronco_Example' do
 end
 
 plugin 'cocoapods-keys', {
-    :project => "Ronco_Example",
-    :target => "Ronco_Example",
+    :project => "Ronco",
+    :target => "Ronco",
     :keys => [
     "HockeyAppID",
     "MParticleKey",

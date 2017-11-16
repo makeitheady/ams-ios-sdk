@@ -15,8 +15,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "607FACCF1AFB9204008FA782"
-               BuildableName = "Ronco_Example.app"
-               BlueprintName = "Ronco_Example"
+               BuildableName = "Ronco.app"
+               BlueprintName = "Ronco"
                ReferencedContainer = "container:Ronco.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -58,8 +58,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "607FACCF1AFB9204008FA782"
-            BuildableName = "Ronco_Example.app"
-            BlueprintName = "Ronco_Example"
+            BuildableName = "Ronco.app"
+            BlueprintName = "Ronco"
             ReferencedContainer = "container:Ronco.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
@@ -82,8 +82,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "607FACCF1AFB9204008FA782"
-            BuildableName = "Ronco_Example.app"
-            BlueprintName = "Ronco_Example"
+            BuildableName = "Ronco.app"
+            BlueprintName = "Ronco"
             ReferencedContainer = "container:Ronco.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -108,8 +108,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "607FACCF1AFB9204008FA782"
-            BuildableName = "Ronco_Example.app"
-            BlueprintName = "Ronco_Example"
+            BuildableName = "Ronco.app"
+            BlueprintName = "Ronco"
             ReferencedContainer = "container:Ronco.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
