@@ -6,7 +6,7 @@
 //  Copyright © 2017 Jonathan Samudio. All rights reserved.
 //
 
-import Foundation
+import Alamofire
 
 /// Contains applications environments.
 public final class EnvironmentProvider {
@@ -16,6 +16,15 @@ public final class EnvironmentProvider {
     
     /// Collection of all of the available environments.
     var availableEnvironments: [APIEnvironment]
+    
+    /// Date of the current api environment.
+    var date = Date()
+    
+    /// Base params of the application, used to bundle encryption.
+    var baseParams: Parameters {
+        return ["date": date.sha1HashForDate(secret: currentEnvironment.secret).date,
+                "hash": date.sha1HashForDate(secret: currentEnvironment.secret).hash]
+    }
     
     /// Delegate of the provider.
     weak var delegate: EnvironmentProviderDelegate?
@@ -33,7 +42,7 @@ public final class EnvironmentProvider {
 extension EnvironmentProvider: DebugMenuDelegate {
     
     func didSelect(date: Date) {
-        currentEnvironment.date = date
+        self.date = date
         delegate?.didSelect(date: date)
     }
     
