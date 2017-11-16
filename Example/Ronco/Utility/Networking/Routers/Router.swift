@@ -8,10 +8,11 @@
 
 import Foundation
 import Alamofire
+import Ronco
 
 typealias Parameters = [String: Any]?
 
-internal protocol Router {
+internal protocol Router: Endpoint {
     var path: String { get }
     var method: HTTPMethod { get }
     var parameters: Parameters { get }

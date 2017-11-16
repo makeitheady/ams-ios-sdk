@@ -12,8 +12,8 @@ import Alamofire
 public protocol NetworkProvider {
         
     func request<T: Decodable>(endpoint: String,
-                            method: HTTPMethod,
-                            parameters: Parameters?,
-                            headers: [String : String]?,
-                            completion: @escaping (Result<T>) -> ())
+                               method: HTTPMethod,
+                               parameters: Parameters?,
+                               headers: [String : String]?,
+                               completion: @escaping (Result<T>) -> ())
 }

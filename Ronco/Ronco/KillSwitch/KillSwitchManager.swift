@@ -14,7 +14,7 @@ public final class KillSwitchManager {
 
     fileprivate let bellerophonManager: BellerophonManager
     fileprivate var errorHandler: ErrorClosure?
-    fileprivate var endpoint: String?
+    fileprivate var endpoint: Endpoint?
     fileprivate var delegate: KillSwitchManagerDelegate?
 
     /// KillSwitchManager manages all kill switch related activity.
@@ -43,7 +43,7 @@ public final class KillSwitchManager {
         bellerophonManager.killSwitchView = killSwitchView
     }
 
-    func checkAppStatus(endpoint: String, errorHandler: ErrorClosure? = nil) {
+    func checkAppStatus(endpoint: Endpoint, errorHandler: ErrorClosure? = nil) {
         self.errorHandler = errorHandler
         self.endpoint = endpoint
         bellerophonManager.checkAppStatus()
@@ -70,13 +70,13 @@ extension KillSwitchManager: BellerophonManagerDelegate {
             return
         }
 
-        Ronco.networkProvider.load(endpoint: endpoint, method: .get, parameters: [:], headers: nil, completion: { (result: Result<KillSwitch>) in
+        Ronco.request(endpoint: endpoint) { (result: Result<KillSwitch>) in
             guard let killSwitchView = self.bellerophonManager.killSwitchView as? KillSwitchManipulator else {
                 let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
                 completion(nil, error)
                 return
             }
-            
+
             switch result {
             case .success(let killSwitch):
                 killSwitchView.update(text: killSwitch.userMessage())
@@ -84,7 +84,7 @@ extension KillSwitchManager: BellerophonManagerDelegate {
             case .failure(let error):
                 completion(nil, error as NSError)
             }
-        })
+        }
     }
 
     public func bellerophonWillEngage(_ manager: BellerophonManager) {
