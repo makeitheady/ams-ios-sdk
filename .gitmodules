@@ -1,0 +1,3 @@
+[submodule "Example/Tools/ci-ios"]
+	path = Example/Tools/ci-ios
+	url = git@bitbucket.org:prolificinteractive/ci-ios.git

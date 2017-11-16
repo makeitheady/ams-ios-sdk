@@ -7,7 +7,7 @@
 //
 
 import Foundation
-//import Keys
+import Keys
 import HockeySDK
 
 /**
@@ -16,8 +16,8 @@ import HockeySDK
 internal struct Hockey: BuildDeployer {
     
     func run() {
-//        let keys = ProlificamsprototypeKeys()
-        BITHockeyManager.shared().configure(withIdentifier: "keys.hockeyAppID()")
+        let keys = RoncoKeys()
+        BITHockeyManager.shared().configure(withIdentifier: keys.hockeyAppID())
         BITHockeyManager.shared().start()
         BITHockeyManager.shared().authenticator.authenticateInstallation()
     }

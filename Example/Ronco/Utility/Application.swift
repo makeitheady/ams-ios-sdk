@@ -29,9 +29,6 @@ internal struct Application {
             fatalError("ERROR IN APPLICATION OBJECT")
         }
         
-//        tabBarController.setupEnvironment(environment: injector.environmentManager(),
-//                                          dateEnvironment: injector.dateEnvironmentManager())
-        
         containerController.viewModel = injector.containerViewModel()
         
         let analyticsManager = AnalyticsManager()

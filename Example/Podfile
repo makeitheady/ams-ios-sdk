@@ -24,3 +24,12 @@ target 'Ronco_Example' do
     
   end
 end
+
+plugin 'cocoapods-keys', {
+    :project => "Ronco_Example",
+    :target => "Ronco_Example",
+    :keys => [
+    "HockeyAppID",
+    "MParticleKey",
+    "MParticleSecret"
+]}
