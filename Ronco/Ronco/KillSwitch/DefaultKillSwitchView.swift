@@ -11,7 +11,6 @@ import UIKit
 final class DefaultKillSwitchView: UIView {
 
     fileprivate let label = UILabel()
-    fileprivate let imageView = UIImageView()
     fileprivate let viewModel: KillSwitchViewModel
 
     /// Initalizer
@@ -36,6 +35,7 @@ final class DefaultKillSwitchView: UIView {
     }
 
     fileprivate func setupImageView() {
+        let imageView = UIImageView()
         addSubview(imageView)
         imageView.image = viewModel.image
         imageView.contentMode = .center

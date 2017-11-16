@@ -5,7 +5,7 @@
 //  Created by Satinder Singh on 11/15/17.
 //
 
-/// Yoshi menu configuration.
+/// Kill Switch configuration.
 public struct KillSwitchConfiguration {
 
     /// UIWindow to reference for kill switch
@@ -14,7 +14,7 @@ public struct KillSwitchConfiguration {
     /// Configures Kill Switch View
     let killSwitchViewConfiguration: KillSwitchViewConfiguration
     
-    let endpoint: String
+    let endpoint: KillSwitchEndpoint
 
     /// `KillSwitchManagerDelegate` to triggered Kill Switch related call backs
     weak var delegate: KillSwitchManagerDelegate?
@@ -26,7 +26,7 @@ public struct KillSwitchConfiguration {
     ///   - killSwitchViewConfiguration: Configures Kill Switch View. If nil, default kill switch shown
     ///   - delegate: `KillSwitchManagerDelegate` to trigger Kill Switch related call backs
     public init(window: UIWindow,
-                endpoint: String,
+                endpoint: KillSwitchEndpoint,
                 killSwitchViewConfiguration: KillSwitchViewConfiguration? = nil,
                 delegate: KillSwitchManagerDelegate?) {
         self.window = window

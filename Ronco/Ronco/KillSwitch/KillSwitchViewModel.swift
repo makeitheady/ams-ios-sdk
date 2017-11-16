@@ -25,13 +25,17 @@ public struct KillSwitchViewModel {
     ///   - backgroundColor: UIColor to display for background
     ///   - image: UIImage to display
     ///   - labelAttributes: Attributes to apply for label
-    public init(backgroundColor: UIColor, image: UIImage, labelAttributes: [NSAttributedStringKey: Any]) {
+    ///   - forceUpdateViewModel: Specifies how button should be configured for force update.
+    ///                           If this value is nil, the button will not be shown
+    public init(backgroundColor: UIColor,
+                image: UIImage,
+                labelAttributes: [NSAttributedStringKey: Any]) {
         self.backgroundColor = backgroundColor
         self.image = image
         self.labelAttributes = labelAttributes
     }
 
-    /// Default Configuration for Kill Switch View
+    /// Default Configuration for Kill Switch View (does not show force update button)
     ///
     /// - Returns: KillSwitchViewConfiguration
     public static func defaultViewModel() -> KillSwitchViewModel {
