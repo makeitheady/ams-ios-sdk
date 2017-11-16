@@ -26,7 +26,7 @@ target 'RoncoApp' do
 end
 
 plugin 'cocoapods-keys', {
-    :project => "RoncoApp",
+    :project => "Ronco",
     :target => "RoncoApp",
     :keys => [
     "HockeyAppID",
