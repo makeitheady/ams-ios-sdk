@@ -75,8 +75,6 @@
 		607FACD81AFB9204008FA782 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD71AFB9204008FA782 /* ViewController.swift */; };
 		607FACDB1AFB9204008FA782 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 607FACD91AFB9204008FA782 /* Main.storyboard */; };
 		607FACEC1AFB9204008FA782 /* Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACEB1AFB9204008FA782 /* Tests.swift */; };
-		6907E7CA9F2B1B11C022D396 /* Pods_Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1E19790501E38E22BCAB8413 /* Pods_Ronco.framework */; };
-		D9FF304B1F6F8964F31E22BD /* Pods_Ronco_Example.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2251E33A525E5E8D0AF52FBD /* Pods_Ronco_Example.framework */; };
 		FB203C251C28B75B12201C34 /* Pods_Ronco_Tests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8AF059BC6F263F89E99DB890 /* Pods_Ronco_Tests.framework */; };
 /* End PBXBuildFile section */
 
@@ -190,8 +188,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D9FF304B1F6F8964F31E22BD /* Pods_Ronco_Example.framework in Frameworks */,
-				6907E7CA9F2B1B11C022D396 /* Pods_Ronco.framework in Frameworks */,
 				2ADC162E4C525502F4F91CAA /* Pods_RoncoApp.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -681,7 +677,7 @@
 			);
 			inputPaths = (
 				"${SRCROOT}/Pods/Target Support Files/Pods-RoncoApp/Pods-RoncoApp-resources.sh",
-				"$PODS_CONFIGURATION_BUILD_DIR/HockeySDK/HockeySDKResources.bundle",
+				$PODS_CONFIGURATION_BUILD_DIR/HockeySDK/HockeySDKResources.bundle,
 			);
 			name = "[CP] Copy Pods Resources";
 			outputPaths = (
