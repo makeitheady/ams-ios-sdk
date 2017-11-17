@@ -30,7 +30,7 @@ final class DefaultKillSwitchView: UIView {
     }
 
     fileprivate func commonInit() {
-        backgroundColor = .black
+        backgroundColor = viewModel.backgroundColor
         setupLabel()
         setupImageView()
     }
@@ -45,8 +45,6 @@ final class DefaultKillSwitchView: UIView {
     fileprivate func setupLabel() {
         addSubview(label)
         label.numberOfLines = 0
-        label.textColor = .white
-        label.textAlignment = .center
         label.snap(leading: 40, trailing: 40, centerY: 20)
     }
 
