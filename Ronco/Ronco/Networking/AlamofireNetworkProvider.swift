@@ -8,15 +8,15 @@
 
 import Alamofire
 
-public final class AlamofireNetworkProvider: NetworkProvider {
+final class AlamofireNetworkProvider: NetworkProvider {
     
     let environmentProvider: EnvironmentProvider
     
-    public init(environmentProvider: EnvironmentProvider) {
+    init(environmentProvider: EnvironmentProvider) {
         self.environmentProvider = environmentProvider
     }
     
-    public func request<T: Decodable>(endpoint: String,
+    func request<T: Decodable>(endpoint: String,
                                       method: HTTPMethod,
                                       parameters: Parameters?,
                                       headers: [String : String]?,

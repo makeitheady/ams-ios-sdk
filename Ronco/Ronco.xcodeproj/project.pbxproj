@@ -11,10 +11,24 @@
 		200683CA1FB378BB00B83539 /* AlamofireNetworkProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */; };
 		200683CD1FB378E300B83539 /* DataExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683CC1FB378E300B83539 /* DataExtension.swift */; };
 		200ED5E71FBE030000663CF5 /* APIEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200ED5E61FBE02FF00663CF5 /* APIEnvironment.swift */; };
-		200ED5EA1FBE031900663CF5 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200ED5E91FBE031900663CF5 /* Endpoint.swift */; };
 		204DE63B1FB3734500E684C2 /* Ronco.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63A1FB3734500E684C2 /* Ronco.swift */; };
 		204DE6401FB376AB00E684C2 /* DebugMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63E1FB376AB00E684C2 /* DebugMenuBuilder.swift */; };
 		204DE6411FB376AB00E684C2 /* DateSelectorMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63F1FB376AB00E684C2 /* DateSelectorMenu.swift */; };
+		2052C3A71FC346EB00B84535 /* AnchorProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3A31FC346EB00B84535 /* AnchorProvider.swift */; };
+		2052C3A81FC346EB00B84535 /* UIImageView+Emoji.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3A41FC346EB00B84535 /* UIImageView+Emoji.swift */; };
+		2052C3A91FC346EB00B84535 /* UIView+Programmatic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3A51FC346EB00B84535 /* UIView+Programmatic.swift */; };
+		2052C3AA1FC346EB00B84535 /* Alias.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3A61FC346EB00B84535 /* Alias.swift */; };
+		2052C3C51FC347BA00B84535 /* DefaultKillSwitchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3BD1FC347BA00B84535 /* DefaultKillSwitchView.swift */; };
+		2052C3C61FC347BA00B84535 /* KillSwitchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3BE1FC347BA00B84535 /* KillSwitchViewModel.swift */; };
+		2052C3C71FC347BA00B84535 /* KillSwitchManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3BF1FC347BA00B84535 /* KillSwitchManager.swift */; };
+		2052C3C81FC347BA00B84535 /* KillSwitchConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3C01FC347BA00B84535 /* KillSwitchConfiguration.swift */; };
+		2052C3C91FC347BA00B84535 /* KillSwitchViewConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3C11FC347BA00B84535 /* KillSwitchViewConfiguration.swift */; };
+		2052C3CA1FC347BA00B84535 /* KillSwitchManipulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3C21FC347BA00B84535 /* KillSwitchManipulator.swift */; };
+		2052C3CB1FC347BA00B84535 /* KillSwitchManagerDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3C31FC347BA00B84535 /* KillSwitchManagerDelegate.swift */; };
+		2052C3CC1FC347BA00B84535 /* KillSwitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3C41FC347BA00B84535 /* KillSwitch.swift */; };
+		2052C3D01FC3480100B84535 /* KillSwitchEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3CF1FC3480100B84535 /* KillSwitchEndpoint.swift */; };
+		2052C3D51FC3482A00B84535 /* EnvironmentProviderDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3D31FC3482A00B84535 /* EnvironmentProviderDelegate.swift */; };
+		2052C3D61FC3482A00B84535 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3D41FC3482A00B84535 /* Endpoint.swift */; };
 		2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */; };
 		2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */; };
 		20C69B231FB36F520094A8FC /* Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20C69B191FB36F520094A8FC /* Ronco.framework */; };
@@ -43,10 +57,24 @@
 		200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkProvider.swift; sourceTree = "<group>"; };
 		200683CC1FB378E300B83539 /* DataExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExtension.swift; sourceTree = "<group>"; };
 		200ED5E61FBE02FF00663CF5 /* APIEnvironment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APIEnvironment.swift; sourceTree = "<group>"; };
-		200ED5E91FBE031900663CF5 /* Endpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
 		204DE63A1FB3734500E684C2 /* Ronco.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ronco.swift; sourceTree = "<group>"; };
 		204DE63E1FB376AB00E684C2 /* DebugMenuBuilder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DebugMenuBuilder.swift; sourceTree = "<group>"; };
 		204DE63F1FB376AB00E684C2 /* DateSelectorMenu.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DateSelectorMenu.swift; sourceTree = "<group>"; };
+		2052C3A31FC346EB00B84535 /* AnchorProvider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AnchorProvider.swift; sourceTree = "<group>"; };
+		2052C3A41FC346EB00B84535 /* UIImageView+Emoji.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIImageView+Emoji.swift"; sourceTree = "<group>"; };
+		2052C3A51FC346EB00B84535 /* UIView+Programmatic.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIView+Programmatic.swift"; sourceTree = "<group>"; };
+		2052C3A61FC346EB00B84535 /* Alias.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Alias.swift; sourceTree = "<group>"; };
+		2052C3BD1FC347BA00B84535 /* DefaultKillSwitchView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DefaultKillSwitchView.swift; path = KillSwitch/DefaultKillSwitchView.swift; sourceTree = "<group>"; };
+		2052C3BE1FC347BA00B84535 /* KillSwitchViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitchViewModel.swift; path = KillSwitch/KillSwitchViewModel.swift; sourceTree = "<group>"; };
+		2052C3BF1FC347BA00B84535 /* KillSwitchManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitchManager.swift; path = KillSwitch/KillSwitchManager.swift; sourceTree = "<group>"; };
+		2052C3C01FC347BA00B84535 /* KillSwitchConfiguration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitchConfiguration.swift; path = KillSwitch/KillSwitchConfiguration.swift; sourceTree = "<group>"; };
+		2052C3C11FC347BA00B84535 /* KillSwitchViewConfiguration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitchViewConfiguration.swift; path = KillSwitch/KillSwitchViewConfiguration.swift; sourceTree = "<group>"; };
+		2052C3C21FC347BA00B84535 /* KillSwitchManipulator.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitchManipulator.swift; path = KillSwitch/KillSwitchManipulator.swift; sourceTree = "<group>"; };
+		2052C3C31FC347BA00B84535 /* KillSwitchManagerDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitchManagerDelegate.swift; path = KillSwitch/KillSwitchManagerDelegate.swift; sourceTree = "<group>"; };
+		2052C3C41FC347BA00B84535 /* KillSwitch.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitch.swift; path = KillSwitch/KillSwitch.swift; sourceTree = "<group>"; };
+		2052C3CF1FC3480100B84535 /* KillSwitchEndpoint.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KillSwitchEndpoint.swift; path = Endpoints/KillSwitchEndpoint.swift; sourceTree = "<group>"; };
+		2052C3D31FC3482A00B84535 /* EnvironmentProviderDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = EnvironmentProviderDelegate.swift; path = Protocols/EnvironmentProviderDelegate.swift; sourceTree = "<group>"; };
+		2052C3D41FC3482A00B84535 /* Endpoint.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Endpoint.swift; path = Protocols/Endpoint.swift; sourceTree = "<group>"; };
 		2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentProvider.swift; sourceTree = "<group>"; };
 		2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuDelegate.swift; sourceTree = "<group>"; };
 		20C69B191FB36F520094A8FC /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -94,19 +122,11 @@
 			path = Extensions;
 			sourceTree = "<group>";
 		};
-		200ED5E81FBE030900663CF5 /* Protocols */ = {
-			isa = PBXGroup;
-			children = (
-				200ED5E91FBE031900663CF5 /* Endpoint.swift */,
-			);
-			name = Protocols;
-			path = "New Group";
-			sourceTree = "<group>";
-		};
 		204DE63C1FB3766B00E684C2 /* Networking */ = {
 			isa = PBXGroup;
 			children = (
-				200ED5E81FBE030900663CF5 /* Protocols */,
+				2052C3D21FC3481C00B84535 /* Protocols */,
+				2052C3CE1FC347F900B84535 /* Endpoints */,
 				200ED5E61FBE02FF00663CF5 /* APIEnvironment.swift */,
 				200683C71FB378A400B83539 /* NetworkProvider.swift */,
 				200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */,
@@ -126,9 +146,45 @@
 			path = DebugMenu;
 			sourceTree = "<group>";
 		};
+		2052C3BC1FC347B200B84535 /* KillSwitch */ = {
+			isa = PBXGroup;
+			children = (
+				2052C3BD1FC347BA00B84535 /* DefaultKillSwitchView.swift */,
+				2052C3C41FC347BA00B84535 /* KillSwitch.swift */,
+				2052C3C01FC347BA00B84535 /* KillSwitchConfiguration.swift */,
+				2052C3BF1FC347BA00B84535 /* KillSwitchManager.swift */,
+				2052C3C31FC347BA00B84535 /* KillSwitchManagerDelegate.swift */,
+				2052C3C21FC347BA00B84535 /* KillSwitchManipulator.swift */,
+				2052C3C11FC347BA00B84535 /* KillSwitchViewConfiguration.swift */,
+				2052C3BE1FC347BA00B84535 /* KillSwitchViewModel.swift */,
+			);
+			name = KillSwitch;
+			sourceTree = "<group>";
+		};
+		2052C3CE1FC347F900B84535 /* Endpoints */ = {
+			isa = PBXGroup;
+			children = (
+				2052C3CF1FC3480100B84535 /* KillSwitchEndpoint.swift */,
+			);
+			name = Endpoints;
+			sourceTree = "<group>";
+		};
+		2052C3D21FC3481C00B84535 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				2052C3D41FC3482A00B84535 /* Endpoint.swift */,
+				2052C3D31FC3482A00B84535 /* EnvironmentProviderDelegate.swift */,
+			);
+			name = Protocols;
+			sourceTree = "<group>";
+		};
 		206E157D1FB3AC39008D1486 /* Utility */ = {
 			isa = PBXGroup;
 			children = (
+				2052C3A61FC346EB00B84535 /* Alias.swift */,
+				2052C3A31FC346EB00B84535 /* AnchorProvider.swift */,
+				2052C3A41FC346EB00B84535 /* UIImageView+Emoji.swift */,
+				2052C3A51FC346EB00B84535 /* UIView+Programmatic.swift */,
 			);
 			path = Utility;
 			sourceTree = "<group>";
@@ -164,6 +220,7 @@
 		20C69B1B1FB36F520094A8FC /* Ronco */ = {
 			isa = PBXGroup;
 			children = (
+				2052C3BC1FC347B200B84535 /* KillSwitch */,
 				20D973FB1FBA049300B89648 /* Enum */,
 				206E157D1FB3AC39008D1486 /* Utility */,
 				200683CB1FB378D500B83539 /* Extensions */,
@@ -349,7 +406,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -359,20 +416,34 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				200ED5EA1FBE031900663CF5 /* Endpoint.swift in Sources */,
+				2052C3C51FC347BA00B84535 /* DefaultKillSwitchView.swift in Sources */,
+				2052C3C61FC347BA00B84535 /* KillSwitchViewModel.swift in Sources */,
+				2052C3AA1FC346EB00B84535 /* Alias.swift in Sources */,
+				2052C3C91FC347BA00B84535 /* KillSwitchViewConfiguration.swift in Sources */,
+				2052C3C81FC347BA00B84535 /* KillSwitchConfiguration.swift in Sources */,
 				204DE6401FB376AB00E684C2 /* DebugMenuBuilder.swift in Sources */,
 				20D973FF1FBA063700B89648 /* DateExtension.swift in Sources */,
 				200683CD1FB378E300B83539 /* DataExtension.swift in Sources */,
+				2052C3A71FC346EB00B84535 /* AnchorProvider.swift in Sources */,
 				200683C81FB378A400B83539 /* NetworkProvider.swift in Sources */,
+				2052C3A81FC346EB00B84535 /* UIImageView+Emoji.swift in Sources */,
 				20D973FA1FB9FBFA00B89648 /* DebugMenuConfiguration.swift in Sources */,
 				20D973FD1FBA049B00B89648 /* CustomError.swift in Sources */,
 				204DE63B1FB3734500E684C2 /* Ronco.swift in Sources */,
+				2052C3D61FC3482A00B84535 /* Endpoint.swift in Sources */,
+				2052C3CB1FC347BA00B84535 /* KillSwitchManagerDelegate.swift in Sources */,
 				204DE6411FB376AB00E684C2 /* DateSelectorMenu.swift in Sources */,
 				20D974061FBA0D9C00B89648 /* StringExtension.swift in Sources */,
+				2052C3CC1FC347BA00B84535 /* KillSwitch.swift in Sources */,
 				2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */,
+				2052C3D51FC3482A00B84535 /* EnvironmentProviderDelegate.swift in Sources */,
 				2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */,
+				2052C3D01FC3480100B84535 /* KillSwitchEndpoint.swift in Sources */,
 				200ED5E71FBE030000663CF5 /* APIEnvironment.swift in Sources */,
+				2052C3CA1FC347BA00B84535 /* KillSwitchManipulator.swift in Sources */,
+				2052C3A91FC346EB00B84535 /* UIView+Programmatic.swift in Sources */,
 				200683CA1FB378BB00B83539 /* AlamofireNetworkProvider.swift in Sources */,
+				2052C3C71FC347BA00B84535 /* KillSwitchManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

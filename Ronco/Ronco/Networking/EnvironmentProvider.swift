@@ -29,6 +29,12 @@ public final class EnvironmentProvider {
     /// Delegate of the provider.
     weak var delegate: EnvironmentProviderDelegate?
     
+    /// Initializer for the Environment Provider.
+    ///
+    /// - Parameters:
+    ///   - currentEnvironment: Sets the initial environment on launch.
+    ///   - availableEnvironments: Collection of all of the available environments. Should include the current Environment.
+    ///   - delegate: Environment provider delegate.
     public init(currentEnvironment: APIEnvironment,
          availableEnvironments: [APIEnvironment],
          delegate: EnvironmentProviderDelegate? = nil) {

@@ -78,14 +78,6 @@ final class ContainerViewController: UIViewController, InjectedController {
         }
     }
     
-    private func retry(interval: Int) {
-//        let time = DispatchTime.now(dispatch_time_t(DispatchTime.now()), Int64(interval) * Int64(NSEC_PER_SEC))
-//        dispatch_after(time, dispatch_get_main_queue()) {
-//            self.checkAppVersion()
-//            self.retrieveContent()
-//        }
-    }
-    
     @IBAction private func segmentValueChanged(segment: UISegmentedControl) {
         let index = segment.selectedSegmentIndex
         let xValue = scrollView.frame.size.width * CGFloat(index)

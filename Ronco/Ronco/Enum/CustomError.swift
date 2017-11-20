@@ -8,6 +8,6 @@
 
 import Foundation
 
-public enum CustomError: Error {
+enum CustomError: Error {
     case error(message: String)
 }
