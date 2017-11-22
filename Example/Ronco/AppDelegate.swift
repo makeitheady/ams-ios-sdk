@@ -39,8 +39,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             let killSwitchConfig = KillSwitchConfiguration(window: window,
                                                            endpoint: MainRouter(endPoint: .KillSwitch).path,
                                                            delegate: nil)
-            
-            Ronco.configure(environmentProvider: provider, debugMenuConfiguration: menuConfig, killSwitchConfiguration: killSwitchConfig)
+            Ronco.configure(environmentProvider: provider,
+                            debugMenuConfiguration: menuConfig,
+                            killSwitchConfiguration: killSwitchConfig)
         }
         
         Ronco.checkAppStatus()
