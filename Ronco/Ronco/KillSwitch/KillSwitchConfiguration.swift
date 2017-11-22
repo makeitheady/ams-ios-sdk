@@ -13,6 +13,8 @@ public struct KillSwitchConfiguration {
 
     /// Configures Kill Switch View
     let killSwitchViewConfiguration: KillSwitchViewConfiguration
+    
+    let endpoint: String
 
     /// `KillSwitchManagerDelegate` to triggered Kill Switch related call backs
     weak var delegate: KillSwitchManagerDelegate?
@@ -24,9 +26,11 @@ public struct KillSwitchConfiguration {
     ///   - killSwitchViewConfiguration: Configures Kill Switch View. If nil, default kill switch shown
     ///   - delegate: `KillSwitchManagerDelegate` to trigger Kill Switch related call backs
     public init(window: UIWindow,
+                endpoint: String,
                 killSwitchViewConfiguration: KillSwitchViewConfiguration? = nil,
                 delegate: KillSwitchManagerDelegate?) {
         self.window = window
+        self.endpoint = endpoint
         self.killSwitchViewConfiguration = killSwitchViewConfiguration ?? .viewModel(.defaultViewModel())
         self.delegate = delegate
     }

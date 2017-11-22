@@ -23,12 +23,13 @@ public final class KillSwitchManager {
     ///   - window: `UIWindow` to render kill switch view when necessary
     ///   - delegate: `KillSwitchManagerDelegate` to triggered Kill Switch related call backs
     ///   - killSwitchViewConfiguration: `KillSwitchViewConfiguration` containing kill switch view information
-    init(window: UIWindow, delegate: KillSwitchManagerDelegate?, killSwitchViewConfiguration: KillSwitchViewConfiguration) {
-        bellerophonManager = BellerophonManager(window: window)
+    init(configuration: KillSwitchConfiguration) {
+        bellerophonManager = BellerophonManager(window: configuration.window)
         bellerophonManager.delegate = self
-        self.delegate = delegate
-
-        switch killSwitchViewConfiguration {
+        self.delegate = configuration.delegate
+        self.endpoint = KillSwitchEndpoint(path: configuration.endpoint)
+        
+        switch configuration.killSwitchViewConfiguration {
         case .customView(let view):
             bellerophonManager.killSwitchView = view
         case .viewModel(let viewModel):
@@ -43,9 +44,8 @@ public final class KillSwitchManager {
         bellerophonManager.killSwitchView = killSwitchView
     }
 
-    func checkAppStatus(endpoint: Endpoint, errorHandler: ErrorClosure? = nil) {
+    func checkAppStatus(errorHandler: ErrorClosure? = nil) {
         self.errorHandler = errorHandler
-        self.endpoint = endpoint
         bellerophonManager.checkAppStatus()
     }
 

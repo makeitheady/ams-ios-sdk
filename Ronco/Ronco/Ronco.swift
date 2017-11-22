@@ -40,9 +40,7 @@ public final class Ronco {
         }
 
         if let configuration = killSwitchConfiguration {
-            killSwitchManager = KillSwitchManager(window: configuration.window,
-                                                  delegate: configuration.delegate,
-                                                  killSwitchViewConfiguration: configuration.killSwitchViewConfiguration)
+            killSwitchManager = KillSwitchManager(configuration: configuration)
         }
     }
 
@@ -54,8 +52,8 @@ extension Ronco {
     /// Asynchronously checks app status by hitting the app status endpoint.
     /// If the kill switch is enabled via API response, then kill switch view will be displayed.
     /// Note: - Only call this method if kill switch is enabled
-    public static func checkAppStatus(endpoint: String, errorHandler: ErrorClosure? = nil) {
-        killSwitchManager?.checkAppStatus(endpoint: KillSwitchEndpoint(path: endpoint), errorHandler: errorHandler)
+    public static func checkAppStatus(errorHandler: ErrorClosure? = nil) {
+        killSwitchManager?.checkAppStatus(errorHandler: errorHandler)
     }
     
 }
