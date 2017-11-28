@@ -31,19 +31,13 @@ git clone git@bitbucket.org:prolificinteractive/ronco.git
 
 ### Usage
 
-Configure method
+In order to use the SDK, `import Ronco` in your app delegate. The configuration function takes in an environment provider, debug menu configuration and kill switch configuration objects. The Debug menu and Kill Switch configuration objects are optional.
 
 ```
 Ronco.configure(environmentProvider: provider,
                 debugMenuConfiguration: menuConfig,
                 killSwitchConfiguration: killSwitchConfig)
 ```
-
-Debug menu configuration
-Environment Configuration
-Kill Switch Configuration
-
-KIlls switch usage
 
 ## Deployment
 
