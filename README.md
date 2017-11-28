@@ -29,7 +29,7 @@ To become more familiar with how to use the SDK, you may clone the SDK directly 
 git clone git@bitbucket.org:prolificinteractive/ronco.git
 ```
 
-### Usage
+## Usage
 
 In order to use the SDK, `import Ronco` in your app delegate. The configuration function takes in an environment provider, debug menu configuration and kill switch configuration objects. The Debug menu and Kill Switch configuration objects are optional.
 
@@ -37,6 +37,35 @@ In order to use the SDK, `import Ronco` in your app delegate. The configuration 
 Ronco.configure(environmentProvider: provider,
                 debugMenuConfiguration: menuConfig,
                 killSwitchConfiguration: killSwitchConfig)
+```
+
+### Environment Provider
+
+The environment provider contains alls of the api environments of the application. These are the environments that will be available to switch between in the debug menu. Initializing an environment provider will need the initial current environment and the collection of available environments.
+
+```
+let provider = EnvironmentProvider(currentEnvironment: staging,
+                                   availableEnvironments: [development, staging, release])
+```
+
+An `APIEnvironment` object consists of the display name to show in the debug menu, AMS secret used for the lookahead feature and the base url of the environment.
+
+```
+let staging = APIEnvironment(name: "Staging",
+                             secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
+                             baseURL: URL(string: "https://staging.ams.prolific.io")!)
+
+```
+
+### Debug Menu configuration
+
+The debug menu utilizes [Yoshi](https://github.com/prolificinteractive/Yoshi) to display the content. While initializing, the enableDateSelector and enableEnvironmentSwitcher parameters are optional and enable the features in the debug menu. Additional menu items can be added to the debug menu if custom items are desired. Finally, a list of invocations are used to invoke the debug menu.
+
+```
+let menuConfig = DebugMenuConfiguration(enableDateSelector: true,
+                                        enableEnvironmentSwitcher: true,
+                                        additionalMenuItems: [],
+                                        invocations: [.shakeMotionGesture])
 ```
 
 ## Deployment
