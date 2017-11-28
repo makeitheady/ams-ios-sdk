@@ -68,6 +68,38 @@ let menuConfig = DebugMenuConfiguration(enableDateSelector: true,
                                         invocations: [.shakeMotionGesture])
 ```
 
+### Kill Switch Configuration
+
+The kill switch configuration is initialized with the application's window typically found in the app delegate. The endpoint of the kill switch is also needed and is relative to the current api environment. s
+
+```
+let killSwitchConfig = KillSwitchConfiguration(window: window,
+                                               endpoint: "/killswitch/status/demo/ios",
+                                               delegate: nil)
+```
+
+Once the kill switch configuration is passed into the SDK configuration method, the SDK needs to know when to check the application status.
+
+```
+func applicationWillEnterForeground(_ application: UIApplication) {
+    Ronco.checkAppStatus() { (error) in
+        print(error)
+    }
+}
+```
+
+The SDK's `checkAppStatus` method can be called anywhere however we recommend that it is called in the app delegate upon `didFinishLaunchingWithOptions` and `applicationWillEnterForeground`
+
+### Network Requests
+
+A network provider is provided to allow developers access to make network requests. The network provider is automatically synced up with the environment provider.
+
+```
+func getAllContent(completion: @escaping (Result<Content>) -> ()) {
+  Ronco.request(endpoint: "/v1/demo/all.json", completion: completion)
+}
+```
+
 ## Deployment
 
 * Each SDK version will be tagged in git
