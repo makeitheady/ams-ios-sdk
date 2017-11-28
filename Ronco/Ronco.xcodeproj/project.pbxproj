@@ -40,6 +40,7 @@
 		20D974021FBA0BF900B89648 /* DateExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D973FE1FBA063700B89648 /* DateExtension.swift */; };
 		20D974061FBA0D9C00B89648 /* StringExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D974051FBA0D9C00B89648 /* StringExtension.swift */; };
 		390F8B6701A16C382FB31136 /* Pods_Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2FB89083E8585EDFF500990C /* Pods_Ronco.framework */; };
+		453B90A8CB7372B265AB9827 /* Pods_RoncoTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -88,8 +89,11 @@
 		20D973FE1FBA063700B89648 /* DateExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateExtension.swift; sourceTree = "<group>"; };
 		20D974051FBA0D9C00B89648 /* StringExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringExtension.swift; sourceTree = "<group>"; };
 		2FB89083E8585EDFF500990C /* Pods_Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RoncoTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		4C1F1DC18245DC063297C59E /* Pods-Ronco.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.release.xcconfig"; sourceTree = "<group>"; };
 		781C7079E6A84E1E015DC199 /* Pods-Ronco.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.debug.xcconfig"; sourceTree = "<group>"; };
+		7B95E2CCBBC673D81F44EF33 /* Pods-RoncoTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RoncoTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests.release.xcconfig"; sourceTree = "<group>"; };
+		F4640FB5C9C4F5E0B592FCB7 /* Pods-RoncoTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RoncoTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -106,6 +110,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				20C69B231FB36F520094A8FC /* Ronco.framework in Frameworks */,
+				453B90A8CB7372B265AB9827 /* Pods_RoncoTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -255,6 +260,8 @@
 			children = (
 				781C7079E6A84E1E015DC199 /* Pods-Ronco.debug.xcconfig */,
 				4C1F1DC18245DC063297C59E /* Pods-Ronco.release.xcconfig */,
+				F4640FB5C9C4F5E0B592FCB7 /* Pods-RoncoTests.debug.xcconfig */,
+				7B95E2CCBBC673D81F44EF33 /* Pods-RoncoTests.release.xcconfig */,
 			);
 			name = Pods;
 			sourceTree = "<group>";
@@ -263,6 +270,7 @@
 			isa = PBXGroup;
 			children = (
 				2FB89083E8585EDFF500990C /* Pods_Ronco.framework */,
+				358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -305,9 +313,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 20C69B301FB36F520094A8FC /* Build configuration list for PBXNativeTarget "RoncoTests" */;
 			buildPhases = (
+				6A20C98DC68461798EAA2CA3 /* [CP] Check Pods Manifest.lock */,
 				20C69B1E1FB36F520094A8FC /* Sources */,
 				20C69B1F1FB36F520094A8FC /* Frameworks */,
 				20C69B201FB36F520094A8FC /* Resources */,
+				98BC8549C702D84E5BB50BD7 /* [CP] Embed Pods Frameworks */,
+				4B7D4B6FC0B5C6B456F2E892 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -407,6 +418,63 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		4B7D4B6FC0B5C6B456F2E892 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6A20C98DC68461798EAA2CA3 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-RoncoTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		98BC8549C702D84E5BB50BD7 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${SRCROOT}/Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
+				"${BUILT_PRODUCTS_DIR}/Bellerophon/Bellerophon.framework",
+				"${BUILT_PRODUCTS_DIR}/CryptoSwift/CryptoSwift.framework",
+				"${BUILT_PRODUCTS_DIR}/Yoshi/Yoshi.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Alamofire.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Bellerophon.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CryptoSwift.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Yoshi.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -629,6 +697,7 @@
 		};
 		20C69B311FB36F520094A8FC /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F4640FB5C9C4F5E0B592FCB7 /* Pods-RoncoTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -643,6 +712,7 @@
 		};
 		20C69B321FB36F520094A8FC /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7B95E2CCBBC673D81F44EF33 /* Pods-RoncoTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
