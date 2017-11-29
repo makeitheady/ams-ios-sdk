@@ -11,11 +11,6 @@ import XCTest
 @testable import Ronco
 class DateExtensionTests: XCTestCase {
     
-    override func setUp() {
-        super.setUp()
-        // Put setup code here. This method is called before the invocation of each test method in the class.
-    }
-    
     func testSha1Hash() {
         let date = Date(timeIntervalSinceReferenceDate: 0)
         
