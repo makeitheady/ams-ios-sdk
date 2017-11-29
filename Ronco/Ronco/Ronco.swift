@@ -22,8 +22,14 @@ public final class Ronco {
     
     private static var debugMenuBuilder: MenuBuilder = DebugMenuBuilder()
     
-    static func injectDependencies(debugMenuBuilder: MenuBuilder) {
-        Ronco.debugMenuBuilder = debugMenuBuilder
+    static func injectDependencies(debugMenuBuilder: MenuBuilder? = nil, networkProvider: NetworkProvider? = nil) {
+        if let debugMenuBuilder = debugMenuBuilder {
+            Ronco.debugMenuBuilder = debugMenuBuilder
+        }
+        
+        if let networkProvider = networkProvider {
+            Ronco.network = networkProvider
+        }
     }
     
     /// Configures the Ronco SDK with the given parameters.
