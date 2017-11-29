@@ -35,6 +35,7 @@
 		205C80C61FCF107C0094404D /* YoshiDebugMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80C51FCF107C0094404D /* YoshiDebugMenu.swift */; };
 		205C80CA1FCF11070094404D /* DebugMenuTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80C91FCF11070094404D /* DebugMenuTests.swift */; };
 		205C80CC1FCF114D0094404D /* FakeDebugMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80CB1FCF114D0094404D /* FakeDebugMenu.swift */; };
+		205C80D01FCF1B010094404D /* EnvironmentProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80CF1FCF1B010094404D /* EnvironmentProviderTests.swift */; };
 		2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */; };
 		2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */; };
 		20C69B231FB36F520094A8FC /* Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20C69B191FB36F520094A8FC /* Ronco.framework */; };
@@ -88,6 +89,7 @@
 		205C80C51FCF107C0094404D /* YoshiDebugMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YoshiDebugMenu.swift; sourceTree = "<group>"; };
 		205C80C91FCF11070094404D /* DebugMenuTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuTests.swift; sourceTree = "<group>"; };
 		205C80CB1FCF114D0094404D /* FakeDebugMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeDebugMenu.swift; sourceTree = "<group>"; };
+		205C80CF1FCF1B010094404D /* EnvironmentProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentProviderTests.swift; sourceTree = "<group>"; };
 		2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentProvider.swift; sourceTree = "<group>"; };
 		2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuDelegate.swift; sourceTree = "<group>"; };
 		20C69B191FB36F520094A8FC /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -269,6 +271,7 @@
 				20C69B271FB36F520094A8FC /* RoncoTests.swift */,
 				20C69B291FB36F520094A8FC /* Info.plist */,
 				205C80C91FCF11070094404D /* DebugMenuTests.swift */,
+				205C80CF1FCF1B010094404D /* EnvironmentProviderTests.swift */,
 			);
 			path = RoncoTests;
 			sourceTree = "<group>";
@@ -552,6 +555,7 @@
 				205C80CC1FCF114D0094404D /* FakeDebugMenu.swift in Sources */,
 				205C80C01FCF0B460094404D /* FakeMenuBuilder.swift in Sources */,
 				205C80CA1FCF11070094404D /* DebugMenuTests.swift in Sources */,
+				205C80D01FCF1B010094404D /* EnvironmentProviderTests.swift in Sources */,
 				20D974021FBA0BF900B89648 /* DateExtension.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
