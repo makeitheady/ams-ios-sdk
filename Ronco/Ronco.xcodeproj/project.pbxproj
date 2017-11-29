@@ -30,6 +30,11 @@
 		2052C3D51FC3482A00B84535 /* EnvironmentProviderDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3D31FC3482A00B84535 /* EnvironmentProviderDelegate.swift */; };
 		2052C3D61FC3482A00B84535 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3D41FC3482A00B84535 /* Endpoint.swift */; };
 		205C80C01FCF0B460094404D /* FakeMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80BF1FCF0B460094404D /* FakeMenuBuilder.swift */; };
+		205C80C21FCF0F6E0094404D /* MenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80C11FCF0F6E0094404D /* MenuBuilder.swift */; };
+		205C80C41FCF10460094404D /* DebugMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80C31FCF10460094404D /* DebugMenu.swift */; };
+		205C80C61FCF107C0094404D /* YoshiDebugMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80C51FCF107C0094404D /* YoshiDebugMenu.swift */; };
+		205C80CA1FCF11070094404D /* DebugMenuTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80C91FCF11070094404D /* DebugMenuTests.swift */; };
+		205C80CC1FCF114D0094404D /* FakeDebugMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80CB1FCF114D0094404D /* FakeDebugMenu.swift */; };
 		2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */; };
 		2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */; };
 		20C69B231FB36F520094A8FC /* Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20C69B191FB36F520094A8FC /* Ronco.framework */; };
@@ -78,6 +83,11 @@
 		2052C3D31FC3482A00B84535 /* EnvironmentProviderDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = EnvironmentProviderDelegate.swift; path = Protocols/EnvironmentProviderDelegate.swift; sourceTree = "<group>"; };
 		2052C3D41FC3482A00B84535 /* Endpoint.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Endpoint.swift; path = Protocols/Endpoint.swift; sourceTree = "<group>"; };
 		205C80BF1FCF0B460094404D /* FakeMenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeMenuBuilder.swift; sourceTree = "<group>"; };
+		205C80C11FCF0F6E0094404D /* MenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBuilder.swift; sourceTree = "<group>"; };
+		205C80C31FCF10460094404D /* DebugMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenu.swift; sourceTree = "<group>"; };
+		205C80C51FCF107C0094404D /* YoshiDebugMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YoshiDebugMenu.swift; sourceTree = "<group>"; };
+		205C80C91FCF11070094404D /* DebugMenuTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuTests.swift; sourceTree = "<group>"; };
+		205C80CB1FCF114D0094404D /* FakeDebugMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeDebugMenu.swift; sourceTree = "<group>"; };
 		2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentProvider.swift; sourceTree = "<group>"; };
 		2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuDelegate.swift; sourceTree = "<group>"; };
 		20C69B191FB36F520094A8FC /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -149,6 +159,7 @@
 				204DE63F1FB376AB00E684C2 /* DateSelectorMenu.swift */,
 				204DE63E1FB376AB00E684C2 /* DebugMenuBuilder.swift */,
 				20D973F91FB9FBFA00B89648 /* DebugMenuConfiguration.swift */,
+				205C80C51FCF107C0094404D /* YoshiDebugMenu.swift */,
 			);
 			path = DebugMenu;
 			sourceTree = "<group>";
@@ -189,6 +200,7 @@
 			isa = PBXGroup;
 			children = (
 				205C80BF1FCF0B460094404D /* FakeMenuBuilder.swift */,
+				205C80CB1FCF114D0094404D /* FakeDebugMenu.swift */,
 			);
 			path = Mock;
 			sourceTree = "<group>";
@@ -208,6 +220,8 @@
 			isa = PBXGroup;
 			children = (
 				2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */,
+				205C80C11FCF0F6E0094404D /* MenuBuilder.swift */,
+				205C80C31FCF10460094404D /* DebugMenu.swift */,
 			);
 			path = Protocols;
 			sourceTree = "<group>";
@@ -254,6 +268,7 @@
 				205C80BE1FCF0B2D0094404D /* Mock */,
 				20C69B271FB36F520094A8FC /* RoncoTests.swift */,
 				20C69B291FB36F520094A8FC /* Info.plist */,
+				205C80C91FCF11070094404D /* DebugMenuTests.swift */,
 			);
 			path = RoncoTests;
 			sourceTree = "<group>";
@@ -516,10 +531,13 @@
 				2052C3CC1FC347BA00B84535 /* KillSwitch.swift in Sources */,
 				2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */,
 				2052C3D51FC3482A00B84535 /* EnvironmentProviderDelegate.swift in Sources */,
+				205C80C61FCF107C0094404D /* YoshiDebugMenu.swift in Sources */,
 				2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */,
 				2052C3D01FC3480100B84535 /* KillSwitchEndpoint.swift in Sources */,
 				200ED5E71FBE030000663CF5 /* APIEnvironment.swift in Sources */,
 				2052C3CA1FC347BA00B84535 /* KillSwitchManipulator.swift in Sources */,
+				205C80C21FCF0F6E0094404D /* MenuBuilder.swift in Sources */,
+				205C80C41FCF10460094404D /* DebugMenu.swift in Sources */,
 				2052C3A91FC346EB00B84535 /* UIView+Programmatic.swift in Sources */,
 				200683CA1FB378BB00B83539 /* AlamofireNetworkProvider.swift in Sources */,
 				2052C3C71FC347BA00B84535 /* KillSwitchManager.swift in Sources */,
@@ -531,7 +549,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				20C69B281FB36F520094A8FC /* RoncoTests.swift in Sources */,
+				205C80CC1FCF114D0094404D /* FakeDebugMenu.swift in Sources */,
 				205C80C01FCF0B460094404D /* FakeMenuBuilder.swift in Sources */,
+				205C80CA1FCF11070094404D /* DebugMenuTests.swift in Sources */,
 				20D974021FBA0BF900B89648 /* DateExtension.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

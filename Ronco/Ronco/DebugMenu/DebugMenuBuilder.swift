@@ -8,20 +8,15 @@
 
 import Yoshi
 
-protocol MenuBuilder {
-    
-    func build(configuration: DebugMenuConfiguration, environmentProvider: EnvironmentProvider, delegate: DebugMenuDelegate?)
-}
-
 /// Builds the Yoshi menu.
 public final class DebugMenuBuilder: MenuBuilder {
 
-    /// Builds the Yoshi menu with the given parameters.
-    ///
-    /// - Parameters:
-    ///   - configuration: Debug menu configuration to setup the Yoshi menu.
-    ///   - environmentProvider: Contains the environments of the application and handles when the environment is switched.
-    ///   - delegate: Optional delegate for selecting the date.
+    private var debugMenu: DebugMenu
+    
+    init(debugMenu: DebugMenu = YoshiDebugMenu()) {
+        self.debugMenu = debugMenu
+    }
+    
     func build(configuration: DebugMenuConfiguration, environmentProvider: EnvironmentProvider, delegate: DebugMenuDelegate?) {
         var menuItems = [YoshiGenericMenu]()
 
@@ -35,8 +30,7 @@ public final class DebugMenuBuilder: MenuBuilder {
         }
         
         menuItems += configuration.additionalMenuItems
-        
-        Yoshi.setupDebugMenu(menuItems, invocations: configuration.invocations)
+        debugMenu.setupMenu(menuItems: menuItems, invocations: configuration.invocations)
     }
 }
 
