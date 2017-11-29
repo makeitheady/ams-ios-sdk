@@ -11,6 +11,7 @@ import XCTest
 
 class RoncoTests: XCTestCase {
     
+    var menuBuilder: FakeMenuBuilder!
     var environment: APIEnvironment!
     var provider: EnvironmentProvider!
     
@@ -19,12 +20,12 @@ class RoncoTests: XCTestCase {
         
         environment = APIEnvironment(name: "Environment", secret: "", baseURL: URL(string: "www.something.com")!)
         provider = EnvironmentProvider(currentEnvironment: environment, availableEnvironments: [environment])
+        
+        menuBuilder = FakeMenuBuilder()
+        Ronco.injectDependencies(debugMenuBuilder: menuBuilder)
     }
     
     func testConfigure_DebugMenuEnabled() {
-        let menuBuilder = FakeMenuBuilder()
-        Ronco.injectDependencies(debugMenuBuilder: menuBuilder)
-
         let menuConfiguration = DebugMenuConfiguration(enableDateSelector: true,
                                                        enableEnvironmentSwitcher: false,
                                                        additionalMenuItems: [],
@@ -36,9 +37,6 @@ class RoncoTests: XCTestCase {
     }
     
     func testConfigure_DebugMenuDisabled() {
-        let menuBuilder = FakeMenuBuilder()
-        Ronco.injectDependencies(debugMenuBuilder: menuBuilder)
-        
         Ronco.configure(environmentProvider: provider, debugMenuConfiguration: nil)
         
         XCTAssertFalse(menuBuilder.buildWasCalled)
