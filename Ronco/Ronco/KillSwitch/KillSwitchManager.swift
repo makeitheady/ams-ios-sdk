@@ -12,8 +12,8 @@ import Alamofire
 /// Manages kill switch interactions within the SDK
 public final class KillSwitchManager {
 
-    fileprivate let bellerophonManager: BellerophonManager
-    fileprivate var errorHandler: ErrorClosure?
+    let bellerophonManager: BellerophonManager
+    var errorHandler: ErrorClosure?
     fileprivate var endpoint: Endpoint?
     fileprivate var delegate: KillSwitchManagerDelegate?
 

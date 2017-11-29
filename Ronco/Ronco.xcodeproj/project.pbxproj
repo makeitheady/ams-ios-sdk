@@ -38,6 +38,8 @@
 		205C80D01FCF1B010094404D /* EnvironmentProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80CF1FCF1B010094404D /* EnvironmentProviderTests.swift */; };
 		205C80D21FCF1D460094404D /* FakeNetworkProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80D11FCF1D460094404D /* FakeNetworkProvider.swift */; };
 		205C80D41FCF22390094404D /* DateExtensionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80D31FCF22390094404D /* DateExtensionTests.swift */; };
+		205C80D61FCF25610094404D /* KillSwitchManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80D51FCF25610094404D /* KillSwitchManagerTests.swift */; };
+		205C80D81FCF270D0094404D /* FakeKillSwitchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80D71FCF270D0094404D /* FakeKillSwitchView.swift */; };
 		2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */; };
 		2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */; };
 		20C69B231FB36F520094A8FC /* Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20C69B191FB36F520094A8FC /* Ronco.framework */; };
@@ -94,6 +96,8 @@
 		205C80CF1FCF1B010094404D /* EnvironmentProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentProviderTests.swift; sourceTree = "<group>"; };
 		205C80D11FCF1D460094404D /* FakeNetworkProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeNetworkProvider.swift; sourceTree = "<group>"; };
 		205C80D31FCF22390094404D /* DateExtensionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateExtensionTests.swift; sourceTree = "<group>"; };
+		205C80D51FCF25610094404D /* KillSwitchManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KillSwitchManagerTests.swift; sourceTree = "<group>"; };
+		205C80D71FCF270D0094404D /* FakeKillSwitchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeKillSwitchView.swift; sourceTree = "<group>"; };
 		2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentProvider.swift; sourceTree = "<group>"; };
 		2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuDelegate.swift; sourceTree = "<group>"; };
 		20C69B191FB36F520094A8FC /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -208,6 +212,7 @@
 				205C80BF1FCF0B460094404D /* FakeMenuBuilder.swift */,
 				205C80CB1FCF114D0094404D /* FakeDebugMenu.swift */,
 				205C80D11FCF1D460094404D /* FakeNetworkProvider.swift */,
+				205C80D71FCF270D0094404D /* FakeKillSwitchView.swift */,
 			);
 			path = Mock;
 			sourceTree = "<group>";
@@ -278,6 +283,7 @@
 				205C80C91FCF11070094404D /* DebugMenuTests.swift */,
 				205C80CF1FCF1B010094404D /* EnvironmentProviderTests.swift */,
 				205C80D31FCF22390094404D /* DateExtensionTests.swift */,
+				205C80D51FCF25610094404D /* KillSwitchManagerTests.swift */,
 			);
 			path = RoncoTests;
 			sourceTree = "<group>";
@@ -563,6 +569,8 @@
 				205C80CC1FCF114D0094404D /* FakeDebugMenu.swift in Sources */,
 				205C80C01FCF0B460094404D /* FakeMenuBuilder.swift in Sources */,
 				205C80CA1FCF11070094404D /* DebugMenuTests.swift in Sources */,
+				205C80D61FCF25610094404D /* KillSwitchManagerTests.swift in Sources */,
+				205C80D81FCF270D0094404D /* FakeKillSwitchView.swift in Sources */,
 				205C80D01FCF1B010094404D /* EnvironmentProviderTests.swift in Sources */,
 				20D974021FBA0BF900B89648 /* DateExtension.swift in Sources */,
 			);
