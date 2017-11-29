@@ -20,6 +20,14 @@ public final class Ronco {
     /// Network provider of the SDK, handles AMS requests.
     private static var network: NetworkProvider!
     
+    static var debugMenuBuilder: MenuBuilder = {
+        return DebugMenuBuilder()
+    }()
+    
+    static func injectDependencies(debugMenuBuilder: MenuBuilder) {
+        Ronco.debugMenuBuilder = debugMenuBuilder
+    }
+    
     /// Configures the Ronco SDK with the given parameters.
     ///
     /// - Parameters:
@@ -34,7 +42,7 @@ public final class Ronco {
         network = AlamofireNetworkProvider(environmentProvider: environmentProvider)
         
         if let configuration = debugMenuConfiguration {
-            DebugMenuBuilder.build(configuration: configuration,
+            debugMenuBuilder.build(configuration: configuration,
                                    environmentProvider: environmentProvider,
                                    delegate: environmentProvider)
         }

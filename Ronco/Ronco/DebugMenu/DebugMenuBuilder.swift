@@ -8,8 +8,13 @@
 
 import Yoshi
 
+protocol MenuBuilder {
+    
+    func build(configuration: DebugMenuConfiguration, environmentProvider: EnvironmentProvider, delegate: DebugMenuDelegate?)
+}
+
 /// Builds the Yoshi menu.
-public final class DebugMenuBuilder {
+public final class DebugMenuBuilder: MenuBuilder {
 
     /// Builds the Yoshi menu with the given parameters.
     ///
@@ -17,7 +22,7 @@ public final class DebugMenuBuilder {
     ///   - configuration: Debug menu configuration to setup the Yoshi menu.
     ///   - environmentProvider: Contains the environments of the application and handles when the environment is switched.
     ///   - delegate: Optional delegate for selecting the date.
-    static func build(configuration: DebugMenuConfiguration, environmentProvider: EnvironmentProvider, delegate: DebugMenuDelegate?) {
+    func build(configuration: DebugMenuConfiguration, environmentProvider: EnvironmentProvider, delegate: DebugMenuDelegate?) {
         var menuItems = [YoshiGenericMenu]()
 
         if configuration.enableDateSelector {

@@ -11,26 +11,36 @@ import XCTest
 
 class RoncoTests: XCTestCase {
     
+    var environment: APIEnvironment!
+    var provider: EnvironmentProvider!
+    
     override func setUp() {
         super.setUp()
-        // Put setup code here. This method is called before the invocation of each test method in the class.
+        
+        environment = APIEnvironment(name: "Environment", secret: "", baseURL: URL(string: "www.something.com")!)
+        provider = EnvironmentProvider(currentEnvironment: environment, availableEnvironments: [environment])
     }
     
-    override func tearDown() {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
-        super.tearDown()
+    func testConfigure_DebugMenuEnabled() {
+        let menuBuilder = FakeMenuBuilder()
+        Ronco.injectDependencies(debugMenuBuilder: menuBuilder)
+
+        let menuConfiguration = DebugMenuConfiguration(enableDateSelector: true,
+                                                       enableEnvironmentSwitcher: false,
+                                                       additionalMenuItems: [],
+                                                       invocations: [])
+        
+        Ronco.configure(environmentProvider: provider, debugMenuConfiguration: menuConfiguration)
+        
+        XCTAssertTrue(menuBuilder.buildWasCalled)
     }
     
-    func testExample() {
-        // This is an example of a functional test case.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
+    func testConfigure_DebugMenuDisabled() {
+        let menuBuilder = FakeMenuBuilder()
+        Ronco.injectDependencies(debugMenuBuilder: menuBuilder)
+        
+        Ronco.configure(environmentProvider: provider, debugMenuConfiguration: nil)
+        
+        XCTAssertFalse(menuBuilder.buildWasCalled)
     }
-    
-    func testPerformanceExample() {
-        // This is an example of a performance test case.
-        self.measure {
-            // Put the code you want to measure the time of here.
-        }
-    }
-    
 }
