@@ -8,7 +8,7 @@
 import Alamofire
 
 /// Endpoint for the Kill switch.
-struct KillSwitchEndpoint: Endpoint {
+public struct KillSwitchEndpoint: Endpoint {
     
     public var path: String
     public var method: HTTPMethod
@@ -16,7 +16,7 @@ struct KillSwitchEndpoint: Endpoint {
     public var headers: [String : String]?
     public var enableLookAhead: Bool
     
-    init(path: String) {
+    public init(path: String) {
         self.path = path
         method = .get
         enableLookAhead = false

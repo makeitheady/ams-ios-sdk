@@ -37,7 +37,7 @@ public final class Ronco {
     /// - Parameters:
     ///   - environmentProvider: Contains the applications environments.
     ///   - debugMenuConfiguration: Yoshi menu configuration.
-    ///   - killSwitchConfiguration: Kill Switch configuration.
+    ///   - killSwitchConfiguration: Kill Switch configuration (also handles force update).
     public static func configure(environmentProvider: EnvironmentProvider,
                                  debugMenuConfiguration: DebugMenuConfiguration? = nil,
                                  killSwitchConfiguration: KillSwitchConfiguration? = nil) {
@@ -52,7 +52,7 @@ public final class Ronco {
         }
 
         if let configuration = killSwitchConfiguration {
-            killSwitchManager = KillSwitchManager(configuration: configuration)
+            killSwitchManager = KillSwitchManager(killSwitchConfiguration: configuration)
         }
     }
 

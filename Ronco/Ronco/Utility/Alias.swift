@@ -8,3 +8,5 @@
 import UIKit
 
 public typealias ErrorClosure = ((_ error: Error) -> ())
+
+public typealias VoidClosure = (() -> Void)

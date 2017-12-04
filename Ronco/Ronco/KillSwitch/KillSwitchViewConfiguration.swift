@@ -16,4 +16,16 @@ public enum KillSwitchViewConfiguration {
     /// Displays custom UIView
     case customView(UIView & KillSwitchManipulator)
 
+    /// View to present for bellerophon
+    ///
+    /// - Returns: UIView to display
+    func viewToPresent() -> UIView {
+        switch self {
+        case .viewModel(let viewModel):
+            return DefaultKillSwitchView(viewModel: viewModel)
+        case .customView(let view):
+            return view
+        }
+    }
+
 }

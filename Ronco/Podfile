@@ -16,7 +16,7 @@ target 'Ronco' do
     pod 'CryptoSwift', '0.8.0'
 
     # https://github.com/prolificinteractive/Bellerophon
-    pod 'Bellerophon', '1.0.3'
+    pod 'Bellerophon', '1.1.0'
 
     target "RoncoTests" do
         inherit! :search_paths

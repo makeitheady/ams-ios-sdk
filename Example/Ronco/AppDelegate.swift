@@ -35,9 +35,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         let provider = EnvironmentProvider(currentEnvironment: staging, availableEnvironments: [development, staging, release])
         
         if let window = window {
-            let killSwitchConfig = KillSwitchConfiguration(window: window,
-                                                           endpoint: MainRouter(endPoint: .KillSwitch).path,
-                                                           delegate: nil)
+            let config = KillSwitchViewConfiguration.viewModel(createKillSwitchViewModel())
+            let endpoint = KillSwitchEndpoint(path: MainRouter(endPoint: .KillSwitch).path)
+            let killSwitchConfig = KillSwitchConfiguration(window: window, endpoint: endpoint, killSwitchViewConfiguration: config, delegate: nil)
+
             Ronco.configure(environmentProvider: provider,
                             debugMenuConfiguration: menuConfig,
                             killSwitchConfiguration: killSwitchConfig)
@@ -46,6 +47,14 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         Ronco.checkAppStatus()
         
         return Application().run()
+    }
+
+    private func createKillSwitchViewModel() -> KillSwitchViewModel {
+        let tempImage = UIImage(named: "second")!
+        let attributes: [NSAttributedStringKey : Any] = [.foregroundColor: UIColor.white]
+        return KillSwitchViewModel(backgroundColor: .green,
+                                   image: tempImage,
+                                   labelAttributes: attributes)
     }
 
     func applicationWillResignActive(_ application: UIApplication) {
