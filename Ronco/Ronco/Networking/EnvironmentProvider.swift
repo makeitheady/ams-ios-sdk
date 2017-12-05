@@ -13,7 +13,7 @@ import Yoshi
 public final class EnvironmentProvider<T: AmsAPIEnvironment> {
     
     /// Current environment of the application.
-    var currentEnvironment: T {
+    public var currentEnvironment: T {
         get {
             return environmentManager.currentEnvironment
         } set {
@@ -22,7 +22,7 @@ public final class EnvironmentProvider<T: AmsAPIEnvironment> {
     }
     
     /// Collection of all of the available environments.
-    var availableEnvironments: [T] {
+    public var availableEnvironments: [T] {
         return environmentManager.environments
     }
     
