@@ -21,7 +21,7 @@ Pod::Spec.new do |s|
 AMS SDK
                        DESC
 
-  s.homepage         = 'https://github.com/Jonathan Samudio/Ronco'
+  s.homepage         = 'https://bitbucket.org/prolificinteractive/ronco/overview'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Prolific Interactive' => 'info@prolificinteractive.com' }
   s.source           = { :git => 'git@bitbucket.org:prolificinteractive/ronco.git', :tag => s.version.to_s }
