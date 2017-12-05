@@ -17,7 +17,7 @@ public protocol AmsAPIEnvironment: YoshiEnvironment, Codable {
 
 extension AmsAPIEnvironment {
     
-    var secret: String {
+    public var secret: String {
         return ""
     }
 }

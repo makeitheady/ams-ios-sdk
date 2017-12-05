@@ -42,12 +42,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         
         if let window = window {
-            let config = KillSwitchViewConfiguration.customView(<#T##UIView & KillSwitchManipulator#>)
-            
-            // Environment
-            // Update for environment provider
+            let config = KillSwitchViewConfiguration.viewModel(createKillSwitchViewModel())
             let endpoint = KillSwitchEndpoint(path: MainRouter(endPoint: .KillSwitch).path)
-            
             
             let killSwitchConfig = KillSwitchConfiguration(window: window,
                                                            endpoint: endpoint,
