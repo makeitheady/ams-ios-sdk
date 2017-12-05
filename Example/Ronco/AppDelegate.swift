@@ -8,6 +8,7 @@
 
 import UIKit
 import Ronco
+import PAPIClient
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {

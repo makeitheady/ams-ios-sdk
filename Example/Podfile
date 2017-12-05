@@ -18,6 +18,8 @@ target 'RoncoApp' do
   
   pod 'mParticle-Apple-SDK', '~> 6'
   pod 'Simcoe', :subspecs => ['mParticle']
+  
+  pod 'PAPIClient', git: 'git@bitbucket.org:prolificinteractive/papiclient.git'
 
   target 'Ronco_Tests' do
     inherit! :search_paths

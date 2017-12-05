@@ -7,15 +7,16 @@
 //
 
 import Alamofire
+import Yoshi
 
 /// Contains applications environments.
-public final class EnvironmentProvider {
+public final class AmsEnvironmentManager {
     
     /// Current environment of the application.
-    var currentEnvironment: APIEnvironment
+    var currentEnvironment: AmsAPIEnvironment
     
     /// Collection of all of the available environments.
-    var availableEnvironments: [APIEnvironment]
+    var availableEnvironments: [AmsAPIEnvironment]
     
     /// Date of the current api environment.
     var date = Date()
@@ -45,7 +46,7 @@ public final class EnvironmentProvider {
     }
 }
 
-extension EnvironmentProvider: DebugMenuDelegate {
+extension AmsEnvironmentManager: DebugMenuDelegate {
     
     func didSelect(date: Date) {
         self.date = date

@@ -17,7 +17,7 @@ internal struct Hockey: BuildDeployer {
     
     func run() {
         let keys = RoncoKeys()
-        BITHockeyManager.shared().configure(withIdentifier: keys.hockeyAppID())
+        BITHockeyManager.shared().configure(withIdentifier: keys.hockeyAppID)
         BITHockeyManager.shared().start()
         BITHockeyManager.shared().authenticator.authenticateInstallation()
     }

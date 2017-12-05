@@ -9,8 +9,21 @@
 import Alamofire
 import Yoshi
 
+public protocol AmsAPIEnvironment: YoshiEnvironment, Codable {
+    
+    /// AMS Secret used to encrypt date.
+    var secret: String  { get }
+}
+
+extension AmsAPIEnvironment {
+    
+    var secret: String {
+        return ""
+    }
+}
+
 /// Data needed for an API environment.
-public final class APIEnvironment: YoshiEnvironment, Codable {
+public final class APIEnvironment: AmsAPIEnvironment {
     
     /// Name of the environment. Used as a unique id.
     public var name: String
@@ -19,8 +32,8 @@ public final class APIEnvironment: YoshiEnvironment, Codable {
     public var baseURL: URL
     
     /// AMS Secret used to encrypt date.
-    var secret: String
-    
+    public var secret: String
+
     public init(name: String, secret: String, baseURL: URL) {
         self.name = name
         self.secret = secret
