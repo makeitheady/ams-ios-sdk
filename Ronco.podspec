@@ -22,22 +22,17 @@ TODO: Add long description of the pod here.
                        DESC
 
   s.homepage         = 'https://github.com/Jonathan Samudio/Ronco'
-  # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Jonathan Samudio' => 'jonathan2457@gmail.com' }
   s.source           = { :git => 'https://github.com/Jonathan Samudio/Ronco.git', :tag => s.version.to_s }
-  # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
   s.ios.deployment_target = '9.0'
 
   s.source_files = 'Ronco/Ronco/**/*.{swift}'
 
-  # s.resource_bundles = {
-  #   'Ronco' => ['Ronco/Assets/*.png']
-  # }
-
     s.dependency 'Yoshi/QAKit', '3.0.0-beta.1'
     s.dependency 'Alamofire', '4.5.1'
     s.dependency 'CryptoSwift', '0.8.0'
     s.dependency 'Bellerophon', '1.1.0'
+    s.dependency 'PAPIClient', '0.1.0'
 end

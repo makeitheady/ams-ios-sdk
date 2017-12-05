@@ -44,7 +44,7 @@ public final class KillSwitchManager {
 extension KillSwitchManager: BellerophonManagerDelegate {
 
     public func bellerophonStatus(_ manager: BellerophonManager, completion: @escaping (BellerophonObservable?, Error?) -> ()) {
-        Ronco.request(endpoint: killSwitchConfiguration.endpoint) { (result: Result<KillSwitch>) in
+        Ronco.network.request(endpoint: killSwitchConfiguration.endpoint) { (result: Result<KillSwitch>) in
             guard let killSwitchView = self.killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator else {
                 let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
                 completion(nil, error)

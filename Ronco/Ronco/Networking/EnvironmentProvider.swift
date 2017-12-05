@@ -10,13 +10,21 @@ import Alamofire
 import Yoshi
 
 /// Contains applications environments.
-public final class AmsEnvironmentManager {
+public final class EnvironmentProvider<T: AmsAPIEnvironment> {
     
     /// Current environment of the application.
-    var currentEnvironment: AmsAPIEnvironment
+    var currentEnvironment: T {
+        get {
+            return environmentManager.currentEnvironment
+        } set {
+            environmentManager.currentEnvironment = newValue
+        }
+    }
     
     /// Collection of all of the available environments.
-    var availableEnvironments: [AmsAPIEnvironment]
+    var availableEnvironments: [T] {
+        return environmentManager.environments
+    }
     
     /// Date of the current api environment.
     var date = Date()
@@ -27,34 +35,21 @@ public final class AmsEnvironmentManager {
                 "hash": date.sha1HashForDate(secret: currentEnvironment.secret).hash]
     }
     
-    /// Delegate of the provider.
-    weak var delegate: EnvironmentProviderDelegate?
-    
-    /// Initializer for the Environment Provider.
-    ///
-    /// - Parameters:
-    ///   - currentEnvironment: Sets the initial environment on launch.
-    ///   - availableEnvironments: Collection of all of the available environments. Should include the current Environment.
-    ///   - delegate: Environment provider delegate.
-    public init(currentEnvironment: APIEnvironment,
-         availableEnvironments: [APIEnvironment],
-         delegate: EnvironmentProviderDelegate? = nil) {
+    var environmentManager: YoshiEnvironmentManager<T>
         
-        self.currentEnvironment = currentEnvironment
-        self.availableEnvironments = availableEnvironments
-        self.delegate = delegate
+    public init(environments: [T]) {
+        environmentManager = YoshiEnvironmentManager(environments: environments)
+        environmentManager.onEnvironmentChange = { (newEnvironment) in
+            self.currentEnvironment = newEnvironment
+            // Delegate? / Blocks?
+        }
     }
 }
 
-extension AmsEnvironmentManager: DebugMenuDelegate {
+extension EnvironmentProvider: DebugMenuDelegate {
     
     func didSelect(date: Date) {
         self.date = date
-        delegate?.didSelect(date: date)
-    }
-    
-    func didSelect(environment: APIEnvironment) {
-        currentEnvironment = environment
-        delegate?.didSelect(environment: environment)
     }
 }
+

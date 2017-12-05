@@ -13,12 +13,9 @@ public final class Ronco {
     
     /// Manages Kill Switch for SDK
     public static var killSwitchManager: KillSwitchManager?
-
-    /// Application environment provider. Contains environments of the application.
-    public static var environmentProvider: EnvironmentProvider!
     
     /// Network provider of the SDK, handles AMS requests.
-    private static var network: NetworkProvider!
+    public static var network: NetworkProvider!
     
     private static var debugMenuBuilder: MenuBuilder = DebugMenuBuilder()
     
@@ -38,12 +35,12 @@ public final class Ronco {
     ///   - environmentProvider: Contains the applications environments.
     ///   - debugMenuConfiguration: Yoshi menu configuration.
     ///   - killSwitchConfiguration: Kill Switch configuration (also handles force update).
-    public static func configure(environmentProvider: EnvironmentProvider,
-                                 debugMenuConfiguration: DebugMenuConfiguration? = nil,
-                                 killSwitchConfiguration: KillSwitchConfiguration? = nil) {
+    public static func configure<T: AmsAPIEnvironment>(environmentProvider: EnvironmentProvider<T>,
+                                                       debugMenuConfiguration: DebugMenuConfiguration? = nil,
+                                                       killSwitchConfiguration: KillSwitchConfiguration? = nil,
+                                                       apiClient: NetworkProvider? = nil) {
         
-        self.environmentProvider = environmentProvider
-        network = AlamofireNetworkProvider(environmentProvider: environmentProvider)
+        network = apiClient ?? AlamofireNetworkProvider<T>(environmentProvider: environmentProvider)
         
         if let configuration = debugMenuConfiguration {
             debugMenuBuilder.build(configuration: configuration,
@@ -55,7 +52,6 @@ public final class Ronco {
             killSwitchManager = KillSwitchManager(killSwitchConfiguration: configuration)
         }
     }
-
 }
 
 // MARK: - Kill Switch
@@ -67,23 +63,4 @@ extension Ronco {
     public static func checkAppStatus(errorHandler: ErrorClosure? = nil) {
         killSwitchManager?.checkAppStatus(errorHandler: errorHandler)
     }
-    
-}
-
-// MARK: - Network Provider
-extension Ronco {
-    
-    /// Network request with the given parameters.
-    ///
-    /// - Parameters:
-    ///   - endpoint: Request information model.
-    ///   - completion: Block to handle the end of the request.
-    public static func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T>) -> ()) {
-        Ronco.network.request(endpoint: endpoint.path,
-                              method: endpoint.method,
-                              parameters: endpoint.requestParameters(environmentProvider: environmentProvider),
-                              headers: endpoint.headers,
-                              completion: completion)
-    }
-    
 }

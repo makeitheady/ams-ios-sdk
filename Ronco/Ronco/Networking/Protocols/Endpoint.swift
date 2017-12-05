@@ -36,7 +36,7 @@ extension Endpoint {
         return false
     }
     
-    func requestParameters(environmentProvider: EnvironmentProvider) -> Parameters {
+    public func requestParameters<T: AmsAPIEnvironment>(environmentProvider: EnvironmentProvider<T>) -> Parameters {
         var requestParams: Parameters = parameters ?? [:]
         if enableLookAhead {
             environmentProvider.baseParams.forEach { (k,v) in requestParams[k] = v }

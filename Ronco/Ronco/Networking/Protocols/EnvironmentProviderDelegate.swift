@@ -17,5 +17,5 @@ public protocol EnvironmentProviderDelegate: class {
     /// Called when an environment is selected.
     ///
     /// - Parameter environment: Selected environment.
-    func didSelect(environment: APIEnvironment)
+    func didSelect(environment: AmsAPIEnvironment)
 }

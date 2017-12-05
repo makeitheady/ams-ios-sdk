@@ -9,11 +9,7 @@
 import Foundation
 import Alamofire
 
-protocol NetworkProvider {
+public protocol NetworkProvider {
         
-    func request<T: Decodable>(endpoint: String,
-                               method: HTTPMethod,
-                               parameters: Parameters?,
-                               headers: [String : String]?,
-                               completion: @escaping (Result<T>) -> ())
+    func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T>) -> ())
 }

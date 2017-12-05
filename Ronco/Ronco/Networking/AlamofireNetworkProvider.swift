@@ -8,19 +8,30 @@
 
 import Alamofire
 
-final class AlamofireNetworkProvider: NetworkProvider {
+final class AlamofireNetworkProvider<T: AmsAPIEnvironment>: NetworkProvider {
     
-    let environmentProvider: EnvironmentProvider
+    let environmentProvider: EnvironmentProvider<T>
     
-    init(environmentProvider: EnvironmentProvider) {
+    init(environmentProvider: EnvironmentProvider<T>) {
         self.environmentProvider = environmentProvider
     }
     
+    func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T>) -> ()) {
+        request(endpoint: endpoint.path,
+                method: endpoint.method,
+                parameters: endpoint.requestParameters(environmentProvider: environmentProvider),
+                headers: endpoint.headers,
+                completion: completion)
+    }
+}
+
+private extension AlamofireNetworkProvider {
+    
     func request<T: Decodable>(endpoint: String,
-                                      method: HTTPMethod,
-                                      parameters: Parameters?,
-                                      headers: [String : String]?,
-                                      completion: @escaping (Result<T>) -> ()) {
+                               method: HTTPMethod,
+                               parameters: Parameters?,
+                               headers: [String : String]?,
+                               completion: @escaping (Result<T>) -> ()) {
         
         Alamofire.request(requestURL(endpoint: endpoint),
                           method: method,
@@ -35,9 +46,6 @@ final class AlamofireNetworkProvider: NetworkProvider {
                             }
         }
     }
-}
-
-private extension AlamofireNetworkProvider {
     
     func requestURL(endpoint: String) -> URL {
         guard let endpoint = endpoint.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),

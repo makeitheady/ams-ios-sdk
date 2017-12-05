@@ -16,6 +16,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     var window: UIWindow?
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+        
+        
         let menuConfig = DebugMenuConfiguration(enableDateSelector: true,
                                                 enableEnvironmentSwitcher: true,
                                                 additionalMenuItems: [],
@@ -33,12 +35,23 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
                                      secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
                                      baseURL: URL(string: "http://static.ams.prolific.io")!)
         
-        let provider = EnvironmentProvider(currentEnvironment: staging, availableEnvironments: [development, staging, release])
+        let provider = EnvironmentProvider(environments: [development, staging, release])
+        
+        
+        
+        
         
         if let window = window {
-            let config = KillSwitchViewConfiguration.viewModel(createKillSwitchViewModel())
+            let config = KillSwitchViewConfiguration.customView(<#T##UIView & KillSwitchManipulator#>)
+            
+            // Environment
+            // Update for environment provider
             let endpoint = KillSwitchEndpoint(path: MainRouter(endPoint: .KillSwitch).path)
-            let killSwitchConfig = KillSwitchConfiguration(window: window, endpoint: endpoint, killSwitchViewConfiguration: config, delegate: nil)
+            
+            
+            let killSwitchConfig = KillSwitchConfiguration(window: window,
+                                                           endpoint: endpoint,
+                                                           killSwitchViewConfiguration: config, delegate: nil)
 
             Ronco.configure(environmentProvider: provider,
                             debugMenuConfiguration: menuConfig,
@@ -58,30 +71,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
                                    labelAttributes: attributes)
     }
 
-    func applicationWillResignActive(_ application: UIApplication) {
-        // Sent when the application is about to move from active to inactive state. This can occur for certain types of temporary interruptions (such as an incoming phone call or SMS message) or when the user quits the application and it begins the transition to the background state.
-        // Use this method to pause ongoing tasks, disable timers, and throttle down OpenGL ES frame rates. Games should use this method to pause the game.
-    }
-
-    func applicationDidEnterBackground(_ application: UIApplication) {
-        // Use this method to release shared resources, save user data, invalidate timers, and store enough application state information to restore your application to its current state in case it is terminated later.
-        // If your application supports background execution, this method is called instead of applicationWillTerminate: when the user quits.
-    }
-
     func applicationWillEnterForeground(_ application: UIApplication) {
         Ronco.checkAppStatus() { (error) in
             print(error)
         }
     }
-
-    func applicationDidBecomeActive(_ application: UIApplication) {
-        // Restart any tasks that were paused (or not yet started) while the application was inactive. If the application was previously in the background, optionally refresh the user interface.
-    }
-
-    func applicationWillTerminate(_ application: UIApplication) {
-        // Called when the application is about to terminate. Save data if appropriate. See also applicationDidEnterBackground:.
-    }
-
-
 }
-
