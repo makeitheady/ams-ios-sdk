@@ -25,7 +25,9 @@ internal struct APIManager: DataRetriever {
                           encoding: router.encoding,
                           headers: headers).responseJSON { (response) in
                             
-                            
+                            if Ronco.killSwitchManager?.displayKillSwitchIfNeeded(responseData: response.data) ?? false {
+                                return
+                            }
                             
                             if let error = response.error {
                                 completion(Result.failure(error))

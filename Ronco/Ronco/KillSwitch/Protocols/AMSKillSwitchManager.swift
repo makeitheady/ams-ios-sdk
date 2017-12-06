@@ -42,8 +42,8 @@ extension AMSKillSwitchManager: KillSwitchManager {
         return bellerophonManager.isDisplaying
     }
     
-    public func killSwitch(responseData: Data) -> BellerophonObservable? {
-        guard !isDisplaying else {
+    public func parseKillSwitchResponse(responseData: Data?) -> BellerophonObservable? {
+        guard let responseData = responseData, !isDisplaying else {
             return nil
         }
         
