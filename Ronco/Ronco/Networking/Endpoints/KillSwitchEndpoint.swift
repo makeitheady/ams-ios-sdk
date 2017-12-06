@@ -16,7 +16,10 @@ public struct KillSwitchEndpoint: Endpoint {
     public var headers: [String : String]?
     public var enableLookAhead: Bool
     
-    public init(path: String) {
+    public init?(path: String) {
+        guard !path.isEmpty else {
+            return nil
+        }
         self.path = path
         method = .get
         enableLookAhead = false

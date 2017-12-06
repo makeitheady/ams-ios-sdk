@@ -47,7 +47,9 @@ public final class KillSwitchManager {
 extension KillSwitchManager: BellerophonManagerDelegate {
 
     public func bellerophonStatus(_ manager: BellerophonManager, completion: @escaping (BellerophonObservable?, Error?) -> ()) {
-        let endpoint = KillSwitchEndpoint(path: currentEnvironment.killSwitchPath)
+        guard let endpoint = KillSwitchEndpoint(path: currentEnvironment.killSwitchPath) else {
+            return
+        }
         
         Ronco.network?.request(endpoint: endpoint) { (result: Result<KillSwitch>) in
             guard let killSwitchView = self.killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator else {
