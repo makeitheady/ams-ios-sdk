@@ -42,7 +42,7 @@ private extension AlamofireNetworkProvider {
                             if let error = response.error {
                                 completion(Result.failure(error))
                             } else {
-                                response.data?.deserializeObject(completion: completion)
+                                response.data?.deserialize(completion: completion)
                             }
         }
     }

@@ -10,14 +10,18 @@ import Alamofire
 
 extension Data {
     
-    func deserializeObject<T: Decodable>(completion: @escaping (Result<T>) -> ()) {
+    func deserialize<T: Decodable>(completion: @escaping (Result<T>) -> ()) {
+       completion(deserialize())
+    }
+    
+    func deserialize<T: Decodable>() -> Result<T> {
         let decoder = JSONDecoder()
+
         do {
             let object = try decoder.decode(T.self, from: self)
-            completion(Result.success(object))
-        }
-        catch {
-            completion(Result.failure(error))
+            return Result.success(object)
+        } catch {
+            return Result.failure(error)
         }
     }
 }

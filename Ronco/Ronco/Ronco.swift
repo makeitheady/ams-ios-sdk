@@ -15,7 +15,7 @@ public final class Ronco {
     public static var network: NetworkProvider?
     
     /// Manages Kill Switch for SDK
-    fileprivate static var killSwitchManager: KillSwitchManager?
+    public static var killSwitchManager: KillSwitchManager?
 
     /// Builder for the debug menu.
     fileprivate static var debugMenuBuilder: MenuBuilder = DebugMenuBuilder()
@@ -76,9 +76,10 @@ private extension Ronco {
     static func setupKillSwitch<T: AmsAPIEnvironment >(killSwitchConfiguration: KillSwitchConfiguration?,
                                                        environmentProvider: EnvironmentProvider<T>) {
         if let configuration = killSwitchConfiguration {
-            killSwitchManager = KillSwitchManager(killSwitchConfiguration: configuration,
-                                                  currentEnvironment: environmentProvider.currentEnvironment)
-            environmentProvider.delegate = killSwitchManager
+            let manager = AMSKillSwitchManager(killSwitchConfiguration: configuration,
+                                                     currentEnvironment: environmentProvider.currentEnvironment)
+            environmentProvider.delegate = manager
+            killSwitchManager = manager
         }
     }
 }
