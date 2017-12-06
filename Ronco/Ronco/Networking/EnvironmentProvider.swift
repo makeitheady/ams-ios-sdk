@@ -36,12 +36,14 @@ public final class EnvironmentProvider<T: AmsAPIEnvironment> {
     }
     
     var environmentManager: YoshiEnvironmentManager<T>
-        
+    
+    weak var delegate: EnvironmentProviderDelegate?
+    
     public init(environments: [T]) {
         environmentManager = YoshiEnvironmentManager(environments: environments)
         environmentManager.onEnvironmentChange = { (newEnvironment) in
             self.currentEnvironment = newEnvironment
-            // Delegate? / Blocks?
+            self.delegate?.didSelect(environment: newEnvironment)
         }
     }
 }

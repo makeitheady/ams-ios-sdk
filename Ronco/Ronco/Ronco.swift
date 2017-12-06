@@ -11,12 +11,12 @@ import Alamofire
 
 public final class Ronco {
     
-    /// Manages Kill Switch for SDK
-    public static var killSwitchManager: KillSwitchManager?
-    
     /// Network provider of the SDK, handles AMS requests.
     public static var network: NetworkProvider!
     
+    /// Manages Kill Switch for SDK
+    static var killSwitchManager: KillSwitchManager?
+
     private static var debugMenuBuilder: MenuBuilder = DebugMenuBuilder()
     
     static func injectDependencies(debugMenuBuilder: MenuBuilder? = nil, networkProvider: NetworkProvider? = nil) {
@@ -49,7 +49,9 @@ public final class Ronco {
         }
 
         if let configuration = killSwitchConfiguration {
-            killSwitchManager = KillSwitchManager(killSwitchConfiguration: configuration)
+            killSwitchManager = KillSwitchManager(killSwitchConfiguration: configuration,
+                                                  currentEnvironment: environmentProvider.currentEnvironment)
+            environmentProvider.delegate = killSwitchManager
         }
     }
 }

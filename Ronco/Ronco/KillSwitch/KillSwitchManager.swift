@@ -19,6 +19,8 @@ public final class KillSwitchManager {
                                        delegate: self)
         return BellerophonManager(config: config)
     }()
+    
+    fileprivate var currentEnvironment: AmsAPIEnvironment
     fileprivate let killSwitchConfiguration: KillSwitchConfiguration
     fileprivate var errorHandler: ErrorClosure?
 
@@ -26,8 +28,9 @@ public final class KillSwitchManager {
     /// If the default kill switch view does not suffice, call `update(killSwitchViewable)` with a provided UIView
     /// - Parameters:
     ///   - killSwitchConfiguration: `KillSwitchConfiguration` containing all the settings required to set up kill switch manager
-    init(killSwitchConfiguration: KillSwitchConfiguration) {
+    init(killSwitchConfiguration: KillSwitchConfiguration, currentEnvironment: AmsAPIEnvironment) {
         self.killSwitchConfiguration = killSwitchConfiguration
+        self.currentEnvironment = currentEnvironment
     }
 
     /// Asynchronously checks app status by hitting the app status endpoint.
@@ -44,7 +47,9 @@ public final class KillSwitchManager {
 extension KillSwitchManager: BellerophonManagerDelegate {
 
     public func bellerophonStatus(_ manager: BellerophonManager, completion: @escaping (BellerophonObservable?, Error?) -> ()) {
-        Ronco.network.request(endpoint: killSwitchConfiguration.endpoint) { (result: Result<KillSwitch>) in
+        let endpoint = KillSwitchEndpoint(path: currentEnvironment.killSwitchPath)
+        
+        Ronco.network.request(endpoint: endpoint) { (result: Result<KillSwitch>) in
             guard let killSwitchView = self.killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator else {
                 let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
                 completion(nil, error)
@@ -82,4 +87,11 @@ extension KillSwitchManager: BellerophonManagerDelegate {
         killSwitchConfiguration.delegate?.bellerophonWillDisengage(manager, event: event)
     }
 
+}
+
+extension KillSwitchManager: EnvironmentProviderDelegate {
+    
+    public func didSelect(environment: AmsAPIEnvironment) {
+        currentEnvironment = environment
+    }
 }

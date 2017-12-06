@@ -25,29 +25,24 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         let development = APIEnvironment(name: "Development",
                                          secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
-                                         baseURL: URL(string: "http://qa.ams.prolific.io")!)
+                                         baseURL: URL(string: "http://qa.ams.prolific.io")!,
+                                         killSwitchPath: MainRouter(endPoint: .KillSwitch).path)
         
         let staging = APIEnvironment(name: "Staging",
                                      secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
-                                     baseURL: URL(string: "https://staging.ams.prolific.io")!)
+                                     baseURL: URL(string: "https://staging.ams.prolific.io")!,
+                                     killSwitchPath: MainRouter(endPoint: .KillSwitch).path)
         
         let release = APIEnvironment(name: "Release",
                                      secret: "5787f3c473c2985438d0d4687085c4403c2d1cbe",
-                                     baseURL: URL(string: "http://static.ams.prolific.io")!)
+                                     baseURL: URL(string: "http://static.ams.prolific.io")!,
+                                     killSwitchPath: MainRouter(endPoint: .KillSwitch).path)
         
         let provider = EnvironmentProvider(environments: [development, staging, release])
         
-        
-        
-        
-        
         if let window = window {
             let config = KillSwitchViewConfiguration.viewModel(createKillSwitchViewModel())
-            let endpoint = KillSwitchEndpoint(path: MainRouter(endPoint: .KillSwitch).path)
-            
-            let killSwitchConfig = KillSwitchConfiguration(window: window,
-                                                           endpoint: endpoint,
-                                                           killSwitchViewConfiguration: config, delegate: nil)
+            let killSwitchConfig = KillSwitchConfiguration(window: window, killSwitchViewConfiguration: config, delegate: nil)
 
             Ronco.configure(environmentProvider: provider,
                             debugMenuConfiguration: menuConfig,

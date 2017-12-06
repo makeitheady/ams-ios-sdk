@@ -9,11 +9,6 @@ import Foundation
 
 public protocol EnvironmentProviderDelegate: class {
     
-    /// Called when the date is selected.
-    ///
-    /// - Parameter date: Date selected by the user.
-    func didSelect(date: Date)
-    
     /// Called when an environment is selected.
     ///
     /// - Parameter environment: Selected environment.
