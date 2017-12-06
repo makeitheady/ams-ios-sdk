@@ -8,6 +8,9 @@
 
 import Foundation
 
+/// Allows custom errors for network calls.
+///
+/// - error: Error string description.
 enum CustomError: Error {
     case error(message: String)
 }

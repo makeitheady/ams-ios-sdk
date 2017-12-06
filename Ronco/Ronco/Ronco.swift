@@ -12,22 +12,13 @@ import Alamofire
 public final class Ronco {
     
     /// Network provider of the SDK, handles AMS requests.
-    public static var network: NetworkProvider!
+    public static var network: NetworkProvider?
     
     /// Manages Kill Switch for SDK
-    static var killSwitchManager: KillSwitchManager?
+    fileprivate static var killSwitchManager: KillSwitchManager?
 
-    private static var debugMenuBuilder: MenuBuilder = DebugMenuBuilder()
-    
-    static func injectDependencies(debugMenuBuilder: MenuBuilder? = nil, networkProvider: NetworkProvider? = nil) {
-        if let debugMenuBuilder = debugMenuBuilder {
-            Ronco.debugMenuBuilder = debugMenuBuilder
-        }
-        
-        if let networkProvider = networkProvider {
-            Ronco.network = networkProvider
-        }
-    }
+    /// Builder for the debug menu.
+    fileprivate static var debugMenuBuilder: MenuBuilder = DebugMenuBuilder()
     
     /// Configures the Ronco SDK with the given parameters.
     ///
@@ -37,21 +28,25 @@ public final class Ronco {
     ///   - killSwitchConfiguration: Kill Switch configuration (also handles force update).
     public static func configure<T: AmsAPIEnvironment>(environmentProvider: EnvironmentProvider<T>,
                                                        debugMenuConfiguration: DebugMenuConfiguration? = nil,
-                                                       killSwitchConfiguration: KillSwitchConfiguration? = nil,
-                                                       apiClient: NetworkProvider? = nil) {
+                                                       killSwitchConfiguration: KillSwitchConfiguration? = nil) {
         
-        network = apiClient ?? AlamofireNetworkProvider<T>(environmentProvider: environmentProvider)
-        
-        if let configuration = debugMenuConfiguration {
-            debugMenuBuilder.build(configuration: configuration,
-                                   environmentProvider: environmentProvider,
-                                   delegate: environmentProvider)
+        network = AlamofireNetworkProvider<T>(environmentProvider: environmentProvider)
+        setupDebugMenu(debugMenuConfiguration: debugMenuConfiguration, environmentProvider: environmentProvider)
+        setupKillSwitch(killSwitchConfiguration: killSwitchConfiguration, environmentProvider: environmentProvider)
+    }
+    
+    /// Injectable dependencies for testing.
+    ///
+    /// - Parameters:
+    ///   - debugMenuBuilder: Builder for the debug menu.
+    ///   - networkProvider: Network provider for requests.
+    static func injectDependencies(debugMenuBuilder: MenuBuilder? = nil, networkProvider: NetworkProvider? = nil) {
+        if let debugMenuBuilder = debugMenuBuilder {
+            Ronco.debugMenuBuilder = debugMenuBuilder
         }
-
-        if let configuration = killSwitchConfiguration {
-            killSwitchManager = KillSwitchManager(killSwitchConfiguration: configuration,
-                                                  currentEnvironment: environmentProvider.currentEnvironment)
-            environmentProvider.delegate = killSwitchManager
+        
+        if let networkProvider = networkProvider {
+            Ronco.network = networkProvider
         }
     }
 }
@@ -64,5 +59,26 @@ extension Ronco {
     /// Note: - Only call this method if kill switch is enabled
     public static func checkAppStatus(errorHandler: ErrorClosure? = nil) {
         killSwitchManager?.checkAppStatus(errorHandler: errorHandler)
+    }
+}
+
+private extension Ronco {
+    
+    static func setupDebugMenu<T: AmsAPIEnvironment>(debugMenuConfiguration: DebugMenuConfiguration?,
+                                                     environmentProvider: EnvironmentProvider<T>) {
+        if let configuration = debugMenuConfiguration {
+            debugMenuBuilder.build(configuration: configuration,
+                                   environmentProvider: environmentProvider,
+                                   delegate: environmentProvider)
+        }
+    }
+    
+    static func setupKillSwitch<T: AmsAPIEnvironment >(killSwitchConfiguration: KillSwitchConfiguration?,
+                                                       environmentProvider: EnvironmentProvider<T>) {
+        if let configuration = killSwitchConfiguration {
+            killSwitchManager = KillSwitchManager(killSwitchConfiguration: configuration,
+                                                  currentEnvironment: environmentProvider.currentEnvironment)
+            environmentProvider.delegate = killSwitchManager
+        }
     }
 }

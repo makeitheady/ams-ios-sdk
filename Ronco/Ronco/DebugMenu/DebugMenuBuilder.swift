@@ -17,7 +17,10 @@ public final class DebugMenuBuilder: MenuBuilder {
         self.debugMenu = debugMenu
     }
     
-    func build<T: AmsAPIEnvironment>(configuration: DebugMenuConfiguration, environmentProvider: EnvironmentProvider<T>, delegate: DebugMenuDelegate?) {
+    func build<T: AmsAPIEnvironment>(configuration: DebugMenuConfiguration,
+                                     environmentProvider: EnvironmentProvider<T>,
+                                     delegate: DebugMenuDelegate?) {
+        
         var menuItems = [YoshiGenericMenu]()
 
         if configuration.enableDateSelector {

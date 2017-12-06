@@ -35,8 +35,10 @@ public final class EnvironmentProvider<T: AmsAPIEnvironment> {
                 "hash": date.sha1HashForDate(secret: currentEnvironment.secret).hash]
     }
     
+    /// Yoshi environment manager.
     var environmentManager: YoshiEnvironmentManager<T>
     
+    /// Delegate for selecting environments.
     weak var delegate: EnvironmentProviderDelegate?
     
     public init(environments: [T]) {

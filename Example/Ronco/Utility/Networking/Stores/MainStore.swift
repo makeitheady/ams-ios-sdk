@@ -24,6 +24,6 @@ internal struct MainStore: Store {
      - parameter completed: completed closure
      */
     func getAllContent(completion: @escaping (Result<Content>) -> ()) {
-        Ronco.network.request(endpoint: MainRouter(endPoint: .Features), completion: completion)
+        Ronco.network?.request(endpoint: MainRouter(endPoint: .Features), completion: completion)
     }
 }
