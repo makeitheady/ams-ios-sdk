@@ -65,24 +65,24 @@ final class KillSwitch: Codable {
 // MARK: - BellerophonObservable
 extension KillSwitch: BellerophonObservable {
 
-    public func apiInactive() -> Bool {
+    func apiInactive() -> Bool {
         return isApiInactive
     }
 
-    public func forceUpdate() -> Bool {
+    func forceUpdate() -> Bool {
         return shouldForceUpdate ?? needsUpdate()
     }
 
-    public func retryInterval() -> TimeInterval {
+    func retryInterval() -> TimeInterval {
         return TimeInterval(retry)
     }
 
-    public func userMessage() -> String {
+    func userMessage() -> String {
         return userDisplayMessage ?? apiInactiveUserMessage ?? forceUpdateUserMessage ?? ""
     }
     
     func setUserMessage(_ message: String) {
-        // Do nothing
+
     }
     
 }
