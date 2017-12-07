@@ -8,6 +8,7 @@
 
 import Foundation
 import Alamofire
+import Ronco
 
 typealias Headers = [String: String]
 
@@ -23,6 +24,10 @@ internal struct APIManager: DataRetriever {
                           parameters: router.parameters,
                           encoding: router.encoding,
                           headers: headers).responseJSON { (response) in
+                            
+                            if Ronco.killSwitchManager?.displayKillSwitchIfNeeded(responseData: response.data) ?? false {
+                                return
+                            }
                             
                             if let error = response.error {
                                 completion(Result.failure(error))

@@ -12,42 +12,52 @@ final class KillSwitch: Codable {
 
     /// Determines if API is inactive
     let isApiInactive: Bool
+    
+    /// Should force update.
+    let shouldForceUpdate: Bool?
 
     /// Message to display if api is inactive
-    let apiInactiveUserMessage: String
+    let apiInactiveUserMessage: String?
 
     /// Retry interval
     let retry: Int
 
     /// List of users allowed to utilize kill switch
-    let userAgentWhiteList: [String]
+    let userAgentWhiteList: [String]?
 
     /// Message to display if force update is required
-    let forceUpdateUserMessage: String
+    let forceUpdateUserMessage: String?
+    
+    /// User message from the api.
+    let userDisplayMessage: String?
 
     /// Minimum version required for app
-    let minVersion: String
+    let minVersion: String?
 
     /// List of bad versions
-    let badVersions: [String]
+    let badVersions: [String]?
 
     enum CodingKeys: String, CodingKey {
         case isApiInactive = "apiInactive"
+        case shouldForceUpdate = "forceUpdate"
         case apiInactiveUserMessage
         case retry = "retryInterval"
         case userAgentWhiteList
         case forceUpdateUserMessage
         case minVersion
         case badVersions
+        case userDisplayMessage = "userMessage"
     }
-
+    
     fileprivate func needsUpdate() -> Bool {
         guard let info = Bundle.main.infoDictionary,
-            let version = info["CFBundleShortVersionString"] as? String else {
+            let version = info["CFBundleShortVersionString"] as? String,
+            let minVersion = minVersion,
+            let badVersions = badVersions else {
                 return false
         }
 
-        return version < minVersion
+        return (version < minVersion) || badVersions.contains(version)
     }
 
 }
@@ -55,21 +65,25 @@ final class KillSwitch: Codable {
 // MARK: - BellerophonObservable
 extension KillSwitch: BellerophonObservable {
 
-    public func apiInactive() -> Bool {
+    func apiInactive() -> Bool {
         return isApiInactive
     }
 
-    public func forceUpdate() -> Bool {
-        return needsUpdate()
+    func forceUpdate() -> Bool {
+        return shouldForceUpdate ?? needsUpdate()
     }
 
-    public func retryInterval() -> TimeInterval {
+    func retryInterval() -> TimeInterval {
         return TimeInterval(retry)
     }
 
-    public func userMessage() -> String {
-        return apiInactiveUserMessage
+    func userMessage() -> String {
+        return userDisplayMessage ?? apiInactiveUserMessage ?? forceUpdateUserMessage ?? ""
     }
+    
+    func setUserMessage(_ message: String) {
 
+    }
+    
 }
 

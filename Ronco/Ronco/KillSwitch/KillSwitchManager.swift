@@ -7,93 +7,51 @@
 
 import UIKit
 import Bellerophon
-import Alamofire
 
-/// Manages kill switch interactions within the SDK
-public final class KillSwitchManager {
-
-    fileprivate lazy var bellerophonManager: BellerophonManager = {
-        let config = BellerophonConfig(window: killSwitchConfiguration.window,
-                                       killSwitchView: killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent(),
-                                       forceUpdateView: nil,
-                                       delegate: self)
-        return BellerophonManager(config: config)
-    }()
+/// Manages display of kill-switch view.
+public protocol KillSwitchManager {
     
-    fileprivate var currentEnvironment: AmsAPIEnvironment
-    fileprivate let killSwitchConfiguration: KillSwitchConfiguration
-    fileprivate var errorHandler: ErrorClosure?
-
-    /// KillSwitchManager manages all kill switch related activity.
-    /// If the default kill switch view does not suffice, call `update(killSwitchViewable)` with a provided UIView
-    /// - Parameters:
-    ///   - killSwitchConfiguration: `KillSwitchConfiguration` containing all the settings required to set up kill switch manager
-    init(killSwitchConfiguration: KillSwitchConfiguration, currentEnvironment: AmsAPIEnvironment) {
-        self.killSwitchConfiguration = killSwitchConfiguration
-        self.currentEnvironment = currentEnvironment
-    }
-
+    /// Whether the kill-switch is currently displaying.
+    var isDisplaying: Bool { get }
+    
+    /// Parses the response data to kill switch observable.
+    ///
+    /// - Parameter responseData: response data normally from the api.
+    /// - Returns: Observable killswitch value.
+    func parseKillSwitchResponse(responseData: Data?) -> BellerophonObservable?
+    
+    /// Updates the display given the status.
+    ///
+    /// - Parameter status: Observable that will determine if the kill switch view should be displayed.
+    func updateDisplay(status: BellerophonObservable)
+    
+    /// Dismisses kill-switch.
+    /// Does nothing if kill-switch is not being displayed.
+    func dismissKillSwitch()
+    
     /// Asynchronously checks app status by hitting the app status endpoint.
     /// If the kill switch is enabled via API response, then kill switch view will be displayed.
     /// Note: - Only call this method if kill switch is enabled
-    func checkAppStatus(errorHandler: ErrorClosure? = nil) {
-        self.errorHandler = errorHandler
-        bellerophonManager.checkAppStatus()
-    }
-
+    func checkAppStatus(errorHandler: ErrorClosure?)
 }
 
-// MARK: - BellerophonManagerDelegate
-extension KillSwitchManager: BellerophonManagerDelegate {
-
-    public func bellerophonStatus(_ manager: BellerophonManager, completion: @escaping (BellerophonObservable?, Error?) -> ()) {
-        guard let endpoint = KillSwitchEndpoint(path: currentEnvironment.killSwitchPath) else {
-            return
+extension KillSwitchManager {
+    
+    public func displayKillSwitchIfNeeded(responseData: Data?) -> Bool {
+        if let killSwitch = parseKillSwitchResponse(responseData: responseData) {
+            Ronco.killSwitchManager?.updateDisplay(status: killSwitch)
+            return true
+        }
+        return false
+    }
+    
+    public func displayKillSwitchIfNeeded(response: Any?) -> Bool {
+        guard let response = response else {
+            return false
         }
         
-        Ronco.network?.request(endpoint: endpoint) { (result: Result<KillSwitch>) in
-            guard let killSwitchView = self.killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator else {
-                let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
-                completion(nil, error)
-                return
-            }
-
-            switch result {
-            case .success(let killSwitch):
-                killSwitchView.update(text: killSwitch.userMessage())
-                completion(killSwitch, nil)
-            case .failure(let error):
-                completion(nil, error as NSError)
-            }
-        }
+        let data = try? JSONSerialization.data(withJSONObject: response, options: [])
+        return displayKillSwitchIfNeeded(responseData: data)
     }
 
-    // Bellerophon uses `receivedError` to propogate errors so an `errorHandler` is required to keep the SDK API clean
-    public func receivedError(error: NSError) {
-        errorHandler?(error)
-    }
-
-    public func shouldForceUpdate() {
-        killSwitchConfiguration.delegate?.shouldForceUpdate()
-    }
-
-    public func shouldKillSwitch() {
-        killSwitchConfiguration.delegate?.shouldKillSwitch()
-    }
-
-    public func bellerophonWillEngage(_ manager: BellerophonManager, event: BellerophonEvent) {
-        killSwitchConfiguration.delegate?.bellerophonWillEngage(manager, event: event)
-    }
-
-    public func bellerophonWillDisengage(_ manager: BellerophonManager, event: BellerophonEvent) {
-        killSwitchConfiguration.delegate?.bellerophonWillDisengage(manager, event: event)
-    }
-
-}
-
-extension KillSwitchManager: EnvironmentProviderDelegate {
-    
-    public func didSelect(environment: AmsAPIEnvironment) {
-        currentEnvironment = environment
-    }
 }
