@@ -15,7 +15,7 @@ public final class AMSKillSwitchManager {
     fileprivate lazy var bellerophonManager: BellerophonManager = {
         let config = BellerophonConfig(window: killSwitchConfiguration.window,
                                        killSwitchView: killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent(),
-                                       forceUpdateView: nil,
+                                       forceUpdateView: killSwitchConfiguration.forceUpdateViewConfiguration.viewToPresent(),
                                        delegate: self)
         return BellerophonManager(config: config)
     }()
