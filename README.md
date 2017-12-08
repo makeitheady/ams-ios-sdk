@@ -1,6 +1,6 @@
 # Ronco
 
-AMS SDK to help developers kick start their projects and connect with AMS endpoints.
+AMS SDK to help developers kick start their projects and connect with AMS endpoints. Read the [AMS SDK page](https://sites.google.com/prolificinteractive.com/ams/sdk) on the Prolific Hub to learn more.
 
 ## Getting Started
 
