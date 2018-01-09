@@ -1,3 +1,4 @@
+source 'https://github.com/CocoaPods/Specs.git'
 source 'ssh://git@bitbucket.org/prolificinteractive/pibrary-ios.git'
 
 platform :ios, '9.0'
@@ -10,7 +11,7 @@ target 'RoncoApp' do
   pod 'AMS_SDK', git: 'git@bitbucket.org:prolificinteractive/ams-sdk.git'
   
   # https://github.com/Alamofire/Alamofire/releases
-  pod 'Alamofire', '~> 4.5.1'
+  pod 'Alamofire', '4.5.1'
   
   # https://github.com/Alamofire/AlamofireImage
   pod 'AlamofireImage', '~> 3.3'
