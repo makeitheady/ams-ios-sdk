@@ -17,10 +17,14 @@ These instructions will have the  project up and running on your local machine f
 
 The project lives in BitBucket as a private cocoapod.
 
-To integrate the SDK into your project, run the following command
+To integrate the SDK into your project, add the following to your podfile.
 
 ```
-pod 'AMS-SDK', :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git', :tag => '0.1.3'
+source 'https://github.com/CocoaPods/Specs.git'
+source 'ssh://git@bitbucket.org/prolificinteractive/pibrary-ios.git'
+
+pod 'AMS_SDK', :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git'
+
 ```
 
 To become more familiar with how to use the SDK, you may clone the SDK directly and run its sample project found in the `Example` directory.
