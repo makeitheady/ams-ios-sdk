@@ -39,7 +39,7 @@ extension KillSwitchManager {
     
     public func displayKillSwitchIfNeeded(responseData: Data?) -> Bool {
         if let killSwitch = parseKillSwitchResponse(responseData: responseData) {
-            Ronco.killSwitchManager?.updateDisplay(status: killSwitch)
+            AmsSDK.killSwitchManager?.updateDisplay(status: killSwitch)
             return true
         }
         return false

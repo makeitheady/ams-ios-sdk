@@ -17,7 +17,7 @@ public final class DebugMenuBuilder: MenuBuilder {
         self.debugMenu = debugMenu
     }
     
-    func build<T: AmsAPIEnvironment>(configuration: DebugMenuConfiguration,
+    func build<T>(configuration: DebugMenuConfiguration,
                                      environmentProvider: EnvironmentProvider<T>,
                                      delegate: DebugMenuDelegate?) {
         

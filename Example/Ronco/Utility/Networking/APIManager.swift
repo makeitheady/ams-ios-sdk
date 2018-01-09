@@ -8,7 +8,7 @@
 
 import Foundation
 import Alamofire
-import Ronco
+import AMS_SDK
 
 typealias Headers = [String: String]
 
@@ -25,7 +25,7 @@ internal struct APIManager: DataRetriever {
                           encoding: router.encoding,
                           headers: headers).responseJSON { (response) in
                             
-                            if Ronco.killSwitchManager?.displayKillSwitchIfNeeded(responseData: response.data) ?? false {
+                            if AmsSDK.killSwitchManager?.displayKillSwitchIfNeeded(responseData: response.data) ?? false {
                                 return
                             }
                             

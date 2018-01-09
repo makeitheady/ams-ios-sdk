@@ -1,5 +1,5 @@
 //
-//  Ronco.swift
+//  AmsSDK.swift
 //  Ronco
 //
 //  Created by Jonathan Samudio on 11/8/17.
@@ -9,7 +9,7 @@
 import Foundation
 import Alamofire
 
-public final class Ronco {
+public final class AmsSDK {
     
     /// Network provider of the SDK, handles AMS requests.
     public static var network: NetworkProvider?
@@ -26,7 +26,7 @@ public final class Ronco {
     ///   - environmentProvider: Contains the applications environments.
     ///   - debugMenuConfiguration: Yoshi menu configuration.
     ///   - killSwitchConfiguration: Kill Switch configuration (also handles force update).
-    public static func configure<T: AmsAPIEnvironment>(environmentProvider: EnvironmentProvider<T>,
+    public static func configure<T>(environmentProvider: EnvironmentProvider<T>,
                                                        debugMenuConfiguration: DebugMenuConfiguration? = nil,
                                                        killSwitchConfiguration: KillSwitchConfiguration? = nil) {
         
@@ -42,17 +42,17 @@ public final class Ronco {
     ///   - networkProvider: Network provider for requests.
     static func injectDependencies(debugMenuBuilder: MenuBuilder? = nil, networkProvider: NetworkProvider? = nil) {
         if let debugMenuBuilder = debugMenuBuilder {
-            Ronco.debugMenuBuilder = debugMenuBuilder
+            AmsSDK.debugMenuBuilder = debugMenuBuilder
         }
         
         if let networkProvider = networkProvider {
-            Ronco.network = networkProvider
+            AmsSDK.network = networkProvider
         }
     }
 }
 
 // MARK: - Kill Switch
-extension Ronco {
+extension AmsSDK {
 
     /// Asynchronously checks app status by hitting the app status endpoint.
     /// If the kill switch is enabled via API response, then kill switch view will be displayed.
@@ -62,9 +62,9 @@ extension Ronco {
     }
 }
 
-private extension Ronco {
+private extension AmsSDK {
     
-    static func setupDebugMenu<T: AmsAPIEnvironment>(debugMenuConfiguration: DebugMenuConfiguration?,
+    static func setupDebugMenu<T>(debugMenuConfiguration: DebugMenuConfiguration?,
                                                      environmentProvider: EnvironmentProvider<T>) {
         if let configuration = debugMenuConfiguration {
             debugMenuBuilder.build(configuration: configuration,
@@ -73,7 +73,7 @@ private extension Ronco {
         }
     }
     
-    static func setupKillSwitch<T: AmsAPIEnvironment >(killSwitchConfiguration: KillSwitchConfiguration?,
+    static func setupKillSwitch<T>(killSwitchConfiguration: KillSwitchConfiguration?,
                                                        environmentProvider: EnvironmentProvider<T>) {
         if let configuration = killSwitchConfiguration {
             let manager = AMSKillSwitchManager(killSwitchConfiguration: configuration,

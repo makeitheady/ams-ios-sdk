@@ -5,6 +5,8 @@
 //  Created by Satinder Singh on 11/15/17.
 //
 
+import UIKit
+
 /// Protocol that `UIView` and `UILayoutGuide` will conform to.
 /// Takes into account `safeAreaLayoutGuide` based on current OS
 /// Used in `UIView+Programmatic` to create a cleaner API

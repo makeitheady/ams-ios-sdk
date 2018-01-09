@@ -11,7 +11,7 @@
 		200683CA1FB378BB00B83539 /* AlamofireNetworkProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */; };
 		200683CD1FB378E300B83539 /* DataExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683CC1FB378E300B83539 /* DataExtension.swift */; };
 		200ED5E71FBE030000663CF5 /* APIEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200ED5E61FBE02FF00663CF5 /* APIEnvironment.swift */; };
-		204DE63B1FB3734500E684C2 /* Ronco.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63A1FB3734500E684C2 /* Ronco.swift */; };
+		204DE63B1FB3734500E684C2 /* AmsSDK.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63A1FB3734500E684C2 /* AmsSDK.swift */; };
 		204DE6401FB376AB00E684C2 /* DebugMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63E1FB376AB00E684C2 /* DebugMenuBuilder.swift */; };
 		204DE6411FB376AB00E684C2 /* DateSelectorMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204DE63F1FB376AB00E684C2 /* DateSelectorMenu.swift */; };
 		2052C3A71FC346EB00B84535 /* AnchorProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2052C3A31FC346EB00B84535 /* AnchorProvider.swift */; };
@@ -42,16 +42,18 @@
 		205C80D81FCF270D0094404D /* FakeKillSwitchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205C80D71FCF270D0094404D /* FakeKillSwitchView.swift */; };
 		2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */; };
 		2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */; };
-		20C69B231FB36F520094A8FC /* Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20C69B191FB36F520094A8FC /* Ronco.framework */; };
+		20C69B231FB36F520094A8FC /* AMS_SDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 20C69B191FB36F520094A8FC /* AMS_SDK.framework */; };
 		20C69B281FB36F520094A8FC /* RoncoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20C69B271FB36F520094A8FC /* RoncoTests.swift */; };
-		20C69B2A1FB36F520094A8FC /* Ronco.h in Headers */ = {isa = PBXBuildFile; fileRef = 20C69B1C1FB36F520094A8FC /* Ronco.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		20D973FA1FB9FBFA00B89648 /* DebugMenuConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D973F91FB9FBFA00B89648 /* DebugMenuConfiguration.swift */; };
 		20D973FD1FBA049B00B89648 /* CustomError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D973FC1FBA049B00B89648 /* CustomError.swift */; };
 		20D973FF1FBA063700B89648 /* DateExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D973FE1FBA063700B89648 /* DateExtension.swift */; };
 		20D974021FBA0BF900B89648 /* DateExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D973FE1FBA063700B89648 /* DateExtension.swift */; };
 		20D974061FBA0D9C00B89648 /* StringExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D974051FBA0D9C00B89648 /* StringExtension.swift */; };
-		390F8B6701A16C382FB31136 /* Pods_Ronco.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2FB89083E8585EDFF500990C /* Pods_Ronco.framework */; };
+		20EDBE1A20056EA40082716D /* AmsAPIEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EDBE1920056EA40082716D /* AmsAPIEnvironment.swift */; };
+		20EDBE1F20056F2F0082716D /* AMSKillSwitchManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */; };
 		453B90A8CB7372B265AB9827 /* Pods_RoncoTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */; };
+		8F7997AB7DE45DAE3E8AE3A9 /* Pods_AMS_SDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 984F9D8E56F3F70E525F4046 /* Pods_AMS_SDK.framework */; };
+		D4A3973376E29A834F6255E6 /* Pods_AMS_SDKTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE8B292CA303B034EB01D88F /* Pods_AMS_SDKTests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -69,7 +71,7 @@
 		200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkProvider.swift; sourceTree = "<group>"; };
 		200683CC1FB378E300B83539 /* DataExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExtension.swift; sourceTree = "<group>"; };
 		200ED5E61FBE02FF00663CF5 /* APIEnvironment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APIEnvironment.swift; sourceTree = "<group>"; };
-		204DE63A1FB3734500E684C2 /* Ronco.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ronco.swift; sourceTree = "<group>"; };
+		204DE63A1FB3734500E684C2 /* AmsSDK.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmsSDK.swift; sourceTree = "<group>"; };
 		204DE63E1FB376AB00E684C2 /* DebugMenuBuilder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DebugMenuBuilder.swift; sourceTree = "<group>"; };
 		204DE63F1FB376AB00E684C2 /* DateSelectorMenu.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DateSelectorMenu.swift; sourceTree = "<group>"; };
 		2052C3A31FC346EB00B84535 /* AnchorProvider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AnchorProvider.swift; sourceTree = "<group>"; };
@@ -100,22 +102,29 @@
 		205C80D71FCF270D0094404D /* FakeKillSwitchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeKillSwitchView.swift; sourceTree = "<group>"; };
 		2075064B1FBB804D00E63B68 /* EnvironmentProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentProvider.swift; sourceTree = "<group>"; };
 		2075064E1FBBA50500E63B68 /* DebugMenuDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuDelegate.swift; sourceTree = "<group>"; };
-		20C69B191FB36F520094A8FC /* Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		20C69B1C1FB36F520094A8FC /* Ronco.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Ronco.h; sourceTree = "<group>"; };
+		20C69B191FB36F520094A8FC /* AMS_SDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AMS_SDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		20C69B1D1FB36F520094A8FC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		20C69B221FB36F520094A8FC /* RoncoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoncoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		20C69B221FB36F520094A8FC /* AMS-SDKTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AMS-SDKTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		20C69B271FB36F520094A8FC /* RoncoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoncoTests.swift; sourceTree = "<group>"; };
 		20C69B291FB36F520094A8FC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		20D973F91FB9FBFA00B89648 /* DebugMenuConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenuConfiguration.swift; sourceTree = "<group>"; };
 		20D973FC1FBA049B00B89648 /* CustomError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomError.swift; sourceTree = "<group>"; };
 		20D973FE1FBA063700B89648 /* DateExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateExtension.swift; sourceTree = "<group>"; };
 		20D974051FBA0D9C00B89648 /* StringExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringExtension.swift; sourceTree = "<group>"; };
+		20EDBE1920056EA40082716D /* AmsAPIEnvironment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AmsAPIEnvironment.swift; path = Protocols/AmsAPIEnvironment.swift; sourceTree = "<group>"; };
+		20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AMSKillSwitchManager.swift; path = KillSwitch/Protocols/AMSKillSwitchManager.swift; sourceTree = "<group>"; };
 		2FB89083E8585EDFF500990C /* Pods_Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RoncoTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FDF8EF6D2591FCFF3B47C68 /* Pods-AMS-SDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDK.debug.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDK/Pods-AMS-SDK.debug.xcconfig"; sourceTree = "<group>"; };
 		4C1F1DC18245DC063297C59E /* Pods-Ronco.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.release.xcconfig"; sourceTree = "<group>"; };
+		5D2EBCC5C356756BC2CDC8C2 /* Pods-AMS-SDKTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDKTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests.release.xcconfig"; sourceTree = "<group>"; };
 		781C7079E6A84E1E015DC199 /* Pods-Ronco.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.debug.xcconfig"; sourceTree = "<group>"; };
 		7B95E2CCBBC673D81F44EF33 /* Pods-RoncoTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RoncoTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests.release.xcconfig"; sourceTree = "<group>"; };
+		90F4D4E07B390303A3CC7302 /* Pods-AMS-SDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDK.release.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDK/Pods-AMS-SDK.release.xcconfig"; sourceTree = "<group>"; };
+		984F9D8E56F3F70E525F4046 /* Pods_AMS_SDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AMS_SDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7B451C0D49F6EB092E5BEAE /* Pods-AMS-SDKTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDKTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests.debug.xcconfig"; sourceTree = "<group>"; };
 		F4640FB5C9C4F5E0B592FCB7 /* Pods-RoncoTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RoncoTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests.debug.xcconfig"; sourceTree = "<group>"; };
+		FE8B292CA303B034EB01D88F /* Pods_AMS_SDKTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AMS_SDKTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -123,7 +132,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				390F8B6701A16C382FB31136 /* Pods_Ronco.framework in Frameworks */,
+				8F7997AB7DE45DAE3E8AE3A9 /* Pods_AMS_SDK.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -131,8 +140,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				20C69B231FB36F520094A8FC /* Ronco.framework in Frameworks */,
+				20C69B231FB36F520094A8FC /* AMS_SDK.framework in Frameworks */,
 				453B90A8CB7372B265AB9827 /* Pods_RoncoTests.framework in Frameworks */,
+				D4A3973376E29A834F6255E6 /* Pods_AMS_SDKTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -177,6 +187,7 @@
 		2052C3BC1FC347B200B84535 /* KillSwitch */ = {
 			isa = PBXGroup;
 			children = (
+				20EDBE1D20056F200082716D /* Protocols */,
 				2052C3BD1FC347BA00B84535 /* DefaultKillSwitchView.swift */,
 				2052C3C41FC347BA00B84535 /* KillSwitch.swift */,
 				2052C3C01FC347BA00B84535 /* KillSwitchConfiguration.swift */,
@@ -200,6 +211,7 @@
 		2052C3D21FC3481C00B84535 /* Protocols */ = {
 			isa = PBXGroup;
 			children = (
+				20EDBE1920056EA40082716D /* AmsAPIEnvironment.swift */,
 				2052C3D41FC3482A00B84535 /* Endpoint.swift */,
 				2052C3D31FC3482A00B84535 /* EnvironmentProviderDelegate.swift */,
 			);
@@ -241,8 +253,8 @@
 		20C69B0F1FB36F520094A8FC = {
 			isa = PBXGroup;
 			children = (
-				20C69B1B1FB36F520094A8FC /* Ronco */,
-				20C69B261FB36F520094A8FC /* RoncoTests */,
+				20C69B1B1FB36F520094A8FC /* AMS-SDK */,
+				20C69B261FB36F520094A8FC /* AMS-SDKTests */,
 				20C69B1A1FB36F520094A8FC /* Products */,
 				7CAC2C4E2B398652C8E404AF /* Pods */,
 				F761C26C90E2E211265D4D15 /* Frameworks */,
@@ -252,13 +264,13 @@
 		20C69B1A1FB36F520094A8FC /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				20C69B191FB36F520094A8FC /* Ronco.framework */,
-				20C69B221FB36F520094A8FC /* RoncoTests.xctest */,
+				20C69B191FB36F520094A8FC /* AMS_SDK.framework */,
+				20C69B221FB36F520094A8FC /* AMS-SDKTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		20C69B1B1FB36F520094A8FC /* Ronco */ = {
+		20C69B1B1FB36F520094A8FC /* AMS-SDK */ = {
 			isa = PBXGroup;
 			children = (
 				2052C3BC1FC347B200B84535 /* KillSwitch */,
@@ -267,14 +279,13 @@
 				200683CB1FB378D500B83539 /* Extensions */,
 				204DE63D1FB3767200E684C2 /* DebugMenu */,
 				204DE63C1FB3766B00E684C2 /* Networking */,
-				20C69B1C1FB36F520094A8FC /* Ronco.h */,
 				20C69B1D1FB36F520094A8FC /* Info.plist */,
-				204DE63A1FB3734500E684C2 /* Ronco.swift */,
+				204DE63A1FB3734500E684C2 /* AmsSDK.swift */,
 			);
-			path = Ronco;
+			path = "AMS-SDK";
 			sourceTree = "<group>";
 		};
-		20C69B261FB36F520094A8FC /* RoncoTests */ = {
+		20C69B261FB36F520094A8FC /* AMS-SDKTests */ = {
 			isa = PBXGroup;
 			children = (
 				205C80BE1FCF0B2D0094404D /* Mock */,
@@ -285,7 +296,7 @@
 				205C80D31FCF22390094404D /* DateExtensionTests.swift */,
 				205C80D51FCF25610094404D /* KillSwitchManagerTests.swift */,
 			);
-			path = RoncoTests;
+			path = "AMS-SDKTests";
 			sourceTree = "<group>";
 		};
 		20D973FB1FBA049300B89648 /* Enum */ = {
@@ -296,6 +307,14 @@
 			path = Enum;
 			sourceTree = "<group>";
 		};
+		20EDBE1D20056F200082716D /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */,
+			);
+			name = Protocols;
+			sourceTree = "<group>";
+		};
 		7CAC2C4E2B398652C8E404AF /* Pods */ = {
 			isa = PBXGroup;
 			children = (
@@ -303,6 +322,10 @@
 				4C1F1DC18245DC063297C59E /* Pods-Ronco.release.xcconfig */,
 				F4640FB5C9C4F5E0B592FCB7 /* Pods-RoncoTests.debug.xcconfig */,
 				7B95E2CCBBC673D81F44EF33 /* Pods-RoncoTests.release.xcconfig */,
+				3FDF8EF6D2591FCFF3B47C68 /* Pods-AMS-SDK.debug.xcconfig */,
+				90F4D4E07B390303A3CC7302 /* Pods-AMS-SDK.release.xcconfig */,
+				D7B451C0D49F6EB092E5BEAE /* Pods-AMS-SDKTests.debug.xcconfig */,
+				5D2EBCC5C356756BC2CDC8C2 /* Pods-AMS-SDKTests.release.xcconfig */,
 			);
 			name = Pods;
 			sourceTree = "<group>";
@@ -312,6 +335,8 @@
 			children = (
 				2FB89083E8585EDFF500990C /* Pods_Ronco.framework */,
 				358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */,
+				984F9D8E56F3F70E525F4046 /* Pods_AMS_SDK.framework */,
+				FE8B292CA303B034EB01D88F /* Pods_AMS_SDKTests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -323,16 +348,15 @@
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				20C69B2A1FB36F520094A8FC /* Ronco.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		20C69B181FB36F520094A8FC /* Ronco */ = {
+		20C69B181FB36F520094A8FC /* AMS-SDK */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 20C69B2D1FB36F520094A8FC /* Build configuration list for PBXNativeTarget "Ronco" */;
+			buildConfigurationList = 20C69B2D1FB36F520094A8FC /* Build configuration list for PBXNativeTarget "AMS-SDK" */;
 			buildPhases = (
 				3E5E6C6B1849155383D0BB10 /* [CP] Check Pods Manifest.lock */,
 				20C69B141FB36F520094A8FC /* Sources */,
@@ -345,14 +369,14 @@
 			);
 			dependencies = (
 			);
-			name = Ronco;
+			name = "AMS-SDK";
 			productName = Ronco;
-			productReference = 20C69B191FB36F520094A8FC /* Ronco.framework */;
+			productReference = 20C69B191FB36F520094A8FC /* AMS_SDK.framework */;
 			productType = "com.apple.product-type.framework";
 		};
-		20C69B211FB36F520094A8FC /* RoncoTests */ = {
+		20C69B211FB36F520094A8FC /* AMS-SDKTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 20C69B301FB36F520094A8FC /* Build configuration list for PBXNativeTarget "RoncoTests" */;
+			buildConfigurationList = 20C69B301FB36F520094A8FC /* Build configuration list for PBXNativeTarget "AMS-SDKTests" */;
 			buildPhases = (
 				6A20C98DC68461798EAA2CA3 /* [CP] Check Pods Manifest.lock */,
 				20C69B1E1FB36F520094A8FC /* Sources */,
@@ -366,9 +390,9 @@
 			dependencies = (
 				20C69B251FB36F520094A8FC /* PBXTargetDependency */,
 			);
-			name = RoncoTests;
+			name = "AMS-SDKTests";
 			productName = RoncoTests;
-			productReference = 20C69B221FB36F520094A8FC /* RoncoTests.xctest */;
+			productReference = 20C69B221FB36F520094A8FC /* AMS-SDKTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -392,7 +416,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 20C69B131FB36F520094A8FC /* Build configuration list for PBXProject "Ronco" */;
+			buildConfigurationList = 20C69B131FB36F520094A8FC /* Build configuration list for PBXProject "AMS-SDK" */;
 			compatibilityVersion = "Xcode 8.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -404,8 +428,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				20C69B181FB36F520094A8FC /* Ronco */,
-				20C69B211FB36F520094A8FC /* RoncoTests */,
+				20C69B181FB36F520094A8FC /* AMS-SDK */,
+				20C69B211FB36F520094A8FC /* AMS-SDKTests */,
 			);
 		};
 /* End PBXProject section */
@@ -440,7 +464,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Ronco/Pods-Ronco-resources.sh\"\n";
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-AMS-SDK/Pods-AMS-SDK-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		3E5E6C6B1849155383D0BB10 /* [CP] Check Pods Manifest.lock */ = {
@@ -454,11 +478,11 @@
 			);
 			name = "[CP] Check Pods Manifest.lock";
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Ronco-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-AMS-SDK-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 		4B7D4B6FC0B5C6B456F2E892 /* [CP] Copy Pods Resources */ = {
@@ -473,7 +497,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests-resources.sh\"\n";
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		6A20C98DC68461798EAA2CA3 /* [CP] Check Pods Manifest.lock */ = {
@@ -487,11 +511,11 @@
 			);
 			name = "[CP] Check Pods Manifest.lock";
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-RoncoTests-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-AMS-SDKTests-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 		98BC8549C702D84E5BB50BD7 /* [CP] Embed Pods Frameworks */ = {
@@ -500,7 +524,7 @@
 			files = (
 			);
 			inputPaths = (
-				"${SRCROOT}/Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests-frameworks.sh",
+				"${SRCROOT}/Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests-frameworks.sh",
 				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
 				"${BUILT_PRODUCTS_DIR}/Bellerophon/Bellerophon.framework",
 				"${BUILT_PRODUCTS_DIR}/CryptoSwift/CryptoSwift.framework",
@@ -515,7 +539,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests-frameworks.sh\"\n";
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -527,6 +551,7 @@
 			files = (
 				2052C3C51FC347BA00B84535 /* DefaultKillSwitchView.swift in Sources */,
 				2052C3C61FC347BA00B84535 /* KillSwitchViewModel.swift in Sources */,
+				20EDBE1A20056EA40082716D /* AmsAPIEnvironment.swift in Sources */,
 				2052C3AA1FC346EB00B84535 /* Alias.swift in Sources */,
 				2052C3C91FC347BA00B84535 /* KillSwitchViewConfiguration.swift in Sources */,
 				2052C3C81FC347BA00B84535 /* KillSwitchConfiguration.swift in Sources */,
@@ -538,7 +563,7 @@
 				2052C3A81FC346EB00B84535 /* UIImageView+Emoji.swift in Sources */,
 				20D973FA1FB9FBFA00B89648 /* DebugMenuConfiguration.swift in Sources */,
 				20D973FD1FBA049B00B89648 /* CustomError.swift in Sources */,
-				204DE63B1FB3734500E684C2 /* Ronco.swift in Sources */,
+				204DE63B1FB3734500E684C2 /* AmsSDK.swift in Sources */,
 				2052C3D61FC3482A00B84535 /* Endpoint.swift in Sources */,
 				2052C3CB1FC347BA00B84535 /* KillSwitchManagerDelegate.swift in Sources */,
 				204DE6411FB376AB00E684C2 /* DateSelectorMenu.swift in Sources */,
@@ -546,6 +571,7 @@
 				2052C3CC1FC347BA00B84535 /* KillSwitch.swift in Sources */,
 				2075064F1FBBA50500E63B68 /* DebugMenuDelegate.swift in Sources */,
 				2052C3D51FC3482A00B84535 /* EnvironmentProviderDelegate.swift in Sources */,
+				20EDBE1F20056F2F0082716D /* AMSKillSwitchManager.swift in Sources */,
 				205C80C61FCF107C0094404D /* YoshiDebugMenu.swift in Sources */,
 				2075064C1FBB804D00E63B68 /* EnvironmentProvider.swift in Sources */,
 				2052C3D01FC3480100B84535 /* KillSwitchEndpoint.swift in Sources */,
@@ -581,7 +607,7 @@
 /* Begin PBXTargetDependency section */
 		20C69B251FB36F520094A8FC /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 20C69B181FB36F520094A8FC /* Ronco */;
+			target = 20C69B181FB36F520094A8FC /* AMS-SDK */;
 			targetProxy = 20C69B241FB36F520094A8FC /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -702,7 +728,7 @@
 		};
 		20C69B2E1FB36F520094A8FC /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 781C7079E6A84E1E015DC199 /* Pods-Ronco.debug.xcconfig */;
+			baseConfigurationReference = 3FDF8EF6D2591FCFF3B47C68 /* Pods-AMS-SDK.debug.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "";
@@ -711,10 +737,10 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = Ronco/Info.plist;
+				INFOPLIST_FILE = "AMS-SDK/Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited)";
-				PRODUCT_BUNDLE_IDENTIFIER = com.prolificinteractive.Ronco;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.prolificinteractive.AMS-SDK";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SKIP_INSTALL = YES;
 				SWIFT_OBJC_BRIDGING_HEADER = "";
@@ -726,7 +752,7 @@
 		};
 		20C69B2F1FB36F520094A8FC /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4C1F1DC18245DC063297C59E /* Pods-Ronco.release.xcconfig */;
+			baseConfigurationReference = 90F4D4E07B390303A3CC7302 /* Pods-AMS-SDK.release.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "";
@@ -735,10 +761,10 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = Ronco/Info.plist;
+				INFOPLIST_FILE = "AMS-SDK/Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited)";
-				PRODUCT_BUNDLE_IDENTIFIER = com.prolificinteractive.Ronco;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.prolificinteractive.AMS-SDK";
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SKIP_INSTALL = YES;
 				SWIFT_OBJC_BRIDGING_HEADER = "";
@@ -749,7 +775,7 @@
 		};
 		20C69B311FB36F520094A8FC /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F4640FB5C9C4F5E0B592FCB7 /* Pods-RoncoTests.debug.xcconfig */;
+			baseConfigurationReference = D7B451C0D49F6EB092E5BEAE /* Pods-AMS-SDKTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -764,7 +790,7 @@
 		};
 		20C69B321FB36F520094A8FC /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7B95E2CCBBC673D81F44EF33 /* Pods-RoncoTests.release.xcconfig */;
+			baseConfigurationReference = 5D2EBCC5C356756BC2CDC8C2 /* Pods-AMS-SDKTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -780,7 +806,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		20C69B131FB36F520094A8FC /* Build configuration list for PBXProject "Ronco" */ = {
+		20C69B131FB36F520094A8FC /* Build configuration list for PBXProject "AMS-SDK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				20C69B2B1FB36F520094A8FC /* Debug */,
@@ -789,7 +815,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		20C69B2D1FB36F520094A8FC /* Build configuration list for PBXNativeTarget "Ronco" */ = {
+		20C69B2D1FB36F520094A8FC /* Build configuration list for PBXNativeTarget "AMS-SDK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				20C69B2E1FB36F520094A8FC /* Debug */,
@@ -798,7 +824,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		20C69B301FB36F520094A8FC /* Build configuration list for PBXNativeTarget "RoncoTests" */ = {
+		20C69B301FB36F520094A8FC /* Build configuration list for PBXNativeTarget "AMS-SDKTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				20C69B311FB36F520094A8FC /* Debug */,

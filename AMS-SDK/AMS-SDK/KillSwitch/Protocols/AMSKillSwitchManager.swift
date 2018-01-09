@@ -73,7 +73,7 @@ extension AMSKillSwitchManager: BellerophonManagerDelegate {
             return
         }
         
-        Ronco.network?.request(endpoint: endpoint) { (result: Result<KillSwitch>) in
+        AmsSDK.network?.request(endpoint: endpoint) { (result: Result<KillSwitch>) in
             guard let killSwitchView = self.killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator else {
                 let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
                 completion(nil, error)

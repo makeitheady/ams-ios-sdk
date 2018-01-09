@@ -70,6 +70,7 @@
 		207506421FBB5B1E00E63B68 /* FoundersGrotesk-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2075063F1FBB5B1E00E63B68 /* FoundersGrotesk-Bold.otf */; };
 		207506431FBB5B1E00E63B68 /* Graphik-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 207506401FBB5B1E00E63B68 /* Graphik-Medium.otf */; };
 		207506511FBBA8B300E63B68 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 207506501FBBA8B300E63B68 /* Assets.xcassets */; };
+		20EDBE2120057A5C0082716D /* AMS_SDK.podspec in Resources */ = {isa = PBXBuildFile; fileRef = 20EDBE2020057A5C0082716D /* AMS_SDK.podspec */; };
 		2ADC162E4C525502F4F91CAA /* Pods_RoncoApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A917F90467F2DA0DBC946C99 /* Pods_RoncoApp.framework */; };
 		607FACD61AFB9204008FA782 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD51AFB9204008FA782 /* AppDelegate.swift */; };
 		607FACD81AFB9204008FA782 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD71AFB9204008FA782 /* ViewController.swift */; };
@@ -155,6 +156,7 @@
 		207506401FBB5B1E00E63B68 /* Graphik-Medium.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Graphik-Medium.otf"; sourceTree = "<group>"; };
 		207506441FBB5B7000E63B68 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = SupportingFiles/Info.plist; sourceTree = "<group>"; };
 		207506501FBBA8B300E63B68 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20EDBE2020057A5C0082716D /* AMS_SDK.podspec */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = AMS_SDK.podspec; path = ../AMS_SDK.podspec; sourceTree = "<group>"; };
 		2251E33A525E5E8D0AF52FBD /* Pods_Ronco_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		33CDC910E53665693D62CEAC /* Pods-Ronco_Tests.alpha.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.alpha.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.alpha.xcconfig"; sourceTree = "<group>"; };
 		389C9E89843760679081D0E4 /* Pods-Ronco_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Tests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Tests/Pods-Ronco_Tests.debug.xcconfig"; sourceTree = "<group>"; };
@@ -165,7 +167,6 @@
 		607FACE51AFB9204008FA782 /* Ronco_Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Ronco_Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		607FACEA1AFB9204008FA782 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		607FACEB1AFB9204008FA782 /* Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests.swift; sourceTree = "<group>"; };
-		60A0EB55FABA8EB912F38CD3 /* Ronco.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = Ronco.podspec; path = ../Ronco.podspec; sourceTree = "<group>"; };
 		7F699FDEC7F15EFBEBFB2926 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 		8AF059BC6F263F89E99DB890 /* Pods_Ronco_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		90B5D841C111BE854DD886DA /* Pods-Ronco_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco_Example.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco_Example/Pods-Ronco_Example.release.xcconfig"; sourceTree = "<group>"; };
@@ -460,7 +461,7 @@
 		607FACF51AFB993E008FA782 /* Podspec Metadata */ = {
 			isa = PBXGroup;
 			children = (
-				60A0EB55FABA8EB912F38CD3 /* Ronco.podspec */,
+				20EDBE2020057A5C0082716D /* AMS_SDK.podspec */,
 				D2133570D49476151148CA30 /* README.md */,
 				7F699FDEC7F15EFBEBFB2926 /* LICENSE */,
 			);
@@ -569,6 +570,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				20EDBE2120057A5C0082716D /* AMS_SDK.podspec in Resources */,
 				207505C61FBB58A900E63B68 /* LaunchScreen.storyboard in Resources */,
 				607FACDB1AFB9204008FA782 /* Main.storyboard in Resources */,
 				207506431FBB5B1E00E63B68 /* Graphik-Medium.otf in Resources */,
@@ -643,26 +645,26 @@
 			);
 			inputPaths = (
 				"${SRCROOT}/Pods/Target Support Files/Pods-RoncoApp/Pods-RoncoApp-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/AMS-SDK/AMS_SDK.framework",
 				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
 				"${BUILT_PRODUCTS_DIR}/AlamofireImage/AlamofireImage.framework",
 				"${BUILT_PRODUCTS_DIR}/Bellerophon/Bellerophon.framework",
 				"${BUILT_PRODUCTS_DIR}/CryptoSwift/CryptoSwift.framework",
 				"${BUILT_PRODUCTS_DIR}/Keys/Keys.framework",
 				"${BUILT_PRODUCTS_DIR}/PAPIClient/PAPIClient.framework",
-				"${BUILT_PRODUCTS_DIR}/Ronco/Ronco.framework",
 				"${BUILT_PRODUCTS_DIR}/Simcoe/Simcoe.framework",
 				"${BUILT_PRODUCTS_DIR}/Yoshi/Yoshi.framework",
 				"${BUILT_PRODUCTS_DIR}/mParticle-Apple-SDK/mParticle_Apple_SDK.framework",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/AMS_SDK.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Alamofire.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/AlamofireImage.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Bellerophon.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CryptoSwift.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Keys.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/PAPIClient.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Ronco.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Simcoe.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Yoshi.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/mParticle_Apple_SDK.framework",
@@ -679,7 +681,7 @@
 			);
 			inputPaths = (
 				"${SRCROOT}/Pods/Target Support Files/Pods-RoncoApp/Pods-RoncoApp-resources.sh",
-				"$PODS_CONFIGURATION_BUILD_DIR/HockeySDK/HockeySDKResources.bundle",
+				$PODS_CONFIGURATION_BUILD_DIR/HockeySDK/HockeySDKResources.bundle,
 			);
 			name = "[CP] Copy Pods Resources";
 			outputPaths = (

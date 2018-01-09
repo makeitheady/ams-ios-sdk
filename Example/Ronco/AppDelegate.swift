@@ -7,7 +7,7 @@
 //
 
 import UIKit
-import Ronco
+import AMS_SDK
 import PAPIClient
 
 @UIApplicationMain
@@ -44,12 +44,12 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             let config = KillSwitchViewConfiguration.viewModel(createKillSwitchViewModel())
             let killSwitchConfig = KillSwitchConfiguration(window: window, killSwitchViewConfiguration: config, delegate: nil)
 
-            Ronco.configure(environmentProvider: provider,
+            AmsSDK.configure(environmentProvider: provider,
                             debugMenuConfiguration: menuConfig,
                             killSwitchConfiguration: killSwitchConfig)
         }
         
-        Ronco.checkAppStatus()
+        AmsSDK.checkAppStatus()
         
         return Application().run()
     }
@@ -63,7 +63,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     }
 
     func applicationWillEnterForeground(_ application: UIApplication) {
-        Ronco.checkAppStatus() { (error) in
+        AmsSDK.checkAppStatus() { (error) in
             print(error)
         }
     }

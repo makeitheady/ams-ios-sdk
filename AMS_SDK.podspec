@@ -1,5 +1,5 @@
 #
-# Be sure to run `pod lib lint Ronco.podspec' to ensure this is a
+# Be sure to run `pod lib lint AMS-SDK.podspec' to ensure this is a
 # valid spec before submitting.
 #
 # Any lines starting with a # are optional, but their use is encouraged
@@ -7,7 +7,7 @@
 #
 
 Pod::Spec.new do |s|
-  s.name             = 'Ronco'
+  s.name             = 'AMS_SDK'
   s.version          = '0.1.3'
   s.summary          = 'AMS SDK'
 
@@ -21,17 +21,17 @@ Pod::Spec.new do |s|
 AMS SDK
                        DESC
 
-  s.homepage         = 'https://bitbucket.org/prolificinteractive/ronco/overview'
+  s.homepage         = 'https://bitbucket.org/prolificinteractive/ams-sdk/overview'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Prolific Interactive' => 'info@prolificinteractive.com' }
-  s.source           = { :git => 'git@bitbucket.org:prolificinteractive/ronco.git', :tag => s.version.to_s }
+  s.source           = { :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git', :tag => s.version.to_s }
 
   s.ios.deployment_target = '9.0'
 
-  s.source_files = 'Ronco/Ronco/**/*.{swift}'
+  s.source_files = 'AMS-SDK/AMS-SDK/**/*.{swift}'
 
     s.dependency 'Yoshi/QAKit', '3.0.0-beta.1'
     s.dependency 'Alamofire', '4.5.1'
     s.dependency 'CryptoSwift', '0.8.0'
-    s.dependency 'Bellerophon', '1.1.0'
+    s.dependency 'Bellerophon', '1.2.0'
 end

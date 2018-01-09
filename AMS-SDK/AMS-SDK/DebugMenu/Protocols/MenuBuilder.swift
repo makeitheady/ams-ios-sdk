@@ -16,7 +16,7 @@ protocol MenuBuilder {
     ///   - configuration: Debug menu configuration to setup the Yoshi menu.
     ///   - environmentProvider: Contains the environments of the application and handles when the environment is switched.
     ///   - delegate: Optional delegate for selecting the date.
-    func build<T: AmsAPIEnvironment>(configuration: DebugMenuConfiguration,
+    func build<T>(configuration: DebugMenuConfiguration,
                                      environmentProvider: EnvironmentProvider<T>,
                                      delegate: DebugMenuDelegate?)
 }

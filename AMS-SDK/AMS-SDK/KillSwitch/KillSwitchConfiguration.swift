@@ -5,6 +5,8 @@
 //  Created by Satinder Singh on 11/15/17.
 //
 
+import UIKit
+
 /// Kill Switch configuration.
 public struct KillSwitchConfiguration {
 

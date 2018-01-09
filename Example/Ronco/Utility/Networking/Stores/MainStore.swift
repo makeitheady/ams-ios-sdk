@@ -8,7 +8,7 @@
 
 import Foundation
 import Alamofire
-import Ronco
+import AMS_SDK
 
 internal struct MainStore: Store {
     
@@ -24,6 +24,6 @@ internal struct MainStore: Store {
      - parameter completed: completed closure
      */
     func getAllContent(completion: @escaping (Result<Content>) -> ()) {
-        Ronco.network?.request(endpoint: MainRouter(endPoint: .Features), completion: completion)
+        AmsSDK.network?.request(endpoint: MainRouter(endPoint: .Features), completion: completion)
     }
 }

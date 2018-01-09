@@ -1,6 +1,6 @@
-# Ronco
+# AMS-SDK
 
-AMS SDK to help developers kick start their projects and connect with AMS endpoints. Read the [AMS SDK page](https://sites.google.com/prolificinteractive.com/ams/sdk) on the Prolific Hub to learn more.
+AMS SDK to help developers kick start their projects and connect with AMS endpoints.
 
 ## Getting Started
 
@@ -20,21 +20,21 @@ The project lives in BitBucket as a private cocoapod.
 To integrate the SDK into your project, run the following command
 
 ```
-pod 'Ronco', :git => 'git@bitbucket.org:prolificinteractive/ronco.git', :tag => '0.0.1'
+pod 'AMS-SDK', :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git', :tag => '0.1.3'
 ```
 
 To become more familiar with how to use the SDK, you may clone the SDK directly and run its sample project found in the `Example` directory.
 
 ```
-git clone git@bitbucket.org:prolificinteractive/ronco.git
+git clone git@bitbucket.org:prolificinteractive/ams-sdk.git
 ```
 
 ## Usage
 
-In order to use the SDK, `import Ronco` in your app delegate. The configuration function takes in an environment provider, debug menu configuration and kill switch configuration objects. The Debug menu and Kill Switch configuration objects are optional.
+In order to use the SDK, `import AMS_SDK` in your app delegate. The configuration function takes in an environment provider, debug menu configuration and kill switch configuration objects. The Debug menu and Kill Switch configuration objects are optional.
 
 ```
-Ronco.configure(environmentProvider: provider,
+AmsSDK.configure(environmentProvider: provider,
                 debugMenuConfiguration: menuConfig,
                 killSwitchConfiguration: killSwitchConfig)
 ```
@@ -82,7 +82,7 @@ Once the kill switch configuration is passed into the SDK configuration method, 
 
 ```
 func applicationWillEnterForeground(_ application: UIApplication) {
-    Ronco.checkAppStatus() { (error) in
+    AmsSDK.checkAppStatus() { (error) in
         print(error)
     }
 }
@@ -96,7 +96,7 @@ A network provider is provided to allow developers access to make network reques
 
 ```
 func getAllContent(completion: @escaping (Result<Content>) -> ()) {
-  Ronco.request(endpoint: "/v1/demo/all.json", completion: completion)
+  AmsSDK.request(endpoint: "/v1/demo/all.json", completion: completion)
 }
 ```
 
@@ -111,7 +111,7 @@ Please read `CONTRIBUTING.md` for the process for submitting pull requests.
 
 ## Versioning
 
-We use [Git](https://git-scm.com/) for versioning. For the versions available, see the [branches on this repository](https://bitbucket.org/prolificinteractive/ronco/branches/).
+We use [Git](https://git-scm.com/) for versioning. For the versions available, see the [branches on this repository](https://bitbucket.org/prolificinteractive/ams-sdk/branches/).
 
 ## Authors
 
