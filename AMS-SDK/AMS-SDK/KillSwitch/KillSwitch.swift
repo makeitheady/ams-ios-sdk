@@ -57,7 +57,7 @@ final class KillSwitch: Codable {
                 return false
         }
 
-        return (version.compare(minVersion, options: .numeric) == .orderedDescending) || badVersions.contains(version)
+        return (version.compare(minVersion, options: .numeric) == .orderedAscending) || badVersions.contains(version)
     }
 
 }

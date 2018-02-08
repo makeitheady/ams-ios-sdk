@@ -42,7 +42,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         if let window = window {
             let config = KillSwitchViewConfiguration.viewModel(createKillSwitchViewModel())
-            let killSwitchConfig = KillSwitchConfiguration(window: window, killSwitchViewConfiguration: config, delegate: nil)
+            let killSwitchConfig = KillSwitchConfiguration(window: window,
+                                                           killSwitchViewConfiguration: config,
+                                                           forceUpdateViewConfiguration: config, delegate: nil)
 
             AmsSDK.configure(environmentProvider: provider,
                             debugMenuConfiguration: menuConfig,

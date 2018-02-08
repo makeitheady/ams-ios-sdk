@@ -45,7 +45,7 @@ public final class AmsSDK {
             AmsSDK.debugMenuBuilder = debugMenuBuilder
         }
         
-        if let networkProvider = networkProvider {
+        if let networkProvider = networkProvider { 
             AmsSDK.network = networkProvider
         }
     }
