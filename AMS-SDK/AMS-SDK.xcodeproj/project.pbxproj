@@ -187,7 +187,7 @@
 		2052C3BC1FC347B200B84535 /* KillSwitch */ = {
 			isa = PBXGroup;
 			children = (
-				20EDBE1D20056F200082716D /* Protocols */,
+				20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */,
 				2052C3BD1FC347BA00B84535 /* DefaultKillSwitchView.swift */,
 				2052C3C41FC347BA00B84535 /* KillSwitch.swift */,
 				2052C3C01FC347BA00B84535 /* KillSwitchConfiguration.swift */,
@@ -305,14 +305,6 @@
 				20D973FC1FBA049B00B89648 /* CustomError.swift */,
 			);
 			path = Enum;
-			sourceTree = "<group>";
-		};
-		20EDBE1D20056F200082716D /* Protocols */ = {
-			isa = PBXGroup;
-			children = (
-				20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */,
-			);
-			name = Protocols;
 			sourceTree = "<group>";
 		};
 		7CAC2C4E2B398652C8E404AF /* Pods */ = {

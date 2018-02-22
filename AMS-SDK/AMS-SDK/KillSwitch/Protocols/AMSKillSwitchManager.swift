@@ -74,7 +74,7 @@ extension AMSKillSwitchManager: BellerophonManagerDelegate {
         }
         
         AmsSDK.network?.request(endpoint: endpoint) { (result: Result<KillSwitch>) in
-            guard let killSwitchView = self.killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator else {
+            guard let view = self.viewToPresent(killSwitch: result.value) else {
                 let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
                 completion(nil, error)
                 return
@@ -82,7 +82,7 @@ extension AMSKillSwitchManager: BellerophonManagerDelegate {
             
             switch result {
             case .success(let killSwitch):
-                killSwitchView.update(text: killSwitch.userMessage())
+                view.update(text: killSwitch.userMessage())
                 completion(killSwitch, nil)
             case .failure(let error):
                 completion(nil, error as NSError)
@@ -120,4 +120,23 @@ extension AMSKillSwitchManager: EnvironmentProviderDelegate {
         currentEnvironment = environment
     }
     
+}
+
+private extension AMSKillSwitchManager {
+
+    func viewToPresent(killSwitch: KillSwitch?) -> KillSwitchManipulator? {
+        guard let killSwitch = killSwitch else {
+            return nil
+        }
+
+        if killSwitch.apiInactive() {
+            return killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator
+        }
+
+        if killSwitch.forceUpdate() {
+            return killSwitchConfiguration.forceUpdateViewConfiguration.viewToPresent() as? KillSwitchManipulator
+        }
+
+        return nil
+    }
 }
