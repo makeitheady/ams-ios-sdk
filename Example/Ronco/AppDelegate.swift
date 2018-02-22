@@ -42,9 +42,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         if let window = window {
             let config = KillSwitchViewConfiguration.viewModel(createKillSwitchViewModel())
+            let forceUpdateConfig = KillSwitchViewConfiguration.viewModel(createForceUpdateViewModel())
             let killSwitchConfig = KillSwitchConfiguration(window: window,
                                                            killSwitchViewConfiguration: config,
-                                                           forceUpdateViewConfiguration: config, delegate: nil)
+                                                           forceUpdateViewConfiguration: forceUpdateConfig, delegate: nil)
 
             AmsSDK.configure(environmentProvider: provider,
                             debugMenuConfiguration: menuConfig,
@@ -60,6 +61,14 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         let tempImage = UIImage(named: "second")!
         let attributes: [NSAttributedStringKey : Any] = [.foregroundColor: UIColor.white]
         return KillSwitchViewModel(backgroundColor: .green,
+                                   image: tempImage,
+                                   labelAttributes: attributes)
+    }
+
+    private func createForceUpdateViewModel() -> KillSwitchViewModel {
+        let tempImage = UIImage(named: "second")!
+        let attributes: [NSAttributedStringKey : Any] = [.foregroundColor: UIColor.white]
+        return KillSwitchViewModel(backgroundColor: .blue,
                                    image: tempImage,
                                    labelAttributes: attributes)
     }
