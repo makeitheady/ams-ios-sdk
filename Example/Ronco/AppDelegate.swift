@@ -41,8 +41,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         let provider = EnvironmentProvider(environments: [development, staging, release])
         
         if let window = window {
-            let config = KillSwitchViewConfiguration.viewModel(createKillSwitchViewModel())
-            let forceUpdateConfig = KillSwitchViewConfiguration.viewModel(createForceUpdateViewModel())
+            let config = KillSwitchViewConfiguration.viewModel(createKillSwitchView())
+            let forceUpdateConfig = KillSwitchViewConfiguration.viewModel(createForceUpdateView())
             let killSwitchConfig = KillSwitchConfiguration(window: window,
                                                            killSwitchViewConfiguration: config,
                                                            forceUpdateViewConfiguration: forceUpdateConfig, delegate: nil)
@@ -57,20 +57,22 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         return Application().run()
     }
 
-    private func createKillSwitchViewModel() -> KillSwitchViewModel {
+    private func createKillSwitchView() -> DefaultKillSwitchView {
         let tempImage = UIImage(named: "second")!
         let attributes: [NSAttributedStringKey : Any] = [.foregroundColor: UIColor.white]
-        return KillSwitchViewModel(backgroundColor: .green,
-                                   image: tempImage,
-                                   labelAttributes: attributes)
+        let viewModel = KillSwitchViewModel(backgroundColor: .green,
+                                            image: tempImage,
+                                            labelAttributes: attributes)
+        return DefaultKillSwitchView(viewModel: viewModel)
     }
 
-    private func createForceUpdateViewModel() -> KillSwitchViewModel {
+    private func createForceUpdateView() -> DefaultKillSwitchView {
         let tempImage = UIImage(named: "second")!
         let attributes: [NSAttributedStringKey : Any] = [.foregroundColor: UIColor.white]
-        return KillSwitchViewModel(backgroundColor: .blue,
-                                   image: tempImage,
-                                   labelAttributes: attributes)
+        let viewModel = KillSwitchViewModel(backgroundColor: .blue,
+                                            image: tempImage,
+                                            labelAttributes: attributes)
+        return DefaultKillSwitchView(viewModel: viewModel)
     }
 
     func applicationWillEnterForeground(_ application: UIApplication) {

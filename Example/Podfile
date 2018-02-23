@@ -8,8 +8,8 @@ inhibit_all_warnings!
 
 target 'RoncoApp' do
     
-  pod 'AMS_SDK', '0.1.5'
-  
+  pod 'AMS_SDK', :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git'
+
   # https://github.com/Alamofire/Alamofire/releases
   pod 'Alamofire', '4.5.1'
   

@@ -16,7 +16,7 @@ public final class DefaultKillSwitchView: UIView {
     /// Initalizer
     ///
     /// - Parameter viewModel: `KillSwitchViewModel` to drive UI
-    init(viewModel: KillSwitchViewModel) {
+    public init(viewModel: KillSwitchViewModel) {
         self.viewModel = viewModel
         super.init(frame: .zero)
         commonInit()
