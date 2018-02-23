@@ -8,7 +8,7 @@
 import UIKit
 
 /// Default Kill Switch View to display
-final class DefaultKillSwitchView: UIView {
+public final class DefaultKillSwitchView: UIView {
 
     fileprivate let label = UILabel()
     fileprivate let viewModel: KillSwitchViewModel
@@ -22,7 +22,7 @@ final class DefaultKillSwitchView: UIView {
         commonInit()
     }
 
-    required init?(coder aDecoder: NSCoder) {
+    public required init?(coder aDecoder: NSCoder) {
         viewModel = .defaultViewModel()
         super.init(coder: aDecoder)
         commonInit()
@@ -48,11 +48,14 @@ final class DefaultKillSwitchView: UIView {
         label.snap(leading: 40, trailing: 40, centerY: 20)
     }
 
+    public static func defaultKillSwitchView() -> DefaultKillSwitchView {
+        return DefaultKillSwitchView(viewModel: KillSwitchViewModel.defaultViewModel())
+    }
 }
 // MARK: - KillSwitchManipulator
 extension DefaultKillSwitchView: KillSwitchManipulator {
 
-    func update(text: String) {
+    public func update(text: String) {
         label.attributedText = NSAttributedString(string: text, attributes: viewModel.labelAttributes)
     }
 

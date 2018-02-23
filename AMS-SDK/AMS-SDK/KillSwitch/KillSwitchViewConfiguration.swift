@@ -11,7 +11,7 @@ import UIKit
 public enum KillSwitchViewConfiguration {
 
     /// Displays default kill switch view with information from view model
-    case viewModel(KillSwitchViewModel)
+    case viewModel(DefaultKillSwitchView)
 
     /// Displays custom UIView
     case customView(UIView & KillSwitchManipulator)
@@ -21,8 +21,8 @@ public enum KillSwitchViewConfiguration {
     /// - Returns: UIView to display
     func viewToPresent() -> UIView {
         switch self {
-        case .viewModel(let viewModel):
-            return DefaultKillSwitchView(viewModel: viewModel)
+        case .viewModel(let view):
+            return view
         case .customView(let view):
             return view
         }

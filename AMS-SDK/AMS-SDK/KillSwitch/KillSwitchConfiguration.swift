@@ -32,8 +32,8 @@ public struct KillSwitchConfiguration {
                 forceUpdateViewConfiguration: KillSwitchViewConfiguration? = nil,
                 delegate: KillSwitchManagerDelegate?) {
         self.window = window
-        self.killSwitchViewConfiguration = killSwitchViewConfiguration ?? .viewModel(.defaultViewModel())
-        self.forceUpdateViewConfiguration = forceUpdateViewConfiguration ?? .viewModel(.defaultViewModel())
+        self.killSwitchViewConfiguration = killSwitchViewConfiguration ?? .viewModel(.defaultKillSwitchView())
+        self.forceUpdateViewConfiguration = forceUpdateViewConfiguration ?? .viewModel(.defaultKillSwitchView())
         self.delegate = delegate
     }
     
