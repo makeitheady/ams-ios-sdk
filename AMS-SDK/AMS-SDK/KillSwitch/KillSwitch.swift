@@ -78,11 +78,19 @@ extension KillSwitch: BellerophonObservable {
     }
 
     func userMessage() -> String {
-        return userDisplayMessage ?? apiInactiveUserMessage ?? forceUpdateUserMessage ?? ""
+        return userDisplayMessage ?? apiMessage() ?? ""
     }
     
     func setUserMessage(_ message: String) {
 
+    }
+    
+}
+
+private extension KillSwitch {
+
+    func apiMessage() -> String? {
+        return apiInactive() ? apiInactiveUserMessage : forceUpdateUserMessage
     }
     
 }
