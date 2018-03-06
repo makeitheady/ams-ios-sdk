@@ -8,7 +8,7 @@ inhibit_all_warnings!
 
 target 'RoncoApp' do
     
-  pod 'AMS_SDK', '0.1.6'
+  pod 'AMS_SDK', '0.1.7'
 
   # https://github.com/Alamofire/Alamofire/releases
   pod 'Alamofire', '4.5.1'
