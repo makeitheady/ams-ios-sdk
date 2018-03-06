@@ -90,7 +90,7 @@ extension KillSwitch: BellerophonObservable {
 private extension KillSwitch {
 
     func apiMessage() -> String? {
-        return apiInactive() ? apiInactiveUserMessage : forceUpdateUserMessage
+        return forceUpdate() ? forceUpdateUserMessage : apiInactiveUserMessage 
     }
     
 }

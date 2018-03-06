@@ -129,12 +129,12 @@ private extension AMSKillSwitchManager {
             return nil
         }
 
-        if killSwitch.apiInactive() {
-            return killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator
-        }
-
         if killSwitch.forceUpdate() {
             return killSwitchConfiguration.forceUpdateViewConfiguration.viewToPresent() as? KillSwitchManipulator
+        }
+
+        if killSwitch.apiInactive() {
+            return killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent() as? KillSwitchManipulator
         }
 
         return nil
