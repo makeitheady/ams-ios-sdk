@@ -137,7 +137,7 @@ We use [Git](https://git-scm.com/) for versioning. For the versions available, s
 ## Authors
 
 * **Jonathan Samudio** - *iOS Lead*
-* **Satinder Singh** - *iOS Developer*
+* **Malinka Seneviratne** - *iOS Developer*
 * **Photis Patriotis** - *Advisor*
 * **Justin Zealand** - *Advisor*
 * **Connor Cook** - *API Lead*
