@@ -37,6 +37,27 @@ final class KillSwitch: Codable {
     /// List of bad versions
     let badVersions: [String]?
 
+    init(isApiInactive: Bool,
+         shouldForceUpdate: Bool?,
+         apiInactiveUserMessage: String?,
+         retry: Int,
+         userAgentWhiteList: [String]?,
+         forceUpdateUserMessage: String?,
+         userDisplayMessage: String?,
+         minVersion: String?,
+         badVersions: [String]?) {
+        
+        self.isApiInactive = isApiInactive
+        self.shouldForceUpdate = shouldForceUpdate
+        self.apiInactiveUserMessage = apiInactiveUserMessage
+        self.retry = retry
+        self.userAgentWhiteList = userAgentWhiteList
+        self.forceUpdateUserMessage = forceUpdateUserMessage
+        self.userDisplayMessage = userDisplayMessage
+        self.minVersion = minVersion
+        self.badVersions = badVersions
+    }
+
     enum CodingKeys: String, CodingKey {
         case isApiInactive = "apiInactive"
         case shouldForceUpdate = "forceUpdate"
