@@ -27,7 +27,6 @@ AMS SDK
   s.source           = { :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git', :tag => s.version.to_s }
 
   s.ios.deployment_target = '9.0'
-  s.swift_version = '4.1'
 
   s.source_files = 'AMS-SDK/AMS-SDK/**/*.{swift}'
 
