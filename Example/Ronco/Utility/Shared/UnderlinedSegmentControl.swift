@@ -53,9 +53,9 @@ final class UnderliningSegmentedControl: UISegmentedControl {
         let title = titleForSegment(at: index)
         let sizingLabel = UILabel()
         
-        let attributes = titleTextAttributes(for: .selected) as? [NSAttributedStringKey: AnyObject]
+        let attributes = titleTextAttributes(for: .selected) as [NSAttributedString.Key: AnyObject]?
         
-        sizingLabel.font = attributes?[NSAttributedStringKey.font] as? UIFont
+        sizingLabel.font = attributes?[NSAttributedString.Key.font] as? UIFont
         sizingLabel.text = title
         sizingLabel.sizeToFit()
         

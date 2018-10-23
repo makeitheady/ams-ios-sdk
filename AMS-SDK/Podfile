@@ -11,13 +11,13 @@ target 'AMS-SDK' do
     pod 'Alamofire', '~> 4.5.1'
 
     # https://github.com/prolificinteractive/Yoshi/releases
-    pod 'Yoshi', '3.0.0-beta.1', :subspecs => ['QAKit']
+    pod 'Yoshi', '3.0.0-beta.2', :subspecs => ['QAKit']
 
     # https://github.com/krzyzanowskim/CryptoSwift
     pod 'CryptoSwift', '0.8.0'
 
     # https://github.com/prolificinteractive/Bellerophon
-    pod 'Bellerophon', '1.2.0'
+    pod 'Bellerophon', '1.2.2'
 
     target "AMS-SDKTests" do
         inherit! :search_paths

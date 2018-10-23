@@ -22,7 +22,7 @@ extension UIView {
             return
         }
         
-        let activityView = UIActivityIndicatorView(activityIndicatorStyle: .gray)
+        let activityView = UIActivityIndicatorView(style: .gray)
         activityView.translatesAutoresizingMaskIntoConstraints = false
         activityView.startAnimating()
         addSubview(activityView)
@@ -33,7 +33,7 @@ extension UIView {
         addConstraints([horizontalCenter, verticalCenter])
         
         
-        bringSubview(toFront: activityView)
+        bringSubviewToFront(activityView)
         activityIndicator = activityView
         
     }

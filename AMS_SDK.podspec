@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'AMS_SDK'
-  s.version          = '0.1.8'
+  s.version          = '0.1.9'
   s.summary          = 'AMS SDK'
 
 # This description is used to generate tags and improve search results.
@@ -30,8 +30,8 @@ AMS SDK
 
   s.source_files = 'AMS-SDK/AMS-SDK/**/*.{swift}'
 
-    s.dependency 'Yoshi/QAKit', '3.0.0-beta.1'
-    s.dependency 'Alamofire', '4.5.1'
+    s.dependency 'Yoshi/QAKit', '3.0.0-beta.2'
+    s.dependency 'Alamofire', '4.7'
     s.dependency 'CryptoSwift', '0.8.0'
-    s.dependency 'Bellerophon', '1.2.0'
+    s.dependency 'Bellerophon', '1.2.2'
 end

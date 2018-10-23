@@ -11,10 +11,10 @@ import UIKit
 extension UISegmentedControl {
     
     func removeBorders(selectedColor: UIColor, unselectedColor: UIColor) {
-        let unselectedAttributes = [NSAttributedStringKey.foregroundColor : selectedColor,
-                                    NSAttributedStringKey.font : UIFont.graphikMediumFont(ofSize: 12)]
-        let selectedAttributes = [NSAttributedStringKey.foregroundColor : unselectedColor,
-                                  NSAttributedStringKey.font : UIFont.graphikMediumFont(ofSize: 12)]
+        let unselectedAttributes = [NSAttributedString.Key.foregroundColor : selectedColor,
+                                    NSAttributedString.Key.font : UIFont.graphikMediumFont(ofSize: 12)]
+        let selectedAttributes = [NSAttributedString.Key.foregroundColor : unselectedColor,
+                                  NSAttributedString.Key.font : UIFont.graphikMediumFont(ofSize: 12)]
         
         setTitleTextAttributes(unselectedAttributes, for: .normal)
         setTitleTextAttributes(selectedAttributes, for: .selected)

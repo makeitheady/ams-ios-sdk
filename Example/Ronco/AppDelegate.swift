@@ -8,14 +8,13 @@
 
 import UIKit
 import AMS_SDK
-import PAPIClient
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
     var window: UIWindow?
 
-    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         
         
         let menuConfig = DebugMenuConfiguration(enableDateSelector: true,
@@ -59,7 +58,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     private func createKillSwitchView() -> DefaultKillSwitchView {
         let tempImage = UIImage(named: "second")!
-        let attributes: [NSAttributedStringKey : Any] = [.foregroundColor: UIColor.white]
+        let attributes: [NSAttributedString.Key : Any] = [.foregroundColor: UIColor.white]
         let viewModel = KillSwitchViewModel(backgroundColor: .green,
                                             image: tempImage,
                                             labelAttributes: attributes)
@@ -68,7 +67,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     private func createForceUpdateView() -> DefaultKillSwitchView {
         let tempImage = UIImage(named: "second")!
-        let attributes: [NSAttributedStringKey : Any] = [.foregroundColor: UIColor.white]
+        let attributes: [NSAttributedString.Key : Any] = [.foregroundColor: UIColor.white]
         let viewModel = KillSwitchViewModel(backgroundColor: .blue,
                                             image: tempImage,
                                             labelAttributes: attributes)

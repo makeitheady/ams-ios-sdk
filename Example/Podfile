@@ -1,20 +1,20 @@
 source 'https://github.com/CocoaPods/Specs.git'
 source 'ssh://git@bitbucket.org/prolificinteractive/pibrary-ios.git'
 
-platform :ios, '9.0'
+platform :ios, '11.0'
 
 use_frameworks!
 inhibit_all_warnings!
 
 target 'RoncoApp' do
     
-  pod 'AMS_SDK', :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git'
+  pod 'AMS_SDK', :path => '../'
 
   # https://github.com/Alamofire/Alamofire/releases
-  pod 'Alamofire', '4.5.1'
+  pod 'Alamofire', '4.7.0'
   
   # https://github.com/Alamofire/AlamofireImage
-  pod 'AlamofireImage', '~> 3.3'
+  pod 'AlamofireImage', '~> 3.4.1'
   
   # http://hockeyapp.net/releases/
   pod 'HockeySDK', '4.1.2'
@@ -22,8 +22,6 @@ target 'RoncoApp' do
   pod 'mParticle-Apple-SDK', '~> 6'
   pod 'Simcoe', :subspecs => ['mParticle']
   
-  pod 'PAPIClient', git: 'git@bitbucket.org:prolificinteractive/papiclient.git'
-
   target 'Ronco_Tests' do
     inherit! :search_paths
     

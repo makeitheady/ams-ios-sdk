@@ -123,6 +123,6 @@ extension ShopViewController {
         let horizontalInset = screenWidth * (designatedHorizontalInset / 375.0)
         let verticalInset = screenHeight * (designatedVerticalInset / 667.0)
         
-        return UIEdgeInsetsMake(verticalInset, horizontalInset, verticalInset, horizontalInset)
+        return UIEdgeInsets(top: verticalInset, left: horizontalInset, bottom: verticalInset, right: horizontalInset)
     }
 }

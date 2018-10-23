@@ -17,7 +17,7 @@ public struct KillSwitchViewModel {
     let image: UIImage
 
     /// Attributes to apply for label
-    let labelAttributes: [NSAttributedStringKey: Any]
+    let labelAttributes: [NSAttributedString.Key: Any]
 
     /// Initalizer
     ///
@@ -29,7 +29,7 @@ public struct KillSwitchViewModel {
     ///                           If this value is nil, the button will not be shown
     public init(backgroundColor: UIColor,
                 image: UIImage,
-                labelAttributes: [NSAttributedStringKey: Any]) {
+                labelAttributes: [NSAttributedString.Key: Any]) {
         self.backgroundColor = backgroundColor
         self.image = image
         self.labelAttributes = labelAttributes
@@ -45,7 +45,7 @@ public struct KillSwitchViewModel {
         guard let emojiImage = "🤔".convertToImage(size: CGSize(width: 50, height: 50)) else {
             fatalError("sdk.ams.killSwitchViewConfiguration. Unable to create image")
         }
-        let attributes: [NSAttributedStringKey : Any] = [.font: font, .foregroundColor: UIColor.white]
+        let attributes: [NSAttributedString.Key : Any] = [.font: font, .foregroundColor: UIColor.white]
         return KillSwitchViewModel(backgroundColor: .clear, image: emojiImage, labelAttributes: attributes)
     }
 
