@@ -1,6 +1,6 @@
 projectName: "Ronco"
 platform: "iOS"
-swiftVersion: "4.1"
+swiftVersion: "4.2"
 swiftLintVersion: "0.16.1"
 rubyVersion: "2.4.0"
 xcodeVersion: "10.0"
