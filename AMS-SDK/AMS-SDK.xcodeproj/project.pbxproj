@@ -51,7 +51,6 @@
 		20D974061FBA0D9C00B89648 /* StringExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D974051FBA0D9C00B89648 /* StringExtension.swift */; };
 		20EDBE1A20056EA40082716D /* AmsAPIEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EDBE1920056EA40082716D /* AmsAPIEnvironment.swift */; };
 		20EDBE1F20056F2F0082716D /* AMSKillSwitchManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */; };
-		453B90A8CB7372B265AB9827 /* Pods_RoncoTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */; };
 		8F7997AB7DE45DAE3E8AE3A9 /* Pods_AMS_SDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 984F9D8E56F3F70E525F4046 /* Pods_AMS_SDK.framework */; };
 		D4A3973376E29A834F6255E6 /* Pods_AMS_SDKTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE8B292CA303B034EB01D88F /* Pods_AMS_SDKTests.framework */; };
 /* End PBXBuildFile section */
@@ -114,7 +113,6 @@
 		20EDBE1920056EA40082716D /* AmsAPIEnvironment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AmsAPIEnvironment.swift; path = Protocols/AmsAPIEnvironment.swift; sourceTree = "<group>"; };
 		20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AMSKillSwitchManager.swift; path = KillSwitch/Protocols/AMSKillSwitchManager.swift; sourceTree = "<group>"; };
 		2FB89083E8585EDFF500990C /* Pods_Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RoncoTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3FDF8EF6D2591FCFF3B47C68 /* Pods-AMS-SDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDK.debug.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDK/Pods-AMS-SDK.debug.xcconfig"; sourceTree = "<group>"; };
 		4C1F1DC18245DC063297C59E /* Pods-Ronco.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.release.xcconfig"; sourceTree = "<group>"; };
 		5D2EBCC5C356756BC2CDC8C2 /* Pods-AMS-SDKTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDKTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests.release.xcconfig"; sourceTree = "<group>"; };
@@ -141,7 +139,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				20C69B231FB36F520094A8FC /* AMS_SDK.framework in Frameworks */,
-				453B90A8CB7372B265AB9827 /* Pods_RoncoTests.framework in Frameworks */,
 				D4A3973376E29A834F6255E6 /* Pods_AMS_SDKTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -326,7 +323,6 @@
 			isa = PBXGroup;
 			children = (
 				2FB89083E8585EDFF500990C /* Pods_Ronco.framework */,
-				358088BB6D00520CE39058C2 /* Pods_RoncoTests.framework */,
 				984F9D8E56F3F70E525F4046 /* Pods_AMS_SDK.framework */,
 				FE8B292CA303B034EB01D88F /* Pods_AMS_SDKTests.framework */,
 			);
@@ -373,7 +369,6 @@
 				20C69B1E1FB36F520094A8FC /* Sources */,
 				20C69B1F1FB36F520094A8FC /* Frameworks */,
 				20C69B201FB36F520094A8FC /* Resources */,
-				98BC8549C702D84E5BB50BD7 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -476,30 +471,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		98BC8549C702D84E5BB50BD7 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${SRCROOT}/Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
-				"${BUILT_PRODUCTS_DIR}/Bellerophon/Bellerophon.framework",
-				"${BUILT_PRODUCTS_DIR}/CryptoSwift/CryptoSwift.framework",
-				"${BUILT_PRODUCTS_DIR}/Yoshi/Yoshi.framework",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Alamofire.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Bellerophon.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CryptoSwift.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Yoshi.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
