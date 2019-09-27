@@ -33,5 +33,5 @@ AMS SDK
     s.dependency 'Yoshi/QAKit'
     s.dependency 'Alamofire', '4.7'
     s.dependency 'CryptoSwift', '0.8.0'
-    s.dependency 'Bellerophon', '1.2.2'
+    s.dependency 'Bellerophon'
 end
