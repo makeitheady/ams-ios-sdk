@@ -16,7 +16,7 @@ final class AlamofireNetworkProvider<T: AmsAPIEnvironment>: NetworkProvider {
         self.environmentProvider = environmentProvider
     }
     
-    func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T>) -> ()) {
+    func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T, Error>) -> ()) {
         request(endpoint: endpoint.path,
                 method: endpoint.method,
                 parameters: endpoint.requestParameters(environmentProvider: environmentProvider),
@@ -31,19 +31,19 @@ private extension AlamofireNetworkProvider {
                                method: HTTPMethod,
                                parameters: Parameters?,
                                headers: [String : String]?,
-                               completion: @escaping (Result<T>) -> ()) {
-        
-        Alamofire.request(requestURL(endpoint: endpoint),
-                          method: method,
-                          parameters: parameters,
-                          encoding: URLEncoding.default,
-                          headers: headers).responseJSON { (response) in
-                            
-                            if let error = response.error {
-                                completion(Result.failure(error))
-                            } else {
-                                response.data?.deserialize(completion: completion)
-                            }
+                               completion: @escaping (Result<T, Error>) -> ()) {
+        AF.request(requestURL(endpoint: endpoint),
+                   method: method,
+                   parameters: parameters,
+                   encoding: URLEncoding.default,
+                   headers: HTTPHeaders(headers ?? [:]),
+                   interceptor: nil)
+            .response { (response) in
+                if let error = response.error?.underlyingError {
+                    completion(Result.failure(error))
+                }   else {
+                    response.data?.deserialize(completion: completion)
+                }
         }
     }
     

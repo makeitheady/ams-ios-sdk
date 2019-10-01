@@ -11,5 +11,5 @@ import Alamofire
 
 public protocol NetworkProvider {
         
-    func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T>) -> ())
+    func request<T: Decodable>(endpoint: Endpoint, completion: @escaping (Result<T, Error>) -> ())
 }

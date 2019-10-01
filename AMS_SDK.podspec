@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'AMS_SDK'
-  s.version          = '0.1.9'
+  s.version          = '0.2.0'
   s.summary          = 'AMS SDK'
 
 # This description is used to generate tags and improve search results.
@@ -26,12 +26,12 @@ AMS SDK
   s.author           = { 'Prolific Interactive' => 'info@prolificinteractive.com' }
   s.source           = { :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git', :tag => s.version.to_s }
 
-  s.ios.deployment_target = '9.0'
+  s.ios.deployment_target = '10.0'
 
   s.source_files = 'AMS-SDK/AMS-SDK/**/*.{swift}'
 
     s.dependency 'Yoshi/QAKit'
-    s.dependency 'Alamofire', '4.7'
-    s.dependency 'CryptoSwift', '0.8.0'
+    s.dependency 'Alamofire', '5.0.0-rc.2'
+    s.dependency 'CryptoSwift', '1.0.0'
     s.dependency 'Bellerophon'
 end

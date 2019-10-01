@@ -47,8 +47,8 @@ extension AMSKillSwitchManager: KillSwitchManager {
             return nil
         }
         
-        let result: Result<KillSwitch> = responseData.deserialize()
-        return result.value
+        let result: Result<KillSwitch, Error> = responseData.deserialize()
+        return try? result.get()
     }
     
     public func updateDisplay(status: BellerophonObservable) {
@@ -73,8 +73,8 @@ extension AMSKillSwitchManager: BellerophonManagerDelegate {
             return
         }
         
-        AmsSDK.network?.request(endpoint: endpoint) { (result: Result<KillSwitch>) in
-            guard let view = self.viewToPresent(killSwitch: result.value) else {
+        AmsSDK.network?.request(endpoint: endpoint) { (result: Result<KillSwitch, Error>) in
+            guard let view = self.viewToPresent(killSwitch: try? result.get()) else {
                 let error = CustomError.error(message: "sdk.ams.killSwitchManager KillSwitchView not set in bellerophonManager") as NSError
                 completion(nil, error)
                 return
@@ -91,7 +91,7 @@ extension AMSKillSwitchManager: BellerophonManagerDelegate {
     }
     
     // Bellerophon uses `receivedError` to propogate errors so an `errorHandler` is required to keep the SDK API clean
-    public func receivedError(error: NSError) {
+    public func receivedError(error: Error) {
         errorHandler?(error)
     }
     
