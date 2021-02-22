@@ -6,7 +6,7 @@
 //
 
 import UIKit
-import Bellerophon
+import Bellerophon_Forked
 
 /// Manages display of kill-switch view.
 public protocol KillSwitchManager {

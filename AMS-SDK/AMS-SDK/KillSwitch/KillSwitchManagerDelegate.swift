@@ -5,7 +5,7 @@
 //  Created by Satinder Singh on 11/30/17.
 //
 
-import Bellerophon
+import Bellerophon_Forked
 
 /// `KillSwitchManagerDelegate` to triggered Kill Switch related call backs
 public protocol KillSwitchManagerDelegate: class {

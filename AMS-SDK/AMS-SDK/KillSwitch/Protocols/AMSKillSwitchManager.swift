@@ -6,7 +6,7 @@
 //
 
 import Foundation
-import Bellerophon
+import Bellerophon_Forked
 import Alamofire
 
 /// Manages kill switch interactions within the SDK
@@ -15,7 +15,7 @@ public final class AMSKillSwitchManager {
     fileprivate lazy var bellerophonManager: BellerophonManager = {
         let config = BellerophonConfig(window: killSwitchConfiguration.window,
                                        killSwitchView: killSwitchConfiguration.killSwitchViewConfiguration.viewToPresent(),
-                                       forceUpdateView: killSwitchConfiguration.forceUpdateViewConfiguration.viewToPresent(),
+                                       forceUpdateView: killSwitchConfiguration.forceUpdateViewConfiguration.viewToPresent(), windowScene: killSwitchConfiguration.windowScene,
                                        delegate: self)
         return BellerophonManager(config: config)
     }()
