@@ -33,5 +33,5 @@ AMS SDK
     s.dependency 'Yoshi/QAKit'
     s.dependency 'Alamofire', '5.2.0'
     s.dependency 'CryptoSwift', '1.0.0'
-    s.dependency 'Bellerophon'
+    s.dependency 'Bellerophon', :git => 'git@bitbucket.org:headyio/bellerophon.git'
 end
