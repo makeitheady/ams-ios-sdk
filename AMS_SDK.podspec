@@ -21,10 +21,10 @@ Pod::Spec.new do |s|
 AMS SDK
                        DESC
 
-  s.homepage         = 'https://bitbucket.org/prolificinteractive/ams-sdk/overview'
+  s.homepage         = 'https://bitbucket.org/headyio/ams-ios-sdk/overview'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Prolific Interactive' => 'info@prolificinteractive.com' }
-  s.source           = { :git => 'git@bitbucket.org:prolificinteractive/ams-sdk.git', :tag => s.version.to_s }
+  s.source           = { :git => 'https://bitbucket.org/headyio/ams-ios-sdk.git', :branch => 'feature/xcode-12' }
 
   s.ios.deployment_target = '13.0'
 
