@@ -8,7 +8,7 @@ inhibit_all_warnings!
 target 'AMS-SDK' do
 
     # https://github.com/Alamofire/Alamofire/releases
-    pod 'Alamofire', '5.0.0-rc.2'
+    pod 'Alamofire', '5.1.0'
 
     # https://github.com/prolificinteractive/Yoshi/releases
     pod 'Yoshi', :git => 'https://github.com/prolificinteractive/Yoshi', :branch => 'swift5', :subspecs => ['QAKit']
