@@ -24,7 +24,7 @@ AMS SDK
   s.homepage         = 'https://bitbucket.org/headyio/ams-ios-sdk/overview'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Prolific Interactive' => 'info@prolificinteractive.com' }
-  s.source           = { :git => 'git@bitbucket.org:headyio/ams-ios-sdk.git', :branch => 'feature/xcode-12' }
+  s.source           = { :git => 'git@bitbucket.org:headyio/ams-ios-sdk.git', :branch => 'feature/xcode-12', :submodules => 'true' }
 
   s.ios.deployment_target = '13.0'
 
