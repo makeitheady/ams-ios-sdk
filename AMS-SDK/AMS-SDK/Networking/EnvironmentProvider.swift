@@ -7,7 +7,7 @@
 //
 
 import Alamofire
-import Yoshi
+import YoshiInternal
 
 /// Contains applications environments.
 public final class EnvironmentProvider<T: AmsAPIEnvironment> {

@@ -1,4 +1,4 @@
-source 'git@bitbucket.org:headyio/bellerophon.git'
+source 'git@bitbucket.org:headyio/boutiquebrandspodspec.git'
 source 'https://cdn.cocoapods.org/'
 
 platform :ios, '13.0'
@@ -12,13 +12,13 @@ target 'AMS-SDK' do
     pod 'Alamofire', '5.2.0'
 
     # https://github.com/prolificinteractive/Yoshi/releases
-    pod 'Yoshi', :git => 'https://github.com/prolificinteractive/Yoshi', :branch => 'swift5', :subspecs => ['QAKit']
+    pod 'YoshiInternal', :git => 'git@bitbucket.org:headyio/yoshi.git', :branch => 'master', :subspecs => ['QAKit']
 
     # https://github.com/krzyzanowskim/CryptoSwift
     pod 'CryptoSwift', '1.0.0'
 
     # https://github.com/prolificinteractive/Bellerophon
-    pod 'BellerophonInternal', :git => 'git@bitbucket.org:headyio/bellerophon.git'
+    pod 'BellerophonInternal', '1.2.2'
 
     target "AMS-SDKTests" do
         inherit! :search_paths

@@ -7,7 +7,7 @@
 //
 
 import Alamofire
-import Yoshi
+import YoshiInternal
 
 /// Data needed for an API environment.
 public final class APIEnvironment: AmsAPIEnvironment {

@@ -30,8 +30,8 @@ AMS SDK
 
   s.source_files = 'AMS-SDK/AMS-SDK/**/*.{swift}'
 
-    s.dependency 'Yoshi/QAKit'
+    s.dependency 'YoshiInternal/QAKit', '4.0.0'
     s.dependency 'Alamofire', '5.2.0'
     s.dependency 'CryptoSwift', '1.0.0'
-    s.dependency 'BellerophonInternal'
+    s.dependency 'BellerophonInternal', '1.2.2'
 end

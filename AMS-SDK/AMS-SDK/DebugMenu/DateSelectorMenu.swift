@@ -5,7 +5,7 @@
 //  Created by Jonathan Samudio on 11/7/17.
 //
 
-import Yoshi
+import YoshiInternal
 
 /// A date selector menu item to be displayed in Yoshi.
 final class DateSelectorMenu: YoshiDateSelectorMenu {

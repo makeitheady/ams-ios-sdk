@@ -6,7 +6,7 @@
 //  Copyright © 2017 Jonathan Samudio. All rights reserved.
 //
 
-import Yoshi
+import YoshiInternal
 
 protocol DebugMenu {
     

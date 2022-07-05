@@ -7,7 +7,7 @@
 //
 
 import XCTest
-import Yoshi
+import YoshiInternal
 
 @testable import Ronco
 class DebugMenuTests: XCTestCase {
