@@ -27,7 +27,7 @@ AMS SDK
   s.source           = { :git => 'git@bitbucket.org:headyio/ams-ios-sdk.git', :branch => 'feature/xcode-12' }
 
   s.ios.deployment_target = '13.0'
-
+  s.swift_version = '5.0'
   s.source_files = 'AMS-SDK/AMS-SDK/**/*.{swift}'
 
     s.dependency 'YoshiInternal/QAKit', '4.0.0'
