@@ -24,7 +24,7 @@ AMS SDK
   s.homepage         = 'https://bitbucket.org/headyio/ams-ios-sdk/overview'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'Prolific Interactive' => 'info@prolificinteractive.com' }
-  s.source           = { :git => 'git@bitbucket.org:headyio/ams-ios-sdk.git', :branch => 'feature/xcode-12', :submodules => 'true' }
+  s.source           = { :git => 'git@bitbucket.org:headyio/ams-ios-sdk.git', :branch => 'feature/xcode-12' }
 
   s.ios.deployment_target = '13.0'
 
@@ -33,5 +33,5 @@ AMS SDK
     s.dependency 'Yoshi/QAKit'
     s.dependency 'Alamofire', '5.2.0'
     s.dependency 'CryptoSwift', '1.0.0'
-    s.dependency 'Bellerophon'
+    s.dependency 'BellerophonInternal'
 end

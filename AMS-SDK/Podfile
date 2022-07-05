@@ -18,7 +18,7 @@ target 'AMS-SDK' do
     pod 'CryptoSwift', '1.0.0'
 
     # https://github.com/prolificinteractive/Bellerophon
-    pod 'Bellerophon', :git => 'git@bitbucket.org:headyio/bellerophon.git'
+    pod 'BellerophonInternal', :git => 'git@bitbucket.org:headyio/bellerophon.git'
 
     target "AMS-SDKTests" do
         inherit! :search_paths

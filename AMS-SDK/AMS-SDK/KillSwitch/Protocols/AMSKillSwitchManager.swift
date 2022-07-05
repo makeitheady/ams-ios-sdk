@@ -6,7 +6,7 @@
 //
 
 import Foundation
-import Bellerophon
+import BellerophonInternal
 import Alamofire
 
 /// Manages kill switch interactions within the SDK

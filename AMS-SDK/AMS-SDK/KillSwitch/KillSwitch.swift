@@ -5,7 +5,7 @@
 //  Created by Satinder Singh on 11/14/17.
 //
 
-import Bellerophon
+import BellerophonInternal
 
 /// Model to consume kill switch response
 final class KillSwitch: Codable {
