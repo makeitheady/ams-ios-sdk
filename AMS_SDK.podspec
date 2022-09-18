@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'AMS_SDK'
-  s.version          = '0.2.0'
+  s.version          = '0.2.1'
   s.summary          = 'AMS SDK'
 
 # This description is used to generate tags and improve search results.
