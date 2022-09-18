@@ -24,6 +24,8 @@ public final class AMSKillSwitchManager {
     fileprivate let killSwitchConfiguration: KillSwitchConfiguration
     fileprivate var errorHandler: ErrorClosure?
     
+    fileprivate var permittedUserAgents: [String] = []
+    
     /// KillSwitchManager manages all kill switch related activity.
     /// If the default kill switch view does not suffice, call `update(killSwitchViewable)` with a provided UIView
     /// - Parameters:
@@ -59,8 +61,10 @@ extension AMSKillSwitchManager: KillSwitchManager {
         bellerophonManager.dismissKillSwitchIfNeeded()
     }
     
-    public func checkAppStatus(errorHandler: ErrorClosure? = nil) {
+    public func checkAppStatus(userAgents: [String],
+                               errorHandler: ErrorClosure? = nil) {
         self.errorHandler = errorHandler
+        self.permittedUserAgents = userAgents
         bellerophonManager.checkAppStatus()
     }
 }
@@ -82,8 +86,13 @@ extension AMSKillSwitchManager: BellerophonManagerDelegate {
             
             switch result {
             case .success(let killSwitch):
-                view.update(text: killSwitch.userMessage())
-                completion(killSwitch, nil)
+                    if let userAgents = killSwitch.userAgentWhiteList,
+                       self.permittedUserAgents.contains(where: { userAgents.contains($0) }) {
+                        completion(nil, nil)
+                    } else {
+                        view.update(text: killSwitch.userMessage())
+                        completion(killSwitch, nil)
+                    }
             case .failure(let error):
                 completion(nil, error as NSError)
             }

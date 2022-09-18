@@ -32,7 +32,7 @@ public protocol KillSwitchManager {
     /// Asynchronously checks app status by hitting the app status endpoint.
     /// If the kill switch is enabled via API response, then kill switch view will be displayed.
     /// Note: - Only call this method if kill switch is enabled
-    func checkAppStatus(errorHandler: ErrorClosure?)
+    func checkAppStatus(userAgents: [String], errorHandler: ErrorClosure?)
 }
 
 extension KillSwitchManager {
