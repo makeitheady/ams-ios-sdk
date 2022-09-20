@@ -57,7 +57,7 @@ extension AmsSDK {
     /// Asynchronously checks app status by hitting the app status endpoint.
     /// If the kill switch is enabled via API response, then kill switch view will be displayed.
     /// Note: - Only call this method if kill switch is enabled
-    public static func checkAppStatus(userAgents: [String], errorHandler: ErrorClosure? = nil) {
+    public static func checkAppStatus(userAgents: [String] = [], errorHandler: ErrorClosure? = nil) {
         killSwitchManager?.checkAppStatus(userAgents: userAgents, errorHandler: errorHandler)
     }
 }
