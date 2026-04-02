@@ -1,0 +1,424 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name AMS_SDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+import Alamofire
+import CryptoSwift
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc @_Concurrency.MainActor @preconcurrency final public class DefaultKillSwitchView : UIKit.UIView {
+  @_Concurrency.MainActor @preconcurrency public init(viewModel: AMS_SDK.KillSwitchViewModel)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc required dynamic public init?(coder aDecoder: Foundation.NSCoder)
+  #endif
+  @_Concurrency.MainActor @preconcurrency public static func defaultKillSwitchView() -> AMS_SDK.DefaultKillSwitchView
+  @objc deinit
+}
+extension AMS_SDK.DefaultKillSwitchView : AMS_SDK.KillSwitchManipulator {
+  @_Concurrency.MainActor @preconcurrency final public func update(text: Swift.String)
+}
+public struct KillSwitchViewModel {
+  public init(backgroundColor: UIKit.UIColor, image: UIKit.UIImage, labelAttributes: [Foundation.NSAttributedString.Key : Any])
+  public static func defaultViewModel() -> AMS_SDK.KillSwitchViewModel
+}
+public protocol AmsAPIEnvironment : AMS_SDK.YoshiEnvironment, Swift.Decodable, Swift.Encodable {
+  var secret: Swift.String { get }
+  var killSwitchPath: Swift.String { get }
+}
+extension AMS_SDK.AmsAPIEnvironment {
+  public var secret: Swift.String {
+    get
+  }
+  public var killSwitchPath: Swift.String {
+    get
+  }
+}
+public typealias ErrorClosure = (_ error: any Swift.Error) -> ()
+public typealias VoidClosure = () -> Swift.Void
+public enum KillSwitchViewConfiguration {
+  case viewModel(AMS_SDK.DefaultKillSwitchView)
+  case customView(any UIKit.UIView & AMS_SDK.KillSwitchManipulator)
+}
+public struct KillSwitchConfiguration {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(window: UIKit.UIWindow, windowScene: UIKit.UIWindowScene, killSwitchViewConfiguration: AMS_SDK.KillSwitchViewConfiguration? = nil, forceUpdateViewConfiguration: AMS_SDK.KillSwitchViewConfiguration? = nil, delegate: (any AMS_SDK.KillSwitchManagerDelegate)?)
+  #endif
+}
+@_hasMissingDesignatedInitializers final public class DebugMenuBuilder {
+  @objc deinit
+}
+public protocol NetworkProvider {
+  #if compiler(>=5.3) && $NonescapableTypes
+  func request<T>(endpoint: any AMS_SDK.Endpoint, completion: @escaping (Swift.Result<T, any Swift.Error>) -> ()) where T : Swift.Decodable
+  #endif
+}
+public struct DebugMenuConfiguration {
+  public init(enableDateSelector: Swift.Bool = false, enableEnvironmentSwitcher: Swift.Bool = false, additionalMenuItems: [any AMS_SDK.YoshiGenericMenu] = [], invocations: [AMS_SDK.YoshiInvocation])
+}
+@_hasMissingDesignatedInitializers final public class AmsSDK {
+  public static var network: (any AMS_SDK.NetworkProvider)?
+  public static var killSwitchManager: (any AMS_SDK.KillSwitchManager)?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func configure<T>(environmentProvider: AMS_SDK.EnvironmentProvider<T>, debugMenuConfiguration: AMS_SDK.DebugMenuConfiguration? = nil, killSwitchConfiguration: AMS_SDK.KillSwitchConfiguration? = nil) where T : AMS_SDK.AmsAPIEnvironment
+  #endif
+  @objc deinit
+}
+extension AMS_SDK.AmsSDK {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func checkAppStatus(userAgents: [Swift.String] = [], errorHandler: AMS_SDK.ErrorClosure? = nil)
+  #endif
+}
+public protocol Endpoint {
+  var path: Swift.String { get }
+  var method: Alamofire.HTTPMethod { get }
+  #if compiler(>=5.3) && $NonescapableTypes
+  var parameters: Alamofire.Parameters? { get }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  var headers: [Swift.String : Swift.String]? { get }
+  #endif
+  var enableLookAhead: Swift.Bool { get }
+}
+extension AMS_SDK.Endpoint {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var headers: [Swift.String : Swift.String]? {
+    get
+  }
+  #endif
+  public var enableLookAhead: Swift.Bool {
+    get
+  }
+  public func requestParameters<T>(environmentProvider: AMS_SDK.EnvironmentProvider<T>) -> Alamofire.Parameters where T : AMS_SDK.AmsAPIEnvironment
+}
+public protocol KillSwitchManagerDelegate : AnyObject {
+  func shouldForceUpdate()
+  func shouldKillSwitch()
+  func bellerophonWillEngage(_ manager: AMS_SDK.BellerophonManager, event: AMS_SDK.BellerophonEvent)
+  func bellerophonWillDisengage(_ manager: AMS_SDK.BellerophonManager, event: AMS_SDK.BellerophonEvent)
+}
+public protocol EnvironmentProviderDelegate : AnyObject {
+  func didSelect(environment: any AMS_SDK.AmsAPIEnvironment)
+}
+@_hasMissingDesignatedInitializers final public class AMSKillSwitchManager {
+  @objc deinit
+}
+extension AMS_SDK.AMSKillSwitchManager : AMS_SDK.KillSwitchManager {
+  final public var isDisplaying: Swift.Bool {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func parseKillSwitchResponse(responseData: Foundation.Data?) -> (any AMS_SDK.BellerophonObservable)?
+  #endif
+  final public func updateDisplay(status: any AMS_SDK.BellerophonObservable)
+  final public func dismissKillSwitch()
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func checkAppStatus(userAgents: [Swift.String], errorHandler: AMS_SDK.ErrorClosure? = nil)
+  #endif
+}
+extension AMS_SDK.AMSKillSwitchManager : AMS_SDK.BellerophonManagerDelegate {
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func bellerophonStatus(_ manager: AMS_SDK.BellerophonManager, completion: @escaping ((any AMS_SDK.BellerophonObservable)?, (any Swift.Error)?) -> ())
+  #endif
+  final public func receivedError(error: any Swift.Error)
+  final public func shouldForceUpdate()
+  final public func shouldKillSwitch()
+  final public func bellerophonWillEngage(_ manager: AMS_SDK.BellerophonManager, event: AMS_SDK.BellerophonEvent)
+  final public func bellerophonWillDisengage(_ manager: AMS_SDK.BellerophonManager, event: AMS_SDK.BellerophonEvent)
+}
+extension AMS_SDK.AMSKillSwitchManager : AMS_SDK.EnvironmentProviderDelegate {
+  final public func didSelect(environment: any AMS_SDK.AmsAPIEnvironment)
+}
+final public class EnvironmentProvider<T> where T : AMS_SDK.AmsAPIEnvironment {
+  final public var currentEnvironment: T {
+    get
+    set
+  }
+  final public var availableEnvironments: [T] {
+    get
+  }
+  public init(environments: [T])
+  @objc deinit
+}
+public struct KillSwitchEndpoint : AMS_SDK.Endpoint {
+  public var path: Swift.String
+  public var method: Alamofire.HTTPMethod
+  public var parameters: Alamofire.Parameters?
+  public var headers: [Swift.String : Swift.String]?
+  public var enableLookAhead: Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(path: Swift.String)
+  #endif
+}
+final public class APIEnvironment : AMS_SDK.AmsAPIEnvironment {
+  final public var name: Swift.String
+  final public var baseURL: Foundation.URL
+  final public var secret: Swift.String
+  final public var killSwitchPath: Swift.String
+  public init(name: Swift.String, secret: Swift.String, baseURL: Foundation.URL, killSwitchPath: Swift.String = "")
+  @objc deinit
+  final public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public protocol KillSwitchManipulator {
+  func update(text: Swift.String)
+}
+public protocol KillSwitchManager {
+  var isDisplaying: Swift.Bool { get }
+  #if compiler(>=5.3) && $NonescapableTypes
+  func parseKillSwitchResponse(responseData: Foundation.Data?) -> (any AMS_SDK.BellerophonObservable)?
+  #endif
+  func updateDisplay(status: any AMS_SDK.BellerophonObservable)
+  func dismissKillSwitch()
+  #if compiler(>=5.3) && $NonescapableTypes
+  func checkAppStatus(userAgents: [Swift.String], errorHandler: AMS_SDK.ErrorClosure?)
+  #endif
+}
+extension AMS_SDK.KillSwitchManager {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func displayKillSwitchIfNeeded(responseData: Foundation.Data?) -> Swift.Bool
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func displayKillSwitchIfNeeded(response: Any?) -> Swift.Bool
+  #endif
+}
+extension UIKit.UIWindow {
+  @_Concurrency.MainActor @preconcurrency public func yoshiTouchesBeganMinimumTouchRequirement() -> Swift.Int
+  @_Concurrency.MainActor @preconcurrency public func yoshiTouchesMovedMinimumForcePercent() -> Swift.Float
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic open func motionBegan(_ motion: UIKit.UIEvent.EventSubtype, with event: UIKit.UIEvent?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic open func touchesBegan(_ touches: Swift.Set<UIKit.UITouch>, with event: UIKit.UIEvent?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic open func touchesMoved(_ touches: Swift.Set<UIKit.UITouch>, with event: UIKit.UIEvent?)
+  #endif
+}
+@_hasMissingDesignatedInitializers final public class Yoshi {
+  final public class func setupDebugMenu(_ menuItems: [any AMS_SDK.YoshiGenericMenu], invocations: [AMS_SDK.YoshiInvocation] = [.all])
+  public static func restart()
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public class func motionBegan(_ motion: UIKit.UIEvent.EventSubtype, withEvent event: UIKit.UIEvent?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public class func touchesBegan(_ touches: Swift.Set<UIKit.UITouch>, withEvent event: UIKit.UIEvent?, minimumTouchRequirement: Swift.Int = 3)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public class func touchesMoved(_ touches: Swift.Set<UIKit.UITouch>, withEvent event: UIKit.UIEvent?, minimumForcePercent: Swift.Float = 60)
+  #endif
+  final public class func show()
+  final public class func debugNavigationController() -> UIKit.UINavigationController
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public class func dismiss(_ completion: (() -> Swift.Void)? = nil)
+  #endif
+  @objc deinit
+}
+open class YoshiActionMenu : AMS_SDK.YoshiMenu {
+  final public let title: Swift.String
+  final public let subtitle: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(title: Swift.String, subtitle: Swift.String? = nil, completion: (() -> Swift.Void)?)
+  #endif
+  open func execute() -> AMS_SDK.YoshiActionResult
+  @objc deinit
+}
+public enum YoshiActionResult {
+  case handled
+  case present(UIKit.UIViewController)
+  case push(UIKit.UIViewController)
+  case pop
+  case asyncAfterDismissing((() -> Swift.Void)?)
+}
+public protocol YoshiDateSelectorMenu : AnyObject, AMS_SDK.YoshiMenu {
+  var selectedDate: Foundation.Date { get set }
+  var didUpdateDate: (_ dateSelected: Foundation.Date) -> Swift.Void { get }
+}
+extension AMS_SDK.YoshiDateSelectorMenu {
+  public var cellSource: any AMS_SDK.YoshiReusableCellDataSource {
+    get
+  }
+  public func execute() -> AMS_SDK.YoshiActionResult
+}
+public protocol YoshiEnvironment {
+  var name: Swift.String { get }
+  var baseURL: Foundation.URL { get }
+}
+public typealias EnvironmentChangeEvent<T> = (T) -> Swift.Void where T : AMS_SDK.YoshiEnvironment, T : Swift.Decodable, T : Swift.Encodable
+public class YoshiEnvironmentManager<T> where T : AMS_SDK.YoshiEnvironment, T : Swift.Decodable, T : Swift.Encodable {
+  public var currentEnvironment: T {
+    get
+    set
+  }
+  public var environments: [T] {
+    get
+  }
+  public var onEnvironmentChange: AMS_SDK.EnvironmentChangeEvent<T>?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(environments: [T], onEnvironmentChange: AMS_SDK.EnvironmentChangeEvent<T>? = nil)
+  #endif
+  @objc deinit
+}
+final public class YoshiEnvironmentMenu<T> : AMS_SDK.YoshiSingleSelectionMenu where T : AMS_SDK.YoshiEnvironment, T : Swift.Decodable, T : Swift.Encodable {
+  public init(title: Swift.String = "Environment", environmentManager: AMS_SDK.YoshiEnvironmentManager<T>)
+  @objc deinit
+}
+public protocol YoshiGenericMenu {
+  var cellSource: any AMS_SDK.YoshiReusableCellDataSource { get }
+  func execute() -> AMS_SDK.YoshiActionResult
+}
+public struct YoshiInvocation : Swift.OptionSet {
+  public let rawValue: Swift.UInt64
+  public init(rawValue: Swift.UInt64)
+  public static let all: AMS_SDK.YoshiInvocation
+  public static let shakeMotionGesture: AMS_SDK.YoshiInvocation
+  public static let multiTouch: AMS_SDK.YoshiInvocation
+  public static let forceTouch: AMS_SDK.YoshiInvocation
+  public typealias ArrayLiteralElement = AMS_SDK.YoshiInvocation
+  public typealias Element = AMS_SDK.YoshiInvocation
+  public typealias RawValue = Swift.UInt64
+}
+public protocol YoshiMenu : AMS_SDK.YoshiGenericMenu {
+  var title: Swift.String { get }
+  #if compiler(>=5.3) && $NonescapableTypes
+  var subtitle: Swift.String? { get }
+  #endif
+}
+extension AMS_SDK.YoshiMenu {
+  public var cellSource: any AMS_SDK.YoshiReusableCellDataSource {
+    get
+  }
+}
+public struct YoshiMenuCellDataSource : AMS_SDK.YoshiReusableCellDataSource {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(title: Swift.String, subtitle: Swift.String?, accessoryType: UIKit.UITableViewCell.AccessoryType = .none)
+  #endif
+  public func cellFor(tableView: UIKit.UITableView) -> UIKit.UITableViewCell
+}
+public protocol YoshiReusableCellDataSource {
+  static var reuseIdentifier: Swift.String { get }
+  #if compiler(>=5.3) && $NonescapableTypes
+  static var nib: UIKit.UINib? { get }
+  #endif
+  func cellFor(tableView: UIKit.UITableView) -> UIKit.UITableViewCell
+}
+extension AMS_SDK.YoshiReusableCellDataSource {
+  public static var reuseIdentifier: Swift.String {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static var nib: UIKit.UINib? {
+    get
+  }
+  #endif
+}
+public typealias YoshiSingleSelection = (title: Swift.String, subtitle: Swift.String?)
+open class YoshiSingleSelectionMenu : AMS_SDK.YoshiSubmenu {
+  final public let title: Swift.String
+  #if compiler(>=5.3) && $NonescapableTypes
+  open var subtitle: Swift.String? {
+    get
+  }
+  #endif
+  open var options: [any AMS_SDK.YoshiGenericMenu] {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(title: Swift.String, options: [AMS_SDK.YoshiSingleSelection], selectedIndex: Swift.Int, didSelect: ((AMS_SDK.YoshiSingleSelection) -> Swift.Void)?)
+  #endif
+  @objc deinit
+}
+public protocol YoshiSubmenu : AMS_SDK.YoshiMenu {
+  var options: [any AMS_SDK.YoshiGenericMenu] { get }
+}
+extension AMS_SDK.YoshiSubmenu {
+  public func execute() -> AMS_SDK.YoshiActionResult
+  public var cellSource: any AMS_SDK.YoshiReusableCellDataSource {
+    get
+  }
+}
+@available(*, deprecated, message: " Consider using YoshiSingleSelectionMenu instead.")
+public protocol YoshiTableViewMenu : AMS_SDK.YoshiSubmenu {
+  var displayItems: [any AMS_SDK.YoshiTableViewMenuItem] { get }
+  var didSelectDisplayItem: (_ displayItem: any AMS_SDK.YoshiTableViewMenuItem) -> Swift.Void { get }
+}
+extension AMS_SDK.YoshiTableViewMenu {
+  public var cellSource: any AMS_SDK.YoshiReusableCellDataSource {
+    get
+  }
+  public var options: [any AMS_SDK.YoshiGenericMenu] {
+    get
+  }
+  public func execute() -> AMS_SDK.YoshiActionResult
+}
+@available(*, deprecated, message: " Consider using YoshiSingleSelectionMenu instead")
+public protocol YoshiTableViewMenuItem : AnyObject, AMS_SDK.YoshiGenericMenu {
+  var name: Swift.String { get }
+  #if compiler(>=5.3) && $NonescapableTypes
+  var subtitle: Swift.String? { get }
+  #endif
+  var selected: Swift.Bool { get set }
+}
+extension AMS_SDK.YoshiTableViewMenuItem {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var subtitle: Swift.String? {
+    get
+  }
+  #endif
+  public var cellSource: any AMS_SDK.YoshiReusableCellDataSource {
+    get
+  }
+  public func execute() -> AMS_SDK.YoshiActionResult
+}
+public struct BellerophonConfig {
+  weak public var window: UIKit.UIWindow?
+  public var killSwitchView: UIKit.UIView?
+  public var forceUpdateView: UIKit.UIView?
+  weak public var delegate: (any AMS_SDK.BellerophonManagerDelegate)?
+  public let windowScene: UIKit.UIWindowScene
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(window: UIKit.UIWindow, killSwitchView: UIKit.UIView? = nil, forceUpdateView: UIKit.UIView? = nil, windowScene: UIKit.UIWindowScene, delegate: any AMS_SDK.BellerophonManagerDelegate)
+  #endif
+}
+public enum BellerophonEvent {
+  case killSwitch(view: UIKit.UIView)
+  case forceUpdate(view: UIKit.UIView)
+}
+@objc public class BellerophonManager : ObjectiveC.NSObject {
+  public var isDisplaying: Swift.Bool {
+    get
+  }
+  public init(config: AMS_SDK.BellerophonConfig)
+  @objc deinit
+  @objc public func checkAppStatus()
+  @objc public func updateDisplay(_ status: any AMS_SDK.BellerophonObservable)
+  @objc public func dismissKillSwitchIfNeeded()
+  public func fetchAppStatus(_ completionHandler: @escaping (_ result: UIKit.UIBackgroundFetchResult) -> ())
+}
+public protocol BellerophonManagerDelegate : AnyObject {
+  #if compiler(>=5.3) && $NonescapableTypes
+  func bellerophonStatus(_ manager: AMS_SDK.BellerophonManager, completion: @escaping (_ status: (any AMS_SDK.BellerophonObservable)?, _ error: (any Swift.Error)?) -> ())
+  #endif
+  func receivedError(error: any Swift.Error)
+  func shouldForceUpdate()
+  func shouldKillSwitch()
+  func bellerophonWillEngage(_ manager: AMS_SDK.BellerophonManager, event: AMS_SDK.BellerophonEvent)
+  func bellerophonWillDisengage(_ manager: AMS_SDK.BellerophonManager, event: AMS_SDK.BellerophonEvent)
+}
+extension AMS_SDK.BellerophonManagerDelegate {
+  public func receivedError(error: any Swift.Error)
+  public func shouldForceUpdate()
+  public func shouldKillSwitch()
+  public func bellerophonWillEngage(_ manager: AMS_SDK.BellerophonManager, event: AMS_SDK.BellerophonEvent)
+  public func bellerophonWillDisengage(_ manager: AMS_SDK.BellerophonManager, event: AMS_SDK.BellerophonEvent)
+}
+@objc public protocol BellerophonObservable {
+  @objc func apiInactive() -> Swift.Bool
+  @objc func forceUpdate() -> Swift.Bool
+  @objc func retryInterval() -> Foundation.TimeInterval
+  @objc func userMessage() -> Swift.String
+  @objc func setUserMessage(_ message: Swift.String)
+}

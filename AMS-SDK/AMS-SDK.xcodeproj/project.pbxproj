@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		050F084153E7FE942ABBB59B /* YoshiReusableCellDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEFB56778F797938C417DD49 /* YoshiReusableCellDataSource.swift */; };
+		08A4F577C091CE1C6019AFFC /* DebugDatePickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 156BA7FBBE9953B222CE9842 /* DebugDatePickerViewController.swift */; };
 		200683C81FB378A400B83539 /* NetworkProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683C71FB378A400B83539 /* NetworkProvider.swift */; };
 		200683CA1FB378BB00B83539 /* AlamofireNetworkProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */; };
 		200683CD1FB378E300B83539 /* DataExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200683CC1FB378E300B83539 /* DataExtension.swift */; };
@@ -51,8 +53,38 @@
 		20D974061FBA0D9C00B89648 /* StringExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D974051FBA0D9C00B89648 /* StringExtension.swift */; };
 		20EDBE1A20056EA40082716D /* AmsAPIEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EDBE1920056EA40082716D /* AmsAPIEnvironment.swift */; };
 		20EDBE1F20056F2F0082716D /* AMSKillSwitchManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */; };
+		216719A3958D7BAEE3CB32BB /* YoshiPersistentEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1ABE2941E3F5D366D95A0FA /* YoshiPersistentEnvironment.swift */; };
+		275F77635DCAF6ADC92CEB15 /* YoshiDateSelectorMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 966DD60D2F9F78E69731E574 /* YoshiDateSelectorMenu.swift */; };
+		29BF9915591ADA9FA9FF7949 /* YoshiActionResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E4BBE7B4292E23D579CE573 /* YoshiActionResult.swift */; };
+		2E1EA75189C242EDE7B824B0 /* BPEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFDAFAED5B73CE07DBE0F09E /* BPEvent.swift */; };
+		3348C6EE39714025A25694B0 /* YoshiConfigurationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB4110E47495EDF33A7530E /* YoshiConfigurationManager.swift */; };
+		37C1B42E5C1238310D4C4553 /* BPManagerDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A89D68AB84B40B39F28367 /* BPManagerDelegate.swift */; };
+		459A6DB41560445E68D760F5 /* BPConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F969F362D7EF1CAF110AC168 /* BPConfig.swift */; };
+		45F155A570256290916AB363 /* DebugViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406ABA7DB6F024AF28F17C15 /* DebugViewController.swift */; };
+		4A37CBCF402CD7F96E02335C /* UIWindowExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A6ECB6E752ACF68500B2EC /* UIWindowExtension.swift */; };
+		57E424A6DC20E705064FE32A /* BPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 969F3C8CFEDF159957F45CE7 /* BPManager.swift */; };
+		582B0573850795DB8F46DCCE /* YoshiMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 603FA85F8FB25C353EF0C396 /* YoshiMenu.swift */; };
+		5D7A0A111A2D968E7E8A5F71 /* YoshiTableViewSubmenuItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A79D3CF97D9A2F98F03F19C0 /* YoshiTableViewSubmenuItem.swift */; };
+		612A90E250D751CCE48B07EE /* YoshiActionMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ABD13B0E2F2DAA91CB4B3B8 /* YoshiActionMenu.swift */; };
+		740E346D1E8A0D727C5DDC55 /* Yoshi.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C7ED58A297182771FBCFA7C /* Yoshi.swift */; };
+		8212172C8A55C448B823B10D /* AppBundleUtility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F751B17B414BB5B093BBC0 /* AppBundleUtility.swift */; };
+		85B41CAD1097DC26FD037DBA /* BPObservable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E79DD7FB1E2D766B6EA60C2 /* BPObservable.swift */; };
+		8702E435CB8FF2ACEED1C864 /* Color.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53D6F51D936ACB791F56F62B /* Color.swift */; };
+		8C1B10487A7177595928C06F /* YoshiTableViewMenuItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E833F8F82C508E450534E27F /* YoshiTableViewMenuItem.swift */; };
 		8F7997AB7DE45DAE3E8AE3A9 /* Pods_AMS_SDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 984F9D8E56F3F70E525F4046 /* Pods_AMS_SDK.framework */; };
+		993664119F044CB5FA7589BC /* YoshiEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE78FC417DFD350B5FD28FC2 /* YoshiEnvironment.swift */; };
+		9A1BB443B9702CB329A92633 /* YoshiDateSelectorMenuCellDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = A04BA9090091FAB969A771B3 /* YoshiDateSelectorMenuCellDataSource.swift */; };
+		B67ED3FB74F77A3C88171C7E /* YoshiInvocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182D5FC5A93CC133CEE1AE81 /* YoshiInvocation.swift */; };
 		D4A3973376E29A834F6255E6 /* Pods_AMS_SDKTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE8B292CA303B034EB01D88F /* Pods_AMS_SDKTests.framework */; };
+		D4B0A8EB2F413BFDA8C76D52 /* YoshiSingleSelectionMenuItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 277382669C928B4624041224 /* YoshiSingleSelectionMenuItem.swift */; };
+		D6268F14CD076C97CCEDD026 /* YoshiEnvironmentManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4D8C0F087CF1E7374BDFD1B /* YoshiEnvironmentManager.swift */; };
+		D7B1E25F5E2A2427E14EE13B /* YoshiSingleSelectionMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 094E95DE4346DC246380EE75 /* YoshiSingleSelectionMenu.swift */; };
+		DB1EC5A02F20A8557BC8D944 /* YoshiTableViewMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BDB13416F9ADDA52DA2FAA /* YoshiTableViewMenu.swift */; };
+		DDBED49366CF025E181EACD4 /* YoshiGenericMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2BB24C855A5A37BBED44F03 /* YoshiGenericMenu.swift */; };
+		E10323A5125FBB3FEECB7A9A /* YoshiMenuCellDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAE9AD5D5CAA587773AD96C6 /* YoshiMenuCellDataSource.swift */; };
+		E44152381133B49C10F0DD5F /* YoshiSubmenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2927764DB83E695533299C32 /* YoshiSubmenu.swift */; };
+		F3D39E7C5D2900823275FFB8 /* YoshiEnvironmentMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 618858DC5DE3F2582D5AE9FD /* YoshiEnvironmentMenu.swift */; };
+		F8167C46F6759C0D7AB7DCEB /* UITableViewCellExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 212A1CB8853B9038110BA2C3 /* UITableViewCellExtension.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -66,6 +98,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		094E95DE4346DC246380EE75 /* YoshiSingleSelectionMenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiSingleSelectionMenu.swift; path = Vendor/YoshiInternal/YoshiSingleSelectionMenu.swift; sourceTree = "<group>"; };
+		0E4BBE7B4292E23D579CE573 /* YoshiActionResult.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiActionResult.swift; path = Vendor/YoshiInternal/YoshiActionResult.swift; sourceTree = "<group>"; };
+		156BA7FBBE9953B222CE9842 /* DebugDatePickerViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DebugDatePickerViewController.swift; path = Vendor/YoshiInternal/DebugDatePickerViewController.swift; sourceTree = "<group>"; };
+		182D5FC5A93CC133CEE1AE81 /* YoshiInvocation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiInvocation.swift; path = Vendor/YoshiInternal/YoshiInvocation.swift; sourceTree = "<group>"; };
 		200683C71FB378A400B83539 /* NetworkProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkProvider.swift; sourceTree = "<group>"; };
 		200683C91FB378BB00B83539 /* AlamofireNetworkProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlamofireNetworkProvider.swift; sourceTree = "<group>"; };
 		200683CC1FB378E300B83539 /* DataExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExtension.swift; sourceTree = "<group>"; };
@@ -112,16 +148,44 @@
 		20D974051FBA0D9C00B89648 /* StringExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringExtension.swift; sourceTree = "<group>"; };
 		20EDBE1920056EA40082716D /* AmsAPIEnvironment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AmsAPIEnvironment.swift; path = Protocols/AmsAPIEnvironment.swift; sourceTree = "<group>"; };
 		20EDBE1E20056F2F0082716D /* AMSKillSwitchManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AMSKillSwitchManager.swift; path = KillSwitch/Protocols/AMSKillSwitchManager.swift; sourceTree = "<group>"; };
+		212A1CB8853B9038110BA2C3 /* UITableViewCellExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UITableViewCellExtension.swift; path = Vendor/YoshiInternal/UITableViewCellExtension.swift; sourceTree = "<group>"; };
+		277382669C928B4624041224 /* YoshiSingleSelectionMenuItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiSingleSelectionMenuItem.swift; path = Vendor/YoshiInternal/YoshiSingleSelectionMenuItem.swift; sourceTree = "<group>"; };
+		2927764DB83E695533299C32 /* YoshiSubmenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiSubmenu.swift; path = Vendor/YoshiInternal/YoshiSubmenu.swift; sourceTree = "<group>"; };
 		2FB89083E8585EDFF500990C /* Pods_Ronco.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ronco.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3FDF8EF6D2591FCFF3B47C68 /* Pods-AMS-SDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDK.debug.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDK/Pods-AMS-SDK.debug.xcconfig"; sourceTree = "<group>"; };
+		406ABA7DB6F024AF28F17C15 /* DebugViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DebugViewController.swift; path = Vendor/YoshiInternal/DebugViewController.swift; sourceTree = "<group>"; };
 		4C1F1DC18245DC063297C59E /* Pods-Ronco.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.release.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.release.xcconfig"; sourceTree = "<group>"; };
+		53D6F51D936ACB791F56F62B /* Color.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Color.swift; path = Vendor/YoshiInternal/Color.swift; sourceTree = "<group>"; };
 		5D2EBCC5C356756BC2CDC8C2 /* Pods-AMS-SDKTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDKTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests.release.xcconfig"; sourceTree = "<group>"; };
+		603FA85F8FB25C353EF0C396 /* YoshiMenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiMenu.swift; path = Vendor/YoshiInternal/YoshiMenu.swift; sourceTree = "<group>"; };
+		618858DC5DE3F2582D5AE9FD /* YoshiEnvironmentMenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiEnvironmentMenu.swift; path = Vendor/YoshiInternal/YoshiEnvironmentMenu.swift; sourceTree = "<group>"; };
 		781C7079E6A84E1E015DC199 /* Pods-Ronco.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ronco.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Ronco/Pods-Ronco.debug.xcconfig"; sourceTree = "<group>"; };
+		79F751B17B414BB5B093BBC0 /* AppBundleUtility.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppBundleUtility.swift; path = Vendor/YoshiInternal/AppBundleUtility.swift; sourceTree = "<group>"; };
+		7ABD13B0E2F2DAA91CB4B3B8 /* YoshiActionMenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiActionMenu.swift; path = Vendor/YoshiInternal/YoshiActionMenu.swift; sourceTree = "<group>"; };
 		7B95E2CCBBC673D81F44EF33 /* Pods-RoncoTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RoncoTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests.release.xcconfig"; sourceTree = "<group>"; };
+		7E79DD7FB1E2D766B6EA60C2 /* BPObservable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BPObservable.swift; path = Vendor/BellerophonInternal/BPObservable.swift; sourceTree = "<group>"; };
 		90F4D4E07B390303A3CC7302 /* Pods-AMS-SDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDK.release.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDK/Pods-AMS-SDK.release.xcconfig"; sourceTree = "<group>"; };
+		966DD60D2F9F78E69731E574 /* YoshiDateSelectorMenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiDateSelectorMenu.swift; path = Vendor/YoshiInternal/YoshiDateSelectorMenu.swift; sourceTree = "<group>"; };
+		969F3C8CFEDF159957F45CE7 /* BPManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BPManager.swift; path = Vendor/BellerophonInternal/BPManager.swift; sourceTree = "<group>"; };
 		984F9D8E56F3F70E525F4046 /* Pods_AMS_SDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AMS_SDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C7ED58A297182771FBCFA7C /* Yoshi.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Yoshi.swift; path = Vendor/YoshiInternal/Yoshi.swift; sourceTree = "<group>"; };
+		A04BA9090091FAB969A771B3 /* YoshiDateSelectorMenuCellDataSource.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiDateSelectorMenuCellDataSource.swift; path = Vendor/YoshiInternal/YoshiDateSelectorMenuCellDataSource.swift; sourceTree = "<group>"; };
+		A4D8C0F087CF1E7374BDFD1B /* YoshiEnvironmentManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiEnvironmentManager.swift; path = Vendor/YoshiInternal/YoshiEnvironmentManager.swift; sourceTree = "<group>"; };
+		A79D3CF97D9A2F98F03F19C0 /* YoshiTableViewSubmenuItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiTableViewSubmenuItem.swift; path = Vendor/YoshiInternal/YoshiTableViewSubmenuItem.swift; sourceTree = "<group>"; };
+		AEB4110E47495EDF33A7530E /* YoshiConfigurationManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiConfigurationManager.swift; path = Vendor/YoshiInternal/YoshiConfigurationManager.swift; sourceTree = "<group>"; };
+		B2BB24C855A5A37BBED44F03 /* YoshiGenericMenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiGenericMenu.swift; path = Vendor/YoshiInternal/YoshiGenericMenu.swift; sourceTree = "<group>"; };
+		CAE9AD5D5CAA587773AD96C6 /* YoshiMenuCellDataSource.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiMenuCellDataSource.swift; path = Vendor/YoshiInternal/YoshiMenuCellDataSource.swift; sourceTree = "<group>"; };
+		D1ABE2941E3F5D366D95A0FA /* YoshiPersistentEnvironment.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiPersistentEnvironment.swift; path = Vendor/YoshiInternal/YoshiPersistentEnvironment.swift; sourceTree = "<group>"; };
 		D7B451C0D49F6EB092E5BEAE /* Pods-AMS-SDKTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AMS-SDKTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-AMS-SDKTests/Pods-AMS-SDKTests.debug.xcconfig"; sourceTree = "<group>"; };
+		D8BDB13416F9ADDA52DA2FAA /* YoshiTableViewMenu.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiTableViewMenu.swift; path = Vendor/YoshiInternal/YoshiTableViewMenu.swift; sourceTree = "<group>"; };
+		DEFB56778F797938C417DD49 /* YoshiReusableCellDataSource.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiReusableCellDataSource.swift; path = Vendor/YoshiInternal/YoshiReusableCellDataSource.swift; sourceTree = "<group>"; };
+		DFDAFAED5B73CE07DBE0F09E /* BPEvent.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BPEvent.swift; path = Vendor/BellerophonInternal/BPEvent.swift; sourceTree = "<group>"; };
+		E2A6ECB6E752ACF68500B2EC /* UIWindowExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UIWindowExtension.swift; path = Vendor/YoshiInternal/UIWindowExtension.swift; sourceTree = "<group>"; };
+		E833F8F82C508E450534E27F /* YoshiTableViewMenuItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiTableViewMenuItem.swift; path = Vendor/YoshiInternal/YoshiTableViewMenuItem.swift; sourceTree = "<group>"; };
+		EE78FC417DFD350B5FD28FC2 /* YoshiEnvironment.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = YoshiEnvironment.swift; path = Vendor/YoshiInternal/YoshiEnvironment.swift; sourceTree = "<group>"; };
 		F4640FB5C9C4F5E0B592FCB7 /* Pods-RoncoTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RoncoTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RoncoTests/Pods-RoncoTests.debug.xcconfig"; sourceTree = "<group>"; };
+		F8A89D68AB84B40B39F28367 /* BPManagerDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BPManagerDelegate.swift; path = Vendor/BellerophonInternal/BPManagerDelegate.swift; sourceTree = "<group>"; };
+		F969F362D7EF1CAF110AC168 /* BPConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BPConfig.swift; path = Vendor/BellerophonInternal/BPConfig.swift; sourceTree = "<group>"; };
 		FE8B292CA303B034EB01D88F /* Pods_AMS_SDKTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AMS_SDKTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -278,6 +342,7 @@
 				204DE63C1FB3766B00E684C2 /* Networking */,
 				20C69B1D1FB36F520094A8FC /* Info.plist */,
 				204DE63A1FB3734500E684C2 /* AmsSDK.swift */,
+				C78A17BC32FE8D4C1F9128B7 /* Vendor */,
 			);
 			path = "AMS-SDK";
 			sourceTree = "<group>";
@@ -304,6 +369,18 @@
 			path = Enum;
 			sourceTree = "<group>";
 		};
+		3ED421A30950160D2D01A753 /* BellerophonInternal */ = {
+			isa = PBXGroup;
+			children = (
+				F969F362D7EF1CAF110AC168 /* BPConfig.swift */,
+				DFDAFAED5B73CE07DBE0F09E /* BPEvent.swift */,
+				969F3C8CFEDF159957F45CE7 /* BPManager.swift */,
+				F8A89D68AB84B40B39F28367 /* BPManagerDelegate.swift */,
+				7E79DD7FB1E2D766B6EA60C2 /* BPObservable.swift */,
+			);
+			name = BellerophonInternal;
+			sourceTree = "<group>";
+		};
 		7CAC2C4E2B398652C8E404AF /* Pods */ = {
 			isa = PBXGroup;
 			children = (
@@ -317,6 +394,49 @@
 				5D2EBCC5C356756BC2CDC8C2 /* Pods-AMS-SDKTests.release.xcconfig */,
 			);
 			name = Pods;
+			sourceTree = "<group>";
+		};
+		B7F91E2A2E5D9565237C873C /* YoshiInternal */ = {
+			isa = PBXGroup;
+			children = (
+				79F751B17B414BB5B093BBC0 /* AppBundleUtility.swift */,
+				53D6F51D936ACB791F56F62B /* Color.swift */,
+				156BA7FBBE9953B222CE9842 /* DebugDatePickerViewController.swift */,
+				406ABA7DB6F024AF28F17C15 /* DebugViewController.swift */,
+				212A1CB8853B9038110BA2C3 /* UITableViewCellExtension.swift */,
+				E2A6ECB6E752ACF68500B2EC /* UIWindowExtension.swift */,
+				9C7ED58A297182771FBCFA7C /* Yoshi.swift */,
+				7ABD13B0E2F2DAA91CB4B3B8 /* YoshiActionMenu.swift */,
+				0E4BBE7B4292E23D579CE573 /* YoshiActionResult.swift */,
+				AEB4110E47495EDF33A7530E /* YoshiConfigurationManager.swift */,
+				966DD60D2F9F78E69731E574 /* YoshiDateSelectorMenu.swift */,
+				A04BA9090091FAB969A771B3 /* YoshiDateSelectorMenuCellDataSource.swift */,
+				EE78FC417DFD350B5FD28FC2 /* YoshiEnvironment.swift */,
+				A4D8C0F087CF1E7374BDFD1B /* YoshiEnvironmentManager.swift */,
+				618858DC5DE3F2582D5AE9FD /* YoshiEnvironmentMenu.swift */,
+				B2BB24C855A5A37BBED44F03 /* YoshiGenericMenu.swift */,
+				182D5FC5A93CC133CEE1AE81 /* YoshiInvocation.swift */,
+				603FA85F8FB25C353EF0C396 /* YoshiMenu.swift */,
+				CAE9AD5D5CAA587773AD96C6 /* YoshiMenuCellDataSource.swift */,
+				D1ABE2941E3F5D366D95A0FA /* YoshiPersistentEnvironment.swift */,
+				DEFB56778F797938C417DD49 /* YoshiReusableCellDataSource.swift */,
+				094E95DE4346DC246380EE75 /* YoshiSingleSelectionMenu.swift */,
+				277382669C928B4624041224 /* YoshiSingleSelectionMenuItem.swift */,
+				2927764DB83E695533299C32 /* YoshiSubmenu.swift */,
+				D8BDB13416F9ADDA52DA2FAA /* YoshiTableViewMenu.swift */,
+				E833F8F82C508E450534E27F /* YoshiTableViewMenuItem.swift */,
+				A79D3CF97D9A2F98F03F19C0 /* YoshiTableViewSubmenuItem.swift */,
+			);
+			name = YoshiInternal;
+			sourceTree = "<group>";
+		};
+		C78A17BC32FE8D4C1F9128B7 /* Vendor */ = {
+			isa = PBXGroup;
+			children = (
+				B7F91E2A2E5D9565237C873C /* YoshiInternal */,
+				3ED421A30950160D2D01A753 /* BellerophonInternal */,
+			);
+			name = Vendor;
 			sourceTree = "<group>";
 		};
 		F761C26C90E2E211265D4D15 /* Frameworks */ = {
@@ -513,6 +633,38 @@
 				2052C3A91FC346EB00B84535 /* UIView+Programmatic.swift in Sources */,
 				200683CA1FB378BB00B83539 /* AlamofireNetworkProvider.swift in Sources */,
 				2052C3C71FC347BA00B84535 /* KillSwitchManager.swift in Sources */,
+				8212172C8A55C448B823B10D /* AppBundleUtility.swift in Sources */,
+				8702E435CB8FF2ACEED1C864 /* Color.swift in Sources */,
+				08A4F577C091CE1C6019AFFC /* DebugDatePickerViewController.swift in Sources */,
+				45F155A570256290916AB363 /* DebugViewController.swift in Sources */,
+				F8167C46F6759C0D7AB7DCEB /* UITableViewCellExtension.swift in Sources */,
+				4A37CBCF402CD7F96E02335C /* UIWindowExtension.swift in Sources */,
+				740E346D1E8A0D727C5DDC55 /* Yoshi.swift in Sources */,
+				612A90E250D751CCE48B07EE /* YoshiActionMenu.swift in Sources */,
+				29BF9915591ADA9FA9FF7949 /* YoshiActionResult.swift in Sources */,
+				3348C6EE39714025A25694B0 /* YoshiConfigurationManager.swift in Sources */,
+				275F77635DCAF6ADC92CEB15 /* YoshiDateSelectorMenu.swift in Sources */,
+				9A1BB443B9702CB329A92633 /* YoshiDateSelectorMenuCellDataSource.swift in Sources */,
+				993664119F044CB5FA7589BC /* YoshiEnvironment.swift in Sources */,
+				D6268F14CD076C97CCEDD026 /* YoshiEnvironmentManager.swift in Sources */,
+				F3D39E7C5D2900823275FFB8 /* YoshiEnvironmentMenu.swift in Sources */,
+				DDBED49366CF025E181EACD4 /* YoshiGenericMenu.swift in Sources */,
+				B67ED3FB74F77A3C88171C7E /* YoshiInvocation.swift in Sources */,
+				582B0573850795DB8F46DCCE /* YoshiMenu.swift in Sources */,
+				E10323A5125FBB3FEECB7A9A /* YoshiMenuCellDataSource.swift in Sources */,
+				216719A3958D7BAEE3CB32BB /* YoshiPersistentEnvironment.swift in Sources */,
+				050F084153E7FE942ABBB59B /* YoshiReusableCellDataSource.swift in Sources */,
+				D7B1E25F5E2A2427E14EE13B /* YoshiSingleSelectionMenu.swift in Sources */,
+				D4B0A8EB2F413BFDA8C76D52 /* YoshiSingleSelectionMenuItem.swift in Sources */,
+				E44152381133B49C10F0DD5F /* YoshiSubmenu.swift in Sources */,
+				DB1EC5A02F20A8557BC8D944 /* YoshiTableViewMenu.swift in Sources */,
+				8C1B10487A7177595928C06F /* YoshiTableViewMenuItem.swift in Sources */,
+				5D7A0A111A2D968E7E8A5F71 /* YoshiTableViewSubmenuItem.swift in Sources */,
+				459A6DB41560445E68D760F5 /* BPConfig.swift in Sources */,
+				2E1EA75189C242EDE7B824B0 /* BPEvent.swift in Sources */,
+				57E424A6DC20E705064FE32A /* BPManager.swift in Sources */,
+				37C1B42E5C1238310D4C4553 /* BPManagerDelegate.swift in Sources */,
+				85B41CAD1097DC26FD037DBA /* BPObservable.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

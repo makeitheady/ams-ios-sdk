@@ -1,0 +1,4 @@
+framework module AMS_SDK {
+  header "AMS_SDK-Swift.h"
+  requires objc
+}

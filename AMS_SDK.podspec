@@ -28,10 +28,10 @@ AMS SDK
 
   s.ios.deployment_target = '13.0'
   s.swift_version = '5.0'
-  s.source_files = 'AMS-SDK/AMS-SDK/**/*.{swift}'
+  # Ship as pre-built binary for obfuscation
+  s.vendored_frameworks = 'AMS_SDK.xcframework'
 
-    s.dependency 'YoshiInternal/QAKit', '4.0.0'
-    s.dependency 'Alamofire', '5.2.0'
-    s.dependency 'CryptoSwift', '1.8.3'
-    s.dependency 'BellerophonInternal', '1.2.2'
+    # YoshiInternal and BellerophonInternal are embedded in the XCFramework
+    s.dependency 'Alamofire', '~> 5.2'
+    s.dependency 'CryptoSwift', '~> 1.8'
 end

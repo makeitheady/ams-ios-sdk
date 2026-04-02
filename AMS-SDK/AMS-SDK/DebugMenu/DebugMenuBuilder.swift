@@ -6,7 +6,6 @@
 //  Copyright © 2017 Jonathan Samudio. All rights reserved.
 //
 
-import YoshiInternal
 
 /// Builds the Yoshi menu.
 public final class DebugMenuBuilder: MenuBuilder {

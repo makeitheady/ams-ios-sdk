@@ -11,14 +11,10 @@ target 'AMS-SDK' do
     # https://github.com/Alamofire/Alamofire/releases
     pod 'Alamofire', '5.2.0'
 
-    # https://github.com/prolificinteractive/Yoshi/releases
-    pod 'YoshiInternal', :git => 'git@bitbucket.org:headyio/yoshi.git', :branch => 'master', :subspecs => ['QAKit']
-
     # https://github.com/krzyzanowskim/CryptoSwift
     pod 'CryptoSwift', '1.8.3'
 
-    # https://github.com/prolificinteractive/Bellerophon
-    pod 'BellerophonInternal', '1.2.2'
+    # YoshiInternal and BellerophonInternal are now vendored in AMS-SDK/Vendor/
 
     target "AMS-SDKTests" do
         inherit! :search_paths
